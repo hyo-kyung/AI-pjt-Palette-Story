@@ -1,0 +1,628 @@
+[
+  {
+    "registration": {
+      "name": "search_artworks",
+      "description": "작가·주제의 작품 후보를 찾거나 다른 소장처에서 후보를 보충한다.",
+      "type": "external_api",
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "query": {
+            "minLength": 1,
+            "title": "Query",
+            "type": "string"
+          },
+          "museum": {
+            "default": "aic",
+            "enum": [
+              "aic",
+              "met"
+            ],
+            "title": "Museum",
+            "type": "string"
+          },
+          "limit": {
+            "default": 5,
+            "maximum": 20,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          },
+          "catalog_date": {
+            "anyOf": [
+              {
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Catalog Date"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "SearchArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "SearchCandidate": {
+            "properties": {
+              "museum": {
+                "enum": [
+                  "aic",
+                  "met"
+                ],
+                "title": "Museum",
+                "type": "string"
+              },
+              "id": {
+                "pattern": "^[1-9][0-9]*$",
+                "title": "Id",
+                "type": "string"
+              },
+              "title": {
+                "minLength": 1,
+                "title": "Title",
+                "type": "string"
+              }
+            },
+            "required": [
+              "museum",
+              "id",
+              "title"
+            ],
+            "title": "SearchCandidate",
+            "type": "object"
+          },
+          "SearchCriteria": {
+            "properties": {
+              "requested_date": {
+                "anyOf": [
+                  {
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Requested Date"
+              },
+              "applied_basis": {
+                "const": "current_catalog",
+                "title": "Applied Basis",
+                "type": "string"
+              },
+              "notice": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Notice"
+              }
+            },
+            "required": [
+              "requested_date",
+              "applied_basis",
+              "notice"
+            ],
+            "title": "SearchCriteria",
+            "type": "object"
+          },
+          "SkippedCandidate": {
+            "properties": {
+              "id": {
+                "pattern": "^[1-9][0-9]*$",
+                "title": "Id",
+                "type": "string"
+              },
+              "message": {
+                "title": "Message",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "message"
+            ],
+            "title": "SkippedCandidate",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/$defs/SearchCandidate"
+            },
+            "minItems": 1,
+            "title": "Items",
+            "type": "array"
+          },
+          "criteria": {
+            "$ref": "#/$defs/SearchCriteria"
+          },
+          "skipped": {
+            "items": {
+              "$ref": "#/$defs/SkippedCandidate"
+            },
+            "title": "Skipped",
+            "type": "array"
+          }
+        },
+        "required": [
+          "items",
+          "criteria"
+        ],
+        "title": "SearchResult",
+        "type": "object"
+      }
+    },
+    "readme_definition": "| `search_artworks` | `query`, `museum` 기본 `aic`, `limit` 기본 5(범위 1~20), 선택 `catalog_date` | `items`에 소장처, 번호, 확인한 제목을 담는다. `criteria`에 요청 날짜와 실제 조회 기준을 기록한다. |",
+    "success_without_key": {
+      "ok": true,
+      "data": {
+        "items": [
+          {
+            "museum": "aic",
+            "id": "987654",
+            "title": "Checklist audit artwork"
+          }
+        ],
+        "criteria": {
+          "requested_date": null,
+          "applied_basis": "current_catalog",
+          "notice": null
+        }
+      }
+    },
+    "no_auth_header": true,
+    "bad_argument": {
+      "ok": false,
+      "error": {
+        "code": "BAD_ARGUMENT",
+        "message": "Tool에 필요한 입력과 값의 형식을 확인해 주세요."
+      }
+    },
+    "controlled_401": {
+      "ok": false,
+      "error": {
+        "code": "UPSTREAM_ERROR",
+        "message": "제공처 응답을 읽을 수 없습니다."
+      }
+    }
+  },
+  {
+    "registration": {
+      "name": "artwork_details",
+      "description": "검색 후보 ID의 작가, 공개 이미지, 색상 근거를 확인한다.",
+      "type": "external_api",
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "museum": {
+            "enum": [
+              "aic",
+              "met"
+            ],
+            "title": "Museum",
+            "type": "string"
+          },
+          "id": {
+            "pattern": "^[1-9][0-9]*$",
+            "title": "Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "museum",
+          "id"
+        ],
+        "title": "DetailArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "PaletteChip": {
+            "properties": {
+              "hex": {
+                "pattern": "^#[0-9A-Fa-f]{6}$",
+                "title": "Hex",
+                "type": "string"
+              },
+              "ratio": {
+                "maximum": 100,
+                "minimum": 0,
+                "title": "Ratio",
+                "type": "number"
+              }
+            },
+            "required": [
+              "hex",
+              "ratio"
+            ],
+            "title": "PaletteChip",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "museum": {
+            "enum": [
+              "aic",
+              "met"
+            ],
+            "title": "Museum",
+            "type": "string"
+          },
+          "id": {
+            "pattern": "^[1-9][0-9]*$",
+            "title": "Id",
+            "type": "string"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          },
+          "artist": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Artist"
+          },
+          "year": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Year"
+          },
+          "year_start": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Year Start"
+          },
+          "year_end": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Year End"
+          },
+          "department": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Department"
+          },
+          "origin": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Origin"
+          },
+          "styles": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Styles",
+            "type": "array"
+          },
+          "kind": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Kind"
+          },
+          "public": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Public"
+          },
+          "image": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Image"
+          },
+          "url": {
+            "title": "Url",
+            "type": "string"
+          },
+          "wikidata": {
+            "anyOf": [
+              {
+                "pattern": "^Q[1-9][0-9]*$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Wikidata"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Description"
+          },
+          "description_ko": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Description Ko"
+          },
+          "palette": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/$defs/PaletteChip"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Palette"
+          },
+          "palette_source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Palette Source"
+          },
+          "image_source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Image Source"
+          },
+          "museum_image": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Museum Image"
+          }
+        },
+        "required": [
+          "museum",
+          "id",
+          "title",
+          "url"
+        ],
+        "title": "DetailResult",
+        "type": "object"
+      }
+    },
+    "readme_definition": "| `artwork_details` | `museum`, `id` | 작품명, 작가, 연도, 종류, 공개 상태, 이미지·작품 링크, Wikidata ID, 팔레트·출처를 반환한다. |",
+    "success_without_key": {
+      "ok": true,
+      "data": {
+        "museum": "aic",
+        "id": "987654",
+        "title": "Checklist audit artwork",
+        "artist": null,
+        "year": null,
+        "year_start": null,
+        "year_end": null,
+        "department": null,
+        "origin": null,
+        "styles": [],
+        "kind": null,
+        "public": null,
+        "image": null,
+        "url": "https://www.artic.edu/artworks/987654",
+        "wikidata": null,
+        "description": null,
+        "museum_image": null
+      }
+    },
+    "no_auth_header": true,
+    "bad_argument": {
+      "ok": false,
+      "error": {
+        "code": "BAD_ARGUMENT",
+        "message": "Tool에 필요한 입력과 값의 형식을 확인해 주세요."
+      }
+    },
+    "controlled_401": {
+      "ok": false,
+      "error": {
+        "code": "UPSTREAM_ERROR",
+        "message": "제공처 응답을 읽을 수 없습니다."
+      }
+    }
+  },
+  {
+    "registration": {
+      "name": "artwork_context",
+      "description": "작품에 연결된 Q 번호로 작품 배경과 출처를 보충한다.",
+      "type": "external_api",
+      "inputs": {
+        "additionalProperties": false,
+        "properties": {
+          "qid": {
+            "pattern": "^Q[1-9][0-9]*$",
+            "title": "Qid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "qid"
+        ],
+        "title": "ContextArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "id": {
+            "pattern": "^Q[1-9][0-9]*$",
+            "title": "Id",
+            "type": "string"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Description"
+          },
+          "url": {
+            "title": "Url",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "description",
+          "url"
+        ],
+        "title": "ContextResult",
+        "type": "object"
+      }
+    },
+    "readme_definition": "| `artwork_context` | 정확한 `qid` | 작품 ID, 레이블, 설명, Wikidata 링크를 반환한다. |",
+    "success_without_key": {
+      "ok": true,
+      "data": {
+        "id": "Q12418",
+        "title": "모나리자",
+        "description": "레오나르도 다 빈치의 회화",
+        "url": "https://www.wikidata.org/wiki/Q12418"
+      }
+    },
+    "no_auth_header": true,
+    "bad_argument": {
+      "ok": false,
+      "error": {
+        "code": "BAD_ARGUMENT",
+        "message": "Tool에 필요한 입력과 값의 형식을 확인해 주세요."
+      }
+    },
+    "controlled_401": {
+      "ok": false,
+      "error": {
+        "code": "UPSTREAM_ERROR",
+        "message": "제공처 응답을 읽을 수 없습니다."
+      }
+    }
+  }
+]

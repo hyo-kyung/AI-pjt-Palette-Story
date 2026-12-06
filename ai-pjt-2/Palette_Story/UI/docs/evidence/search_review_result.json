@@ -1,0 +1,583 @@
+{
+  "checked_at": "2026-10-23T14:50:01",
+  "production_data_modified": false,
+  "search_cases": [
+    {
+      "id": "S01",
+      "query": "고흐가 1880년대에 그린 작품을 추천해줘.",
+      "artist": "Vincent van Gogh",
+      "years": [
+        1880,
+        1889
+      ],
+      "seconds": 18.395,
+      "count": 4,
+      "results": [
+        {
+          "artwork_id": "vangogh_cafe_terrace_1888",
+          "title": "Café Terrace at Night",
+          "artist": "Vincent van Gogh",
+          "year": 1888,
+          "style": "Post-Impressionism",
+          "reason": "포룸 광장의 카페와 밤거리를 배경으로, 노란 조명과 짙은 파란 밤하늘이 강렬하게 맞부딪히는 장면이 인상적입니다. 짧은 붓질로 살아난 밤의 공기가 반 고흐 특유의 생동감을 전합니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "14586",
+          "title": "The Poet's Garden",
+          "artist": "Vincent van Gogh",
+          "year": 1888,
+          "style": "Post-Impressionism",
+          "reason": "1888년에 제작된 작품으로, 화면의 대표 색상에서도 짙은 초록과 황록 계열이 두드러져 정원의 분위기를 짐작하게 합니다. 반 고흐가 1880년대에 그린 작품을 찾는다면 함께 살펴볼 만합니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "vangogh_sunflowers_1888",
+          "title": "Sunflowers",
+          "artist": "Vincent van Gogh",
+          "year": 1888,
+          "style": "Post-Impressionism",
+          "reason": "밝은 레몬색에서 황토색, 주황빛까지 겹겹이 쌓인 노란색이 화면을 가득 채워 해바라기의 생명력을 강하게 전합니다. 두꺼운 물감의 질감이 꽃의 각기 다른 상태를 더욱 또렷하게 드러냅니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "vangogh_night_cafe_1888",
+          "title": "The Night Café",
+          "artist": "Vincent van Gogh",
+          "year": 1888,
+          "style": "Post-Impressionism",
+          "reason": "붉은 벽과 초록 천장, 노란 가스등이 충돌하듯 어우러져 밤의 카페가 지닌 긴장감을 선명하게 보여줍니다. 기울어진 원근법과 인공적인 빛이 불안정한 실내 분위기를 더욱 밀도 있게 만듭니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "S02",
+      "query": "모네가 19세기에 그린 인상주의 작품을 추천해줘.",
+      "artist": "Claude Monet",
+      "years": [
+        1801,
+        1900
+      ],
+      "style": "Impressionism",
+      "seconds": 21.634,
+      "count": 5,
+      "results": [
+        {
+          "artwork_id": "monet_water_lily_pond_1899",
+          "title": "The Water-Lily Pond",
+          "artist": "Claude Monet",
+          "year": 1899,
+          "style": "Impressionism",
+          "reason": "지베르니의 수련 연못과 일본식 다리를 그린 이 작품은 1899년에 제작된 모네의 인상주의 회화입니다. 화면을 감싸는 다양한 초록빛과 물 위에 떠 있는 분홍빛 수련이 어우러져 고요한 정원의 분위기를 전합니다.",
+          "checks": {
+            "artist": true,
+            "year": true,
+            "style": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "monet_impression_sunrise_1872",
+          "title": "Impression, Sunrise",
+          "artist": "Claude Monet",
+          "year": 1872,
+          "style": "Impressionism",
+          "reason": "1872년의 항구 해돋이를 담은 작품으로, 안개 낀 새벽의 푸른 회색 분위기와 선명한 주황색 태양이 인상적으로 맞섭니다. 짧고 느슨한 붓질로 빛과 대기의 순간적인 인상을 포착한 모네의 대표적인 인상주의 작품입니다.",
+          "checks": {
+            "artist": true,
+            "year": true,
+            "style": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "monet_bridge_argenteuil_1874",
+          "title": "The Bridge at Argenteuil",
+          "artist": "Claude Monet",
+          "year": 1874,
+          "style": "Impressionism",
+          "reason": "1874년에 그린 센강과 다리 풍경으로, 푸른 하늘과 강물에 비친 색채가 시원하게 펼쳐집니다. 물결 위의 짧은 붓질이 빛의 반짝임을 살려 자연광의 변화를 섬세하게 느끼게 합니다.",
+          "checks": {
+            "artist": true,
+            "year": true,
+            "style": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "16571",
+          "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+          "artist": "Claude Monet",
+          "year": 1877,
+          "style": "Impressionism",
+          "reason": "1877년 생라자르역의 유리 지붕 아래에 퍼지는 증기와 빛을 포착한 작품입니다. 회청색 계열의 화면과 실내로 스며드는 낮빛이 어우러져 근대 도시의 공기와 순간적인 분위기를 전합니다.",
+          "checks": {
+            "artist": true,
+            "year": true,
+            "style": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "monet_rouen_cathedral_1894",
+          "title": "Rouen Cathedral",
+          "artist": "Claude Monet",
+          "year": 1894,
+          "style": "Impressionism",
+          "reason": "1894년에 제작된 이 작품은 아침 햇빛 속 루앙 대성당 정면을 연한 파란색과 보라색, 분홍빛으로 물들입니다. 반복된 짧은 붓질이 돌의 질감과 빛의 떨림을 함께 전해 모네 특유의 인상주의적 시선을 잘 보여줍니다.",
+          "checks": {
+            "artist": true,
+            "year": true,
+            "style": true
+          },
+          "matching_palette": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "S03",
+      "query": "별이 빛나는 밤",
+      "expected_id": "vangogh_starry_night_1889",
+      "seconds": 3.514,
+      "count": 1,
+      "results": [
+        {
+          "artwork_id": "vangogh_starry_night_1889",
+          "title": "The Starry Night",
+          "artist": "Vincent van Gogh",
+          "year": 1889,
+          "style": "Post-Impressionism",
+          "reason": "깊은 파란 밤하늘과 별, 달을 둘러싼 노란빛의 소용돌이가 어우러져 제목 그대로 별이 빛나는 밤의 인상을 강렬하게 전합니다. 대표 색상에서도 짙은 청색과 회청색 계열이 두드러져, 고요한 마을 위로 펼쳐진 밤하늘의 분위기가 선명하게 느껴집니다.",
+          "checks": {
+            "title": true
+          },
+          "matching_palette": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "S04",
+      "query": "파란색 그림을 추천해줘.",
+      "color": "#0000FF",
+      "seconds": 5.238,
+      "count": 5,
+      "results": [
+        {
+          "artwork_id": "vangogh_starry_night_1889",
+          "title": "The Starry Night",
+          "artist": "Vincent van Gogh",
+          "year": 1889,
+          "style": "Post-Impressionism",
+          "reason": "깊은 파란색의 밤하늘이 화면을 이끌고, 대표 색상에도 푸른 계열이 두드러져 밤의 소용돌이치는 분위기를 강하게 전합니다.",
+          "checks": {
+            "color_palette": true
+          },
+          "matching_palette": [
+            {
+              "hex": "#46618D",
+              "ratio": 24.07,
+              "hue_distance_degrees": 22.817
+            },
+            {
+              "hex": "#334164",
+              "ratio": 18.77,
+              "hue_distance_degrees": 17.143
+            }
+          ]
+        },
+        {
+          "artwork_id": "vangogh_cafe_terrace_1888",
+          "title": "Café Terrace at Night",
+          "artist": "Vincent van Gogh",
+          "year": 1888,
+          "style": "Post-Impressionism",
+          "reason": "짙은 파란색의 밤하늘과 거리 위에 카페의 노란 불빛이 맞부딪치며, 차가운 파랑과 따뜻한 빛의 대비가 인상적으로 펼쳐집니다.",
+          "checks": {
+            "color_palette": true
+          },
+          "matching_palette": [
+            {
+              "hex": "#324E7D",
+              "ratio": 17.05,
+              "hue_distance_degrees": 22.4
+            }
+          ]
+        },
+        {
+          "artwork_id": "monet_water_lilies_1916",
+          "title": "Water Lilies",
+          "artist": "Claude Monet",
+          "year": 1916,
+          "style": "Impressionism",
+          "reason": "푸른색과 초록색의 수면이 화면 전체를 감싸고, 짙은 파란 붓질이 물에 비친 빛과 그림자의 떨림을 섬세하게 느끼게 합니다.",
+          "checks": {
+            "color_palette": true
+          },
+          "matching_palette": [
+            {
+              "hex": "#455D81",
+              "ratio": 27.09,
+              "hue_distance_degrees": 24.0
+            }
+          ]
+        },
+        {
+          "artwork_id": "vangogh_wheatfield_crows_1890",
+          "title": "Wheatfield with Crows",
+          "artist": "Vincent van Gogh",
+          "year": 1890,
+          "style": "Post-Impressionism",
+          "reason": "황금빛 밀밭 위로 짙은 파란 하늘이 크게 자리해 강렬한 긴장감을 만들며, 대표 색상에서도 여러 푸른 계열이 확인됩니다.",
+          "checks": {
+            "color_palette": true
+          },
+          "matching_palette": [
+            {
+              "hex": "#2D5A92",
+              "ratio": 16.42,
+              "hue_distance_degrees": 26.733
+            },
+            {
+              "hex": "#182F49",
+              "ratio": 13.74,
+              "hue_distance_degrees": 28.163
+            }
+          ]
+        },
+        {
+          "artwork_id": "monet_houses_parliament_1904",
+          "title": "Houses of Parliament, Sunlight Effect in the Fog",
+          "artist": "Claude Monet",
+          "year": 1904,
+          "style": "Impressionism",
+          "reason": "푸른색과 보라색 안개가 화면 전반에 번지듯 퍼져 있어, 차분하면서도 몽환적인 파란색 풍경을 감상하기에 좋습니다.",
+          "checks": {
+            "color_palette": true
+          },
+          "matching_palette": [
+            {
+              "hex": "#677C94",
+              "ratio": 30.81,
+              "hue_distance_degrees": 28.0
+            }
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "S05",
+      "query": "모네가 20세기에 그린 작품을 추천해줘.",
+      "artist": "Claude Monet",
+      "years": [
+        1901,
+        2000
+      ],
+      "seconds": 11.853,
+      "count": 2,
+      "results": [
+        {
+          "artwork_id": "monet_water_lilies_1916",
+          "title": "Water Lilies",
+          "artist": "Claude Monet",
+          "year": 1916,
+          "style": "Impressionism",
+          "reason": "지베르니의 수련 연못을 푸른색과 초록색 수면, 분홍색과 흰색 꽃잎으로 펼쳐 보이며 빛과 반사의 흐름에 집중한 작품입니다. 1916년에 제작된 모네의 회화로, 화면을 가득 채운 깊은 청록과 파란빛이 인상적으로 다가옵니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "monet_houses_parliament_1904",
+          "title": "Houses of Parliament, Sunlight Effect in the Fog",
+          "artist": "Claude Monet",
+          "year": 1904,
+          "style": "Impressionism",
+          "reason": "안개 속 국회의사당을 푸른색과 보라색 기운으로 감싸고, 주황빛 햇살을 은은하게 겹쳐 낸 작품입니다. 1904년에 제작되어 20세기 모네의 대기 표현을 잘 보여줍니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "S06",
+      "query": "모네가 1500년에 그린 작품을 추천해줘.",
+      "artist": "Claude Monet",
+      "years": [
+        1500,
+        1500
+      ],
+      "expected_empty": true,
+      "seconds": 1.683,
+      "count": 0,
+      "results": [],
+      "passed": true
+    },
+    {
+      "id": "S07",
+      "query": "베르메르가 17세기에 그린 작품을 추천해줘.",
+      "artist": "Johannes Vermeer",
+      "years": [
+        1601,
+        1700
+      ],
+      "seconds": 20.233,
+      "count": 4,
+      "results": [
+        {
+          "artwork_id": "vermeer_art_of_painting_1666",
+          "title": "The Art of Painting",
+          "artist": "Johannes Vermeer",
+          "year": 1666,
+          "style": "Baroque",
+          "reason": "화가의 작업실을 배경으로 밝은 파란 옷의 여성과 따뜻한 갈색 가구가 어우러져, 베르메르 특유의 고요한 빛과 공간감을 느낄 수 있는 작품입니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "vermeer_view_delft_1660",
+          "title": "View of Delft",
+          "artist": "Johannes Vermeer",
+          "year": 1660,
+          "style": "Baroque",
+          "reason": "맑은 하늘과 구름, 햇빛과 그림자가 스치는 도시 풍경이 섬세하게 표현되어 델프트의 차분하고 사실적인 분위기가 인상적으로 다가옵니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "vermeer_girl_pearl_earring_1665",
+          "title": "Girl with a Pearl Earring",
+          "artist": "Johannes Vermeer",
+          "year": 1665,
+          "style": "Baroque",
+          "reason": "짙은 배경 앞에서 파란색과 노란색 터번, 얼굴에 닿는 부드러운 빛이 또렷하게 살아나 소녀의 조용한 표정에 시선이 머무는 작품입니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        },
+        {
+          "artwork_id": "vermeer_milkmaid_1660",
+          "title": "The Milkmaid",
+          "artist": "Johannes Vermeer",
+          "year": 1660,
+          "style": "Baroque",
+          "reason": "실내로 들어오는 자연광 아래 노란 상의와 파란 앞치마의 색채가 선명하게 어우러져, 평범한 일상 장면을 깊고 고요하게 보여줍니다.",
+          "checks": {
+            "artist": true,
+            "year": true
+          },
+          "matching_palette": []
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "guide": {
+    "seconds": 30.675,
+    "generated": {
+      "review": "## 작품 소개\n**The Starry Night**는 **Vincent van Gogh**가 1889년 6월에 제작한 유화 작품으로, 재료는 **oil on canvas**이다.[근거 1] 이 작품은 후기인상주의 회화로 분류되며, 현재 뉴욕 **Museum of Modern Art**에 소장되어 있다.[근거 1] 생레미에서 제작되었고, 정신병원 창밖 풍경에 상상의 마을을 더해 그린 것으로 설명된다.[근거 1][근거 2]\n\n## 색채와 표현 방식\n이 작품은 밤하늘의 움직임과 빛을 **강렬한 색채**로 표현한 것으로 소개되며, **깊은 파란색의 하늘**과 별·달 주위의 **노란빛**, 그리고 **소용돌이치는 붓질**이 확인된다.[근거 1] 또한 화면 아래의 고요한 마을과 역동적인 하늘이 대비되고, 왼쪽의 짙은 사이프러스 나무가 땅과 하늘을 시각적으로 연결한다고 설명된다.[근거 1]\n\n[이미지 분석] 대표 색상 군집은 **#222628(24.09%)**, **#46618D(24.07%)**, **#6C8498(21.36%)**, **#334164(18.77%)**, **#A2A986(11.71%)**로 나타난다. 이는 화면 전반이 어두운 청색·남청색 계열과 회청색 계열을 중심으로 인식되며, 상대적으로 적은 비율의 탁한 연녹·황록 계열이 함께 보인다는 뜻이다. 평균 밝기는 **90.56**으로 비교적 낮은 편의 어두운 전체 인상을 시사하며, 명도 대비 지표는 **118.91**이다. 다만 이 비율은 실제 물감 면적이 아니라 픽셀 군집 비율이므로, 특정 색이 화면에서 차지하는 실제 면적과 동일하게 볼 수는 없다.[이미지 분석]\n\n작가의 일반적인 경향으로는, 반 고흐가 **보색 대비를 이루는 순수하고 강한 색채**를 나란히 사용하고, 자연의 색을 벗어나 과장된 색이나 자신만의 색채 체계에 따라 색을 활용했다는 점이 알려져 있다.[근거 4] 또 강한 대조 속에서도 중간 색조를 통해 전체적인 조화를 만들었다고 설명된다.[근거 4] 다만 이것은 반 고흐의 전반적 특징이며, 이 작품에서의 구체적 색 배치 전체를 모두 확인해 주는 근거는 아니다.\n\n## 미술사적 배경\n이 작품의 미술 양식은 **후기인상주의**이다.[근거 1] 반 고흐는 생레미의 생폴 요양원에 머무는 동안 많은 작품을 제작했으며, **The Starry Night**도 그 시기의 대표작 중 하나다.[근거 2] 작품은 정신병원 2층 침실의 동쪽 창밖 풍경에서 영감을 받았고, 실제 보이는 풍경에 상상의 마을을 더한 것으로 전해진다.[근거 2]\n\n미술사적으로 이 작품은 매우 널리 알려져 있으며, 서양 미술사에서 중요한 위치를 차지하는 작품으로 평가된다.[근거 2] 일부 미술사학자들은 이 작품의 표현주의적 측면이나 종교적·상징적 해석을 제시했지만, 이러한 해석들은 학자들의 견해로 소개된 것이며 작품의 확정된 의미로 단정할 수는 없다.[근거 3]\n\n## 감상 포인트\n1. 화면을 보며 **어두운 색조와 밝은 색조가 어디에서 가장 두드러지게 만나고 있는지** 살펴볼 수 있을까요? 그 대비가 시선을 한곳에 머물게 하는지, 혹은 화면 전체로 이동시키는지 관찰해 보세요.\n\n2. **푸른 계열과 노란빛 계열의 대비**가 어떻게 느껴지는지 살펴보세요. 색의 차이가 형태의 움직임을 더 강하게 보이게 하는지 스스로 확인해 볼 수 있습니다.[근거 1]\n\n3. 하늘, 마을, 나무를 차례로 보면서 **어느 부분이 넓게 안정감을 만들고, 어느 부분이 리듬이나 긴장을 만드는지** 생각해 보세요. 색과 붓질의 방향이 시선의 이동에 어떤 역할을 하는지도 관찰해 볼 만합니다.[근거 1]",
+      "sources": [
+        {
+          "index": 1,
+          "indices": [
+            1
+          ],
+          "title": "The Starry Night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "source_type": "artwork_meta"
+        },
+        {
+          "index": 2,
+          "indices": [
+            2,
+            3
+          ],
+          "title": "별이 빛나는 밤",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%84%EC%9D%B4_%EB%B9%9B%EB%82%98%EB%8A%94_%EB%B0%A4",
+          "source_type": "wikipedia"
+        },
+        {
+          "index": 4,
+          "indices": [
+            4
+          ],
+          "title": "빈센트 반 고흐",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B9%88%EC%84%BC%ED%8A%B8_%EB%B0%98_%EA%B3%A0%ED%9D%90",
+          "source_type": "wikipedia"
+        },
+        {
+          "index": null,
+          "indices": [],
+          "title": "The Starry Night — 이미지 색채 분석",
+          "url": "https://www.moma.org/collection/works/79802",
+          "source_type": "image_analysis"
+        }
+      ],
+      "cited": true
+    },
+    "retrieved": [
+      {
+        "chunk_id": "artworks.json:vangogh_starry_night_1889",
+        "source_type": "artwork_meta",
+        "title": "The Starry Night",
+        "url": "https://www.moma.org/collection/works/79802",
+        "text": "작품명: The Starry Night\n작가: Vincent van Gogh\n제작 시기: June 1889\n재료: Oil on canvas\n미술 양식: Post-Impressionism\n작품 유형: Painting\n소장 미술관: Museum of Modern Art\n작품 설명: 반 고흐가 1889년 프랑스 생레미에서 제작한 작품으로, 밤하늘의 움직임과 빛을 강렬한 색채로 표현했다. 깊은 파란색의 하늘에는 별과 달을 둘러싼 노란빛이 소용돌이치는 붓질과 함께 펼쳐진다. 화면 아래의 고요한 마을은 역동적인 하늘과 대비되며, 왼쪽의 짙은 사이프러스 나무는 땅과 하늘을 시각적으로 연결한다. 실제 풍경에 작가의 상상과 감정을 더한 작품이다.",
+        "index": 1
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:15940:000",
+        "source_type": "wikipedia",
+        "title": "별이 빛나는 밤",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B3%84%EC%9D%B4_%EB%B9%9B%EB%82%98%EB%8A%94_%EB%B0%A4",
+        "text": "《별이 빛나는 밤》(The Starry Night)은 네덜란드의 후기인상주의 화가 빈센트 반 고흐가 캔버스에 그린 유화이다. 1889년 6월에 제작된 이 작품은 생레미드프로방스에 있는 그의 정신병원 아침 해 뜨기 직전 동쪽 창밖으로 보이는 풍경에 상상의 마을을 더해 그린 것이다. 이 작품은 미영 P. 블리스 유산의 일부로 취득되어 1941년부터 뉴욕 뉴욕 근대미술관에서 영구 소장하고 있다. \"현대 미술의 시금석\"이라 묘사되는 이 작품은 서양 미술사에서 가장 널리 알려진 그림 중 하나로 간주된다.\n이 그림은 1889년 6월 중순, 생폴드모졸 정신병원의 반 고흐 침실 창밖 풍경에서 영감을 받아 제작되었다. 옛 수도원이었던 이 시설은 정신병원으로 운영되었으며, 반 고흐는 1888년 12월 말에 발생한 정신적 쇠약과 유명한 자해 소동 이후 1889년 5월 8일에 자발적으로 입원했다. 부유한 환자들을 수용하던 이 시설은 반 고흐가 입원할 당시 정원의 절반도 차지 않았기 때문에, 그는 2층 침실뿐만 아니라 1층 작업실을 모두 사용할 수 있었다. 빈센트는 이곳에서 1년 동안 머무는 동안 《붓꽃》,《자화상》, 그리고 《별이 빛나는 밤》 등 수많은 작품을 완성했다.\n그림에 표현된 천체 중 금성은 당시 하늘에서 볼 수 있었으나, 달의 묘사는 천문학적으로 정확하지 않다. 전경의 사이프러스 나무는 다른 작품들에 비해 크기가 과장되어 있다. 반 고흐의 편지에 따르면 그는 이 나무들을 상징적인 의미보다는 주로 미학적인 관점에서 보았다. 그림 속 마을은 정신병원에서 보이는 실제 풍경이 아니라 스케치를 바탕으로 했다.\n몇몇 천문학자들은 이 작품의 별들이 실제 밤하늘의 별들이라고 설명한다. 당시 양자리의 별들과 금성, 그리고 달이 그림처럼 위치할 수 있다고 한다. 일반적으로 고흐가 정신병원의 아침실의 창을 통해 본 밤하늘에서 영감을 얻었다고 생각하지만 일부에서는 이 그림에 나타난 11개의 별은 고흐가 성서 창세기 37장에 나오는 ‘열 별’에서 영감을 얻은 것이라고 주장한다.",
+        "index": 2
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:15940:008",
+        "source_type": "wikipedia",
+        "title": "별이 빛나는 밤",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B3%84%EC%9D%B4_%EB%B9%9B%EB%82%98%EB%8A%94_%EB%B0%A4",
+        "text": "저명한 미술사학자 마이어 샤피로는《 별이 빛나는 밤》의 표현주의적 측면을 강조하며, 이 작품이 \"감정의 압박\" 아래 만들어졌으며 \"종교에서 영감을 받은 환상적인 [그림]\"이라고 말한다. 샤피로는 이 작품이 신약성경 요한 계시록을 암시하며, \"해와 달을 허리에 두르고 별의 왕관을 쓴 해산을 앞둔 여인의 고통과, 용에게 위협받는 갓 태어난 아이\"라는 묵시론적 주제를 드러낸다는 이론을 세웠다. (샤피로는 같은 책에서 《별이 빛나는 밤》과 같은 시기에 그려졌고, 이 작품과 짝을 이루는 것으로 간주되는 《올리브 나무가 있는 풍경》의 구름 속에서도 어머니와 아이의 형상을 볼 수 있다고 주장하기도 했다.)\n미술사학자 스벤 뢰브그렌은 샤피로의 접근 방식을 확장하여 《별이 빛나는 밤》을 다시 한번 \"극심한 동요의 상태에서 구상된 환상적인 그림\"이라 불렀다. 그는 \"그림의 환각적인 성격과 격렬하게 표현된 형태\"에 대해 썼지만, 이 그림이 반 고흐의 무력한 발작 중에 그려진 것은 아니라는 점을 분명히 했다. 뢰브그렌은 반 고흐의 \"내세에 대한 종교적 경향의 갈망\"을 월트 휘트먼의 시에 비교했다. 그는 《별이 빛나는 밤》을 \"예술가가 우주에 완전히 흡수되는 것을 상징하는 무한히 표현적인 그림\"이며, \"영원의 문턱에 서 있는 잊을 수 없는 감각을 선사하는 그림\"이라 부른다. 뢰브그렌은 이 그림을 묵시록적 비전으로 본 샤피로의 \"설득력 있는 해석\"을 찬양하며 구약성경 창세기에 나오는 요셉의 꿈 속 11개의 별에 관한 상징주의 이론을 전개했다. 뢰브그렌은 별이 빛나는 밤의 회화적 요소들이 \"순수하게 상징적인 용어로 시각화되었다\"라고 주장하며 \"사이프러스는 지중해 국가들에서 죽음의 나무이다\"라고 언급했다.",
+        "index": 3
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:9671:049",
+        "source_type": "wikipedia",
+        "title": "빈센트 반 고흐",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B9%88%EC%84%BC%ED%8A%B8_%EB%B0%98_%EA%B3%A0%ED%9D%90",
+        "text": "실제로 그는 그곳에 도착하자마자 전체적인 효과에서 상호상승을 이룰 수 있도록 하기 위해서 보색적인 대비를 이루면서 나란히 사용했던 순수하고, 강력한 색채로 그림을 그렸다. 그러면서 그는 대상의 자연적인 색을 벗어나 색채를 과장하거나, 그가 각각의 그림을 위해서 발전시킨 색채 체계에 적합하도록 사용했다. 빈센트의 그림에서는 초록색 하늘, 분홍색 구름, 짙은 청색의 길이 있다. 그 자신도 그것에 대해서 적고 있다.\n\n눈부신 색과 강렬한 대조에도 불구하고 반 고흐의 그림은 결코 야하거나 벽보처럼 보이지 않는다. 그는 나머지 색을 약화시키거나 결합시키는 중간 색조를 사용함으로써 조화로운 전체 효과를 만들어낸다.\n\n그 이외에도 색채는 빈센트 반 고흐에게는 상징적 기능도 지니고 있다. 《밤의 카페》(1888년)처럼 색채는 분위기를 표현해야만 한다고 한다.",
+        "index": 4
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:9671:051",
+        "source_type": "wikipedia",
+        "title": "빈센트 반 고흐",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B9%88%EC%84%BC%ED%8A%B8_%EB%B0%98_%EA%B3%A0%ED%9D%90",
+        "text": "후기에 제작된 오베르의 풍경화에 대해서 그는 다음과 같이 적었다.\n\n화가는 형식과 색채를 변화시킴으로써 바라던 표현의 강렬함을 달성할 수 있었다. 형식의 경우에 반 고흐는 단순화를 향해 움직여 간 반면에 색채는 점점 강화시켰다.\n그 밖에도 반 고흐는 다양한 상징을 통해서 자신을 표현했다. 많은 그림에서 그는 언어를 통해서 말할 수 없었던 것을 상징적으로 표현했다. 전래된 상징 이외에 그는 무엇보다도 개인적인 상징 언어를 사용했다. 그 상징 언어의 의미는 그의 생애, 사고와 감정 세계에 대한 앎을 통해서만 이해될 수 있다. 스케치 판, 파이프, 양파, 봉랍이 있는 정물화에서 그는 그에게 도움이 되었던 물건들을 배열했다. 건강 지침서와 그 책에서 불면증에 대해서 좋다고 권해준 양파, 그가 좋아하던 파이프와 담배통, 테오가 보낸 편지 한 통과 친구와의 밀접한 결합을 상징하는 봉랍, 삶의 불꽃이 아직 꺼지지 않았다는 것을 나타내고 있는 불타고 있는 촛대, 금주의 상징인 빈 포도주 병 등이 그와 같은 대상들이었다.\n《달이 빛나는 밤의 산책》(1890년)에서는 달이 솟아 오를 때 올리브 정원과 사이프러스 나무가 있는 풍경을 산책하는 한 쌍의 사람이 보인다. 남자 인물은 붉은 머리카락과 수염으로 화가 자신의 모습과 같은 특징으로 표현되어 있다. 그 그림은 여인과 함께 하는 '진실한' 삶과 그것의 대용인 자연과 자연을 표현하는 예술에 대한 빈센트의 소원을 동시에 표현한 것이다.\n\n\n빈센트 반 고흐와 스케치",
+        "index": 5
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:743095:008",
+        "source_type": "wikipedia",
+        "title": "후기인상주의",
+        "url": "https://ko.wikipedia.org/wiki/%ED%9B%84%EA%B8%B0%EC%9D%B8%EC%83%81%EC%A3%BC%EC%9D%98",
+        "text": "각주\n\n\n출처\nBowness, Alan, et alt.: Post-Impressionism. Cross-Currents in European Painting, Royal Academy of Arts & Weidenfeld and Nicolson, London 1979 ISBN 0-297-77713-0\n\n\n추가 자료\nManet and the Post-Impressionists (exh. cat. by R. Fry and D. MacCarthy, London, Grafton Gals, 1910–11)\nThe Second Post-Impressionist Exhibition (exh. cat. by R. Fry, London, Grafton Gals, 1912)\nJ. Rewald. Post-Impressionism: From Van Gogh to Gauguin (New York, 1956, rev. 3/1978)\nF. Elgar. The Post-Impressionists (Oxford, 1977)\nPost-Impressionism: Cross-currents in European Painting (exh. cat., ed. J. House and M. A. Stevens; London, RA, 1979–80)\nB. Thomson. The Post-Impressionists (Oxford and New York, 1983, rev. 2/1990)\nJ. Rewald. Studies in Post-Impressionism (London, 1986)\nBeyond Impressionism, exhibit at Columbus Museum of Art, October 21, 2017 – January 21, 2018 Beyond Impressionism Exhibition at Columbus Museum of Art 보관됨 2019-07-12 - 웨이백 머신\n\n\n외부 링크",
+        "index": 6
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:4103908:000",
+        "source_type": "wikipedia",
+        "title": "빈센트 반 고흐의 작품 목록",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B9%88%EC%84%BC%ED%8A%B8_%EB%B0%98_%EA%B3%A0%ED%9D%90%EC%9D%98_%EC%9E%91%ED%92%88_%EB%AA%A9%EB%A1%9D",
+        "text": "이 문서는 네덜란드 화가 빈센트 반 고흐(1853–1890)의 그림 및 기타 작품 목록이다. 다만, 모든 목록이 다 포함되지 않은, 미완성 목록이다.\n그의 생전에는 거의 인정받지 못했지만, 그의 명성은 사망 후 몇 년 만에 급격히 높아졌다. 전해지는 바에 따르면 반 고흐는 생전에 그림 한 점만 팔았다. 그 작품은 화가이자 미술품 수집가인 아나 보슈가 400 프랑스 프랑에 구입한 《붉은 포도밭》이었다. 오늘날 그는 역사상 가장 위대한 화가 중 한 명이자 근대 미술의 기초에 중요한 공헌을 한 인물로 널리 존경받고 있다. 반 고흐는 20대 후반까지는 그림을 그리지 않았지만, 마지막 2년 동안 잘 알려진 작품 대부분을 제작하였다. 그는 약 900점의 그림과 1,100점의 드로잉 및 스케치를 포함하여 2,000점 이상의 예술 작품을 제작했다. 2013년에 발견된 《몽마주르의 일몰》은 1928년 이후 처음으로 새롭게 확인된 반 고흐의 대형 그림이다.\n오늘날 그의 작품 중 많은 작품들이— 수많은 자화상, 풍경화, 초상화 및 해바라기를 포함하여 — 세계에서 가장 잘 알려져 있고 비싼 예술 작품이다. 1987년 3월 30일, 《붓꽃》은 소더비스에서 기록적인 5천3백9십만 달러에 판매되었고, 1990년 5월 15일, 《가셰 박사의 초상》은 크리스티스에서 8천2백5십만 미국 달러에 팔렸다. 이는 2004년 피카소 그림에 의해 깨질 때까지 최고의 기록이었다.\n암스테르담의 반 고흐 미술관은 반 고흐와 그의 동시대 예술가들의 작품에 헌정되어 있다. 네덜란드 오테를로에 있는 크뢸러 뮐러 미술관도 그의 그림을 상당량 소장하고 있다. 목록은 연도별로, 그 다음 카탈로그 번호별로 정렬되어 있다. 반 고흐 작품의 더 정확한 연대 측정은 종종 어렵지만, 일반적으로 얀 훌스커의 카탈로그 번호가 시간순으로 더 정확하다.\n\n\n그림 (헤이그-드렌터주)\n여기에 나열된 모든 작품은 달리 표시하지 않는 한 캔버스 유화이다.\n\n\n그림 (뉘넌-안트베르펜)\n\n\n그림 (파리)\n\n\n그림 (아를)\n\n\n회화 (생레미)",
+        "index": 7
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:743095:007",
+        "source_type": "wikipedia",
+        "title": "후기인상주의",
+        "url": "https://ko.wikipedia.org/wiki/%ED%9B%84%EA%B8%B0%EC%9D%B8%EC%83%81%EC%A3%BC%EC%9D%98",
+        "text": "주요 후기인상주의 예술가 갤러리\n\n\n같이 보기\n서양 미술사 시대 구분\n입체주의\n카피스트\n신인상주의\n표현주의\n야수파\n회화의 역사\n서양화\n\n\n각주\n\n\n출처\nBowness, Alan, et alt.: Post-Impressionism. Cross-Currents in European Painting, Royal Academy of Arts & Weidenfeld and Nicolson, London 1979 ISBN 0-297-77713-0",
+        "index": 8
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:4139956:007",
+        "source_type": "wikipedia",
+        "title": "생레미 생폴 요양원 (반 고흐)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%83%9D%EB%A0%88%EB%AF%B8_%EC%83%9D%ED%8F%B4_%EC%9A%94%EC%96%91%EC%9B%90_(%EB%B0%98_%EA%B3%A0%ED%9D%90)",
+        "text": "꽃\n생레미에서의 체류가 끝나가고 오베르쉬르우아즈로 떠날 날이 다가오자, 반 고흐는 꽃을 그리며 낙관과 열정을 표현했다. 반 고흐가 이 작업을 하던 무렵, 그는 어머니에게 \"말씀하신 대로 건강을 위해서는 정원에서 일하고 꽃이 자라는 것을 보는 것이 매우 필요합니다\"라고 썼다. 여동생 빌에게는 \"생레미에서의 마지막 날들에 나는 미친 듯이 그림을 그렸다. 커다란 꽃다발들, 보라색 붓꽃, 커다란 장미 꽃다발들 등등\"이라고 썼다.\n\n\n붓꽃\n\n반 고흐는 요양원 정원에 있는 붓꽃을 보고 《붓꽃》을 그렸다. 이 그림은 클로즈업된 시점, 넓은 면적의 밝은 색상, 프레임의 경계를 넘어 넘쳐날 듯한 붓꽃의 모습 등 일본의 우키요에 목판 인쇄의 영향을 받은 것으로 보인다. 그는 이 그림을 습작으로 여겼는데, 아마도 그래서 알려진 소묘가 없는 듯하다. 하지만 반 고흐의 동생 테오는 이를 높이 평가하여 1889년 9월 앙데팡당 연례 전시회에 즉시 출품했다. 그는 빈센트에게 전시회 소식을 전하며 \"[이 그림은] 멀리서도 눈을 사로잡습니다. 붓꽃은 공기와 생명력이 가득한 아름다운 습작이네요.\"라고 썼다.\n두 번째 그림의 주제는 중앙에 멋지게 자리 잡고 있는 한 송이의 붓꽃이다. 태양의 광선처럼 붓꽃 주위로 붓질이 퍼져 나간다. 한 송이의 만개한 꽃이 있는 이 그림은 꽃이 가득한 《붓꽃》보다 먼저 그려졌을 가능성이 있다.\n\n\n장미",
+        "index": 9
+      },
+      {
+        "chunk_id": "vangogh_starry_night_1889:4139956:008",
+        "source_type": "wikipedia",
+        "title": "생레미 생폴 요양원 (반 고흐)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%83%9D%EB%A0%88%EB%AF%B8_%EC%83%9D%ED%8F%B4_%EC%9A%94%EC%96%91%EC%9B%90_(%EB%B0%98_%EA%B3%A0%ED%9D%90)",
+        "text": "장미\n\n\n라일락\n반 고흐가 《붓꽃》을 작업할 때, 그는 정원의 풍경을 담은 《라일락》도 함께 작업했다. 이 그림을 소장하고 있는 에르미타시 박물관은 다음과 같이 묘사한다. \"반 고흐는 요양원 정원의 《라일락 덤불》을 그렸는데, 끊어지고 분리된 붓질과 진동하는 형태는 인상주의를 상기시키면서도 인상주의자들이 알지 못했던 공간적 역동성을 보여준다. 이 덤불은 강력하고 생생한 에너지와 극적인 표현으로 가득 차 있다. 수수한 자연의 모티브는 거장의 기질과 찬란한 감정으로 변형되었다. 무성하게 자란 정원의 이 조각에서 우리는 자연의 모든 생명력을 발견한다. 반 고흐는 인상주의를 거부함으로써 자신만의 예술적 언어를 창조하여 세상에 대한 예술가의 낭만적이고 열정적이며 깊이 있는 극적인 인식을 표현했다.\"\n\n\n꽃 정물화\n반 고흐는 생레미에 머무는 동안 정물화를 그리지 않다가, 생레미 체류 마지막 달에 네 점의 강렬한 붓꽃과 장미 꽃다발을 그렸다. 여동생 빌에게 그는 \"생레미에서의 마지막 날들에 나는 미친 듯이 일했다. 커다란 꽃다발들, 보라색 붓꽃, 커다란 장미 꽃다발들 등등\"이라고 썼다. 반 고흐의 어머니는 1907년 사망할 때까지 세로 버전의 붓꽃과 장미 그림들을 소유하고 있었으며, 현재 메트로폴리탄 미술관이 소장하고 있다.\n\n\n붓꽃이 담긴 꽃병\n\n붓꽃 그림 하나는 보라색 붓꽃 뭉치를 조화로운 분홍색 배경에 배치했다. 불행하게도 시간이 지나면서 분홍색 배경은 거의 흰색으로 변했다. 다른 그림에서는 대비되는 노란색 배경을 사용했다.\n\n\n장미가 담긴 꽃병",
+        "index": 10
+      }
+    ],
+    "color_analysis": {
+      "artwork_id": "vangogh_starry_night_1889",
+      "image_file": "vangogh_starry_night_1889.jpg",
+      "palette": [
+        {
+          "hex": "#222628",
+          "ratio": 24.09
+        },
+        {
+          "hex": "#46618D",
+          "ratio": 24.07
+        },
+        {
+          "hex": "#6C8498",
+          "ratio": 21.36
+        },
+        {
+          "hex": "#334164",
+          "ratio": 18.77
+        },
+        {
+          "hex": "#A2A986",
+          "ratio": 11.71
+        }
+      ],
+      "average_brightness": 90.56,
+      "brightness_contrast": 118.91,
+      "method": "KMeans RGB clustering (5 colors)"
+    },
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "valid_citation_numbers": true,
+    "reported_hex": [
+      "#222628",
+      "#334164",
+      "#46618D",
+      "#6C8498",
+      "#A2A986"
+    ],
+    "hex_match": true,
+    "metadata_source": true,
+    "wiki_source": true,
+    "image_source": true
+  },
+  "status": "completed"
+}

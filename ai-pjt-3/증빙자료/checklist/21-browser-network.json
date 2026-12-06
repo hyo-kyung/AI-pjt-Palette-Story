@@ -1,0 +1,71 @@
+{
+  "source": "Chrome Playwright response events, only application endpoints",
+  "methodsPathsAndStatus": [
+    {
+      "method": "GET",
+      "path": "/api/artworks",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/chat",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/plans",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/plans",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans/3abe3b3b-dc58-4e70-80bc-253903dcf44a",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/plans/3abe3b3b-dc58-4e70-80bc-253903dcf44a",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans/3abe3b3b-dc58-4e70-80bc-253903dcf44a",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/plans/3abe3b3b-dc58-4e70-80bc-253903dcf44a",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/chat",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/chat",
+      "status": 200
+    }
+  ],
+  "envRouteStatus": 404
+}

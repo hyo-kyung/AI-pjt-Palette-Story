@@ -1,0 +1,179 @@
+{
+  "checked_at": "2026-10-23T14:56:06",
+  "production_data_modified": false,
+  "error_cases": [
+    {
+      "name": "missing_key",
+      "errors": [
+        "API 키가 설정되지 않았습니다. src/.env의 GMS_KEY 설정을 확인해 주세요."
+      ],
+      "warnings": [
+        "먼저 `python src/index_artworks.py`를 실행하세요."
+      ],
+      "captions": [
+        "COLLECTION / 소장품",
+        "AI DISCOVERY / 작품 탐색",
+        "명화 메타데이터: 0건",
+        "Wikipedia 청크: 0개",
+        "PALETTE STORY / COLLECTION",
+        "작품을 넘겨 감상하거나, 상단 패널에서 원하는 작품과 색상을 검색해 보세요.",
+        "Piet Mondrian · 1935년"
+      ],
+      "exceptions": 0,
+      "passed": true
+    },
+    {
+      "name": "empty_index",
+      "errors": [],
+      "warnings": [
+        "먼저 `python src/index_artworks.py`를 실행하세요."
+      ],
+      "captions": [
+        "COLLECTION / 소장품",
+        "AI DISCOVERY / 작품 탐색",
+        "명화 메타데이터: 0건",
+        "Wikipedia 청크: 0개",
+        "PALETTE STORY / COLLECTION",
+        "작품을 넘겨 감상하거나, 상단 패널에서 원하는 작품과 색상을 검색해 보세요.",
+        "Piet Mondrian · 1935년"
+      ],
+      "exceptions": 0,
+      "passed": true
+    },
+    {
+      "name": "search_exception_nonexposure",
+      "errors": [
+        "작품 검색에 실패했습니다. 잠시 후 다시 시도해 주세요."
+      ],
+      "warnings": [
+        "먼저 `python src/index_artworks.py`를 실행하세요."
+      ],
+      "captions": [
+        "COLLECTION / 소장품",
+        "AI DISCOVERY / 작품 탐색",
+        "명화 메타데이터: 0건",
+        "Wikipedia 청크: 0개",
+        "PALETTE STORY / COLLECTION",
+        "작품을 넘겨 감상하거나, 상단 패널에서 원하는 작품과 색상을 검색해 보세요.",
+        "Piet Mondrian · 1935년"
+      ],
+      "exceptions": 0,
+      "passed": true
+    }
+  ],
+  "timing_runs": [
+    {
+      "run": 1,
+      "seconds": 46.457,
+      "status": [
+        {
+          "label": "Wikipedia 문서 확인 완료",
+          "state": "complete"
+        }
+      ],
+      "events": [
+        {
+          "kind": "spinner_enter",
+          "label": "근거 문서를 검색하고 답변을 작성하는 중...",
+          "at": 194781.3970018
+        },
+        {
+          "kind": "status_enter",
+          "label": "관련 Wikipedia 문서를 확인하고 있습니다...",
+          "at": 194781.3975956
+        },
+        {
+          "kind": "status_update",
+          "label": "Wikipedia 문서 확인 완료",
+          "state": "complete",
+          "at": 194819.061645
+        },
+        {
+          "kind": "spinner_exit",
+          "at": 194827.11257
+        }
+      ],
+      "answer": "《별이 빛나는 밤》은 빈센트 반 고흐가 1889년 6월에 제작한 유화로, 생레미드프로방스의 정신병원에 머물던 시기의 작업입니다.[근거 1, 2]\n\nWikipedia에 따르면 이 작품은 반 고흐가 1889년 5월 8일 자발적으로 입원한 생폴드모졸 정신병원에서 지내던 가운데, 2층 침실의 동쪽 창밖으로 보이는 해 뜨기 직전 풍경에서 영감을 받아 1889년 6월 중순경 제작되었습니다.[근거 2] 그는 이곳에서 1층 작업실도 사용할 수 있었고, 1년 동안 머무르며 《붓꽃》, 《자화상》, 《별이 빛나는 밤》 등 여러 작품을 완성했습니다.[근거 2]\n\n또한 이 그림은 실제 창밖 풍경을 그대로 옮긴 것이 아니라, 그 풍경에 상상의 마을을 더해 구성한 작품입니다.[근거 2] 전경의 사이프러스 나무는 실제보다 과장되어 있으며, 반 고흐는 편지에서 이 나무들을 상징적 의미보다는 미학적 관점에서 보았다고 전해집니다.[근거 2] 그림 속 천체 가운데 금성은 당시 실제 하늘에서 볼 수 있었지만, 달의 묘사는 천문학적으로 정확하지 않다고 설명됩니다.[근거 2]\n\n제작 배경에 대한 해석으로는, 일부 연구자들이 실제 밤하늘의 별자리와의 관련성을 논의했고, 다른 이들은 성서나 종교적 상징성을 제기하기도 합니다.[근거 2, 3] 다만 이런 상징 해석들은 학자들의 견해로 소개되며, 작품의 확정된 제작 의도로 단정되지는 않습니다.[근거 3]",
+      "sources": [
+        {
+          "index": 1,
+          "indices": [
+            1
+          ],
+          "title": "The Starry Night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "source_type": "artwork_meta"
+        },
+        {
+          "index": 2,
+          "indices": [
+            2,
+            3
+          ],
+          "title": "별이 빛나는 밤",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%84%EC%9D%B4_%EB%B9%9B%EB%82%98%EB%8A%94_%EB%B0%A4",
+          "source_type": "wikipedia"
+        }
+      ],
+      "chat_messages": 2
+    },
+    {
+      "run": 2,
+      "seconds": 66.221,
+      "status": [
+        {
+          "label": "Wikipedia 문서 확인 완료",
+          "state": "complete"
+        }
+      ],
+      "events": [
+        {
+          "kind": "spinner_enter",
+          "label": "근거 문서를 검색하고 답변을 작성하는 중...",
+          "at": 194827.8916504
+        },
+        {
+          "kind": "status_enter",
+          "label": "관련 Wikipedia 문서를 확인하고 있습니다...",
+          "at": 194827.8923266
+        },
+        {
+          "kind": "status_update",
+          "label": "Wikipedia 문서 확인 완료",
+          "state": "complete",
+          "at": 194863.4746732
+        },
+        {
+          "kind": "spinner_exit",
+          "at": 194893.3333486
+        }
+      ],
+      "answer": "빈센트 반 고흐의 《별이 빛나는 밤》은 1889년 6월에 제작된 유화로, 생레미드프로방스의 정신병원에 머물던 시기에 그려졌습니다.[근거 1, 2] 반 고흐는 1889년 5월 8일, 정신적 쇠약과 자해 사건 이후 자발적으로 생폴드모졸 정신병원에 입원했고, 그곳에서 2층 침실과 1층 작업실을 사용하며 작업했습니다.[근거 2]\n\nWikipedia에 따르면 이 작품은 반 고흐가 정신병원 침실의 동쪽 창밖으로 보이는, 해 뜨기 직전의 풍경에서 영감을 받아 1889년 6월 중순에 제작한 것입니다.[근거 2] 다만 화면 속 마을은 실제로 창밖에 보이는 풍경이 아니라, 스케치를 바탕으로 상상해 더한 요소입니다.[근거 2] 따라서 이 작품은 실제 관찰한 하늘과 풍경을 바탕으로 하면서도, 일부는 작가의 상상에 의해 재구성된 장면이라고 설명할 수 있습니다.[근거 1, 2]\n\n또한 Wikipedia는 그림 속 금성은 당시 실제 하늘에서 볼 수 있었지만, 달의 묘사는 천문학적으로 정확하지 않다고 설명합니다.[근거 2] 전경의 사이프러스 나무 역시 실제보다 과장되어 있으며, 반 고흐는 편지에서 이 나무들을 상징적이라기보다 미학적인 관점에서 보았다고 전해집니다.[근거 2]\n\n해석 면에서는, 일부 미술사학자들이 종교적·상징주의적 의미를 읽어내기도 했습니다.[근거 3] 예를 들어 로런 소스는 이 작품을 반 고흐의 종교적 감정이 승화된 이미지로 보았고, 달에 대해 “위안”의 상징성을 말했습니다.[근거 3] 다만 이런 부분은 후대 연구자의 해석으로 제시된 것이며, 제작 배경의 기본 사실은 정신병원 창밖 풍경과 반 고흐의 상상적 재구성에 있습니다.[근거 2, 3]",
+      "sources": [
+        {
+          "index": 1,
+          "indices": [
+            1
+          ],
+          "title": "The Starry Night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "source_type": "artwork_meta"
+        },
+        {
+          "index": 2,
+          "indices": [
+            2,
+            3
+          ],
+          "title": "별이 빛나는 밤",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%84%EC%9D%B4_%EB%B9%9B%EB%82%98%EB%8A%94_%EB%B0%A4",
+          "source_type": "wikipedia"
+        }
+      ],
+      "chat_messages": 4
+    }
+  ],
+  "checklist13_pass": true,
+  "error_nonexposure_pass": true,
+  "status": "completed"
+}

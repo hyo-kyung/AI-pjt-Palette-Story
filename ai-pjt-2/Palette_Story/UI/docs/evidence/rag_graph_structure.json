@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    "__end__",
+    "__start__",
+    "generate",
+    "retrieve"
+  ],
+  "edges": [
+    {
+      "source": "__start__",
+      "target": "retrieve"
+    },
+    {
+      "source": "retrieve",
+      "target": "generate"
+    },
+    {
+      "source": "generate",
+      "target": "__end__"
+    }
+  ]
+}

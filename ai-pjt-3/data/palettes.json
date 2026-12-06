@@ -1,0 +1,2054 @@
+{
+  "aic:65821": {
+    "title": "Composition (No. 1) Gray-Red",
+    "artist": "Piet Mondrian",
+    "source_url": "https://www.artic.edu/artworks/65821",
+    "palette": [
+      {
+        "hex": "#E6E5E2",
+        "ratio": 62.47
+      },
+      {
+        "hex": "#C0BFC1",
+        "ratio": 27.37
+      },
+      {
+        "hex": "#22181C",
+        "ratio": 6.98
+      },
+      {
+        "hex": "#767070",
+        "ratio": 1.89
+      },
+      {
+        "hex": "#CF492A",
+        "ratio": 1.3
+      }
+    ]
+  },
+  "aic:109819": {
+    "title": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray",
+    "artist": "Piet Mondrian",
+    "source_url": "https://www.artic.edu/artworks/109819",
+    "palette": [
+      {
+        "hex": "#E9EAEA",
+        "ratio": 61.74
+      },
+      {
+        "hex": "#D4D7D9",
+        "ratio": 25.09
+      },
+      {
+        "hex": "#DBC65D",
+        "ratio": 5.19
+      },
+      {
+        "hex": "#060505",
+        "ratio": 5.05
+      },
+      {
+        "hex": "#21336D",
+        "ratio": 2.93
+      }
+    ]
+  },
+  "aic:198905": {
+    "title": "Still Life with Ostrich Egg Cup and the Whitfield Heirlooms",
+    "artist": "Pieter Gerritsz. van Roestraeten",
+    "source_url": "https://www.artic.edu/artworks/198905",
+    "palette": [
+      {
+        "hex": "#25231E",
+        "ratio": 47.99
+      },
+      {
+        "hex": "#1B1A18",
+        "ratio": 40.24
+      },
+      {
+        "hex": "#423427",
+        "ratio": 7.59
+      },
+      {
+        "hex": "#635645",
+        "ratio": 3.3
+      },
+      {
+        "hex": "#978A6D",
+        "ratio": 0.88
+      }
+    ]
+  },
+  "aic:228951": {
+    "title": "A Poem from the Shin Kokinshu with Design of Shinobugusa (Moss Fern)",
+    "artist": "Kôetsu",
+    "source_url": "https://www.artic.edu/artworks/228951",
+    "palette": [
+      {
+        "hex": "#E0D0C0",
+        "ratio": 64.73
+      },
+      {
+        "hex": "#D5C4B0",
+        "ratio": 19.93
+      },
+      {
+        "hex": "#B3A38E",
+        "ratio": 8.51
+      },
+      {
+        "hex": "#8B7C67",
+        "ratio": 6.06
+      },
+      {
+        "hex": "#37312B",
+        "ratio": 0.77
+      }
+    ]
+  },
+  "aic:14586": {
+    "title": "The Poet's Garden",
+    "artist": "Vincent van Gogh",
+    "source_url": "https://www.artic.edu/artworks/14586",
+    "palette": [
+      {
+        "hex": "#394A21",
+        "ratio": 27.77
+      },
+      {
+        "hex": "#4B5F24",
+        "ratio": 25.25
+      },
+      {
+        "hex": "#929947",
+        "ratio": 21.79
+      },
+      {
+        "hex": "#213020",
+        "ratio": 13.43
+      },
+      {
+        "hex": "#6F6C2B",
+        "ratio": 11.75
+      }
+    ]
+  },
+  "aic:9021": {
+    "title": "The Bewitched Mill",
+    "artist": "Franz Marc",
+    "source_url": "https://www.artic.edu/artworks/9021",
+    "palette": [
+      {
+        "hex": "#CBD1D2",
+        "ratio": 25.85
+      },
+      {
+        "hex": "#276272",
+        "ratio": 21.85
+      },
+      {
+        "hex": "#879CA0",
+        "ratio": 18.52
+      },
+      {
+        "hex": "#373D38",
+        "ratio": 18.04
+      },
+      {
+        "hex": "#AA5B43",
+        "ratio": 15.74
+      }
+    ]
+  },
+  "aic:16571": {
+    "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+    "artist": "Claude Monet",
+    "source_url": "https://www.artic.edu/artworks/16571",
+    "palette": [
+      {
+        "hex": "#747D7F",
+        "ratio": 24.98
+      },
+      {
+        "hex": "#939AA0",
+        "ratio": 22.33
+      },
+      {
+        "hex": "#515D64",
+        "ratio": 19.94
+      },
+      {
+        "hex": "#BCBBBF",
+        "ratio": 19.63
+      },
+      {
+        "hex": "#2D353D",
+        "ratio": 13.12
+      }
+    ]
+  },
+  "aic:36678": {
+    "title": "Girl with Cherries",
+    "artist": "Eva Gonzalès",
+    "source_url": "https://www.artic.edu/artworks/36678",
+    "palette": [
+      {
+        "hex": "#251411",
+        "ratio": 59.87
+      },
+      {
+        "hex": "#DCCFB9",
+        "ratio": 12.15
+      },
+      {
+        "hex": "#B1A38D",
+        "ratio": 10.87
+      },
+      {
+        "hex": "#524131",
+        "ratio": 9.08
+      },
+      {
+        "hex": "#80745E",
+        "ratio": 8.03
+      }
+    ]
+  },
+  "aic:53058": {
+    "title": "Forêt de Compiègne",
+    "artist": "Berthe Morisot",
+    "source_url": "https://www.artic.edu/artworks/53058",
+    "palette": [
+      {
+        "hex": "#8C925E",
+        "ratio": 32.65
+      },
+      {
+        "hex": "#A1A36D",
+        "ratio": 29.81
+      },
+      {
+        "hex": "#6E7F52",
+        "ratio": 18.72
+      },
+      {
+        "hex": "#B2BA8F",
+        "ratio": 11.64
+      },
+      {
+        "hex": "#446038",
+        "ratio": 7.19
+      }
+    ]
+  },
+  "aic:56905": {
+    "title": "Nocturne: Blue and Gold—Southampton Water",
+    "artist": "James McNeill Whistler",
+    "source_url": "https://www.artic.edu/artworks/56905",
+    "palette": [
+      {
+        "hex": "#565443",
+        "ratio": 28.38
+      },
+      {
+        "hex": "#616252",
+        "ratio": 26.03
+      },
+      {
+        "hex": "#707160",
+        "ratio": 22.41
+      },
+      {
+        "hex": "#838471",
+        "ratio": 11.73
+      },
+      {
+        "hex": "#464433",
+        "ratio": 11.46
+      }
+    ]
+  },
+  "aic:65709": {
+    "title": "The Artist in His Studio",
+    "artist": "James McNeill Whistler",
+    "source_url": "https://www.artic.edu/artworks/65709",
+    "palette": [
+      {
+        "hex": "#7C7359",
+        "ratio": 36.39
+      },
+      {
+        "hex": "#71664C",
+        "ratio": 33.07
+      },
+      {
+        "hex": "#60533B",
+        "ratio": 14.62
+      },
+      {
+        "hex": "#90805F",
+        "ratio": 10.45
+      },
+      {
+        "hex": "#A59875",
+        "ratio": 5.47
+      }
+    ]
+  },
+  "aic:80084": {
+    "title": "The Crucifixion",
+    "artist": "Francisco de Zurbarán",
+    "source_url": "https://www.artic.edu/artworks/80084",
+    "palette": [
+      {
+        "hex": "#0F0B02",
+        "ratio": 80.08
+      },
+      {
+        "hex": "#322815",
+        "ratio": 6.45
+      },
+      {
+        "hex": "#C6AC8C",
+        "ratio": 5.1
+      },
+      {
+        "hex": "#5C4C34",
+        "ratio": 4.47
+      },
+      {
+        "hex": "#8E7B64",
+        "ratio": 3.9
+      }
+    ]
+  },
+  "aic:81555": {
+    "title": "Lunch at the Restaurant Fournaise (The Rowers' Lunch)",
+    "artist": "Pierre-Auguste Renoir",
+    "source_url": "https://www.artic.edu/artworks/81555",
+    "palette": [
+      {
+        "hex": "#A1B1A8",
+        "ratio": 24.88
+      },
+      {
+        "hex": "#497166",
+        "ratio": 22.77
+      },
+      {
+        "hex": "#6D9393",
+        "ratio": 19.78
+      },
+      {
+        "hex": "#22414D",
+        "ratio": 18.54
+      },
+      {
+        "hex": "#898E68",
+        "ratio": 14.03
+      }
+    ]
+  },
+  "aic:95654": {
+    "title": "Near the Lake",
+    "artist": "Pierre-Auguste Renoir",
+    "source_url": "https://www.artic.edu/artworks/95654",
+    "palette": [
+      {
+        "hex": "#869576",
+        "ratio": 24.66
+      },
+      {
+        "hex": "#557A64",
+        "ratio": 22.14
+      },
+      {
+        "hex": "#2E473E",
+        "ratio": 21.5
+      },
+      {
+        "hex": "#685443",
+        "ratio": 19.44
+      },
+      {
+        "hex": "#A9B6B1",
+        "ratio": 12.25
+      }
+    ]
+  },
+  "aic:100476": {
+    "title": "Beach at Cabasson (Baigne-Cul)",
+    "artist": "Henri Edmond Cross",
+    "source_url": "https://www.artic.edu/artworks/100476",
+    "palette": [
+      {
+        "hex": "#E3D5C9",
+        "ratio": 28.67
+      },
+      {
+        "hex": "#AEB2C9",
+        "ratio": 25.32
+      },
+      {
+        "hex": "#848BAF",
+        "ratio": 20.72
+      },
+      {
+        "hex": "#C7A796",
+        "ratio": 12.91
+      },
+      {
+        "hex": "#987265",
+        "ratio": 12.38
+      }
+    ]
+  },
+  "aic:110759": {
+    "title": "Alessandro de' Medici",
+    "artist": "Pontormo, (Jacopo Carrucci)",
+    "source_url": "https://www.artic.edu/artworks/110759",
+    "palette": [
+      {
+        "hex": "#14100C",
+        "ratio": 41.03
+      },
+      {
+        "hex": "#292117",
+        "ratio": 33.44
+      },
+      {
+        "hex": "#653B24",
+        "ratio": 11.4
+      },
+      {
+        "hex": "#965E41",
+        "ratio": 7.75
+      },
+      {
+        "hex": "#D99C72",
+        "ratio": 6.38
+      }
+    ]
+  },
+  "aic:111478": {
+    "title": "Portrait of Dr. William McNeill Whistler",
+    "artist": "James McNeill Whistler",
+    "source_url": "https://www.artic.edu/artworks/111478",
+    "palette": [
+      {
+        "hex": "#584935",
+        "ratio": 32.65
+      },
+      {
+        "hex": "#776B56",
+        "ratio": 22.18
+      },
+      {
+        "hex": "#675B47",
+        "ratio": 20.87
+      },
+      {
+        "hex": "#463A2C",
+        "ratio": 12.63
+      },
+      {
+        "hex": "#8B7B62",
+        "ratio": 11.67
+      }
+    ]
+  },
+  "aic:152851": {
+    "title": "Sketch for The Revolt of Cairo",
+    "artist": "Anne-Louis Girodet de Roussy-Trioson",
+    "source_url": "https://www.artic.edu/artworks/152851",
+    "palette": [
+      {
+        "hex": "#211D14",
+        "ratio": 33.3
+      },
+      {
+        "hex": "#4F2E19",
+        "ratio": 28.29
+      },
+      {
+        "hex": "#795226",
+        "ratio": 19.84
+      },
+      {
+        "hex": "#9E814B",
+        "ratio": 14.03
+      },
+      {
+        "hex": "#C8B47D",
+        "ratio": 4.54
+      }
+    ]
+  },
+  "aic:25865": {
+    "title": "The Herring Net",
+    "artist": "Winslow Homer",
+    "source_url": "https://www.artic.edu/artworks/25865",
+    "palette": [
+      {
+        "hex": "#857861",
+        "ratio": 33.62
+      },
+      {
+        "hex": "#706753",
+        "ratio": 26.38
+      },
+      {
+        "hex": "#27261F",
+        "ratio": 19.06
+      },
+      {
+        "hex": "#444B3F",
+        "ratio": 14.73
+      },
+      {
+        "hex": "#9A9D85",
+        "ratio": 6.21
+      }
+    ]
+  },
+  "aic:28849": {
+    "title": "A City Park",
+    "artist": "William Merritt Chase",
+    "source_url": "https://www.artic.edu/artworks/28849",
+    "palette": [
+      {
+        "hex": "#CFBD9A",
+        "ratio": 39.64
+      },
+      {
+        "hex": "#93A561",
+        "ratio": 21.86
+      },
+      {
+        "hex": "#64774D",
+        "ratio": 15.15
+      },
+      {
+        "hex": "#DBD9D3",
+        "ratio": 12.79
+      },
+      {
+        "hex": "#3A4930",
+        "ratio": 10.56
+      }
+    ]
+  },
+  "aic:64729": {
+    "title": "Early Morning, Tarpon Springs",
+    "artist": "George Inness",
+    "source_url": "https://www.artic.edu/artworks/64729",
+    "palette": [
+      {
+        "hex": "#433626",
+        "ratio": 29.58
+      },
+      {
+        "hex": "#5C513C",
+        "ratio": 27.44
+      },
+      {
+        "hex": "#9D9790",
+        "ratio": 18.29
+      },
+      {
+        "hex": "#74736C",
+        "ratio": 14.27
+      },
+      {
+        "hex": "#835932",
+        "ratio": 10.41
+      }
+    ]
+  },
+  "aic:76571": {
+    "title": "View of Cotopaxi",
+    "artist": "Frederic Edwin Church",
+    "source_url": "https://www.artic.edu/artworks/76571",
+    "palette": [
+      {
+        "hex": "#79806F",
+        "ratio": 33.57
+      },
+      {
+        "hex": "#272215",
+        "ratio": 25.37
+      },
+      {
+        "hex": "#403520",
+        "ratio": 17.49
+      },
+      {
+        "hex": "#594A33",
+        "ratio": 14.9
+      },
+      {
+        "hex": "#715E46",
+        "ratio": 8.68
+      }
+    ]
+  },
+  "aic:90048": {
+    "title": "Distant View of Niagara Falls",
+    "artist": "Thomas Cole",
+    "source_url": "https://www.artic.edu/artworks/90048",
+    "palette": [
+      {
+        "hex": "#4D3623",
+        "ratio": 34.52
+      },
+      {
+        "hex": "#2C190E",
+        "ratio": 27.94
+      },
+      {
+        "hex": "#75614A",
+        "ratio": 14.26
+      },
+      {
+        "hex": "#D0C4B1",
+        "ratio": 11.97
+      },
+      {
+        "hex": "#9D8C77",
+        "ratio": 11.31
+      }
+    ]
+  },
+  "aic:120154": {
+    "title": "Still Life—Strawberries, Nuts, &c.",
+    "artist": "Raphaelle Peale",
+    "source_url": "https://www.artic.edu/artworks/120154",
+    "palette": [
+      {
+        "hex": "#191511",
+        "ratio": 45.75
+      },
+      {
+        "hex": "#462D18",
+        "ratio": 29.26
+      },
+      {
+        "hex": "#745C3C",
+        "ratio": 18.71
+      },
+      {
+        "hex": "#BFB49E",
+        "ratio": 4.76
+      },
+      {
+        "hex": "#D79A0C",
+        "ratio": 1.51
+      }
+    ]
+  },
+  "aic:156596": {
+    "title": "Fruit Piece",
+    "artist": "Hannah Brown Skeele",
+    "source_url": "https://www.artic.edu/artworks/156596",
+    "palette": [
+      {
+        "hex": "#514C47",
+        "ratio": 43.75
+      },
+      {
+        "hex": "#3E291E",
+        "ratio": 31.69
+      },
+      {
+        "hex": "#7F654E",
+        "ratio": 15.05
+      },
+      {
+        "hex": "#AB5818",
+        "ratio": 4.91
+      },
+      {
+        "hex": "#A08C7A",
+        "ratio": 4.6
+      }
+    ]
+  },
+  "aic:259839": {
+    "title": "This Little Pig Went to Market",
+    "artist": "Lilly Martin Spencer",
+    "source_url": "https://www.artic.edu/artworks/259839",
+    "palette": [
+      {
+        "hex": "#433B29",
+        "ratio": 31.05
+      },
+      {
+        "hex": "#181711",
+        "ratio": 27.57
+      },
+      {
+        "hex": "#7E6E3D",
+        "ratio": 20.35
+      },
+      {
+        "hex": "#B8AB86",
+        "ratio": 11.19
+      },
+      {
+        "hex": "#F3EFE5",
+        "ratio": 9.85
+      }
+    ]
+  },
+  "aic:35620": {
+    "title": "Peonies, Magnolia, and Dandelions",
+    "artist": "Tawaraya Sôtatsu",
+    "source_url": "https://www.artic.edu/artworks/35620",
+    "palette": [
+      {
+        "hex": "#C0B394",
+        "ratio": 46.11
+      },
+      {
+        "hex": "#AC9F82",
+        "ratio": 32.33
+      },
+      {
+        "hex": "#8A8067",
+        "ratio": 12.09
+      },
+      {
+        "hex": "#6D6350",
+        "ratio": 5.73
+      },
+      {
+        "hex": "#D0CEBB",
+        "ratio": 3.74
+      }
+    ]
+  },
+  "aic:149075": {
+    "title": "Envoys Presenting Tribute",
+    "artist": "Su Liupeng",
+    "source_url": "https://www.artic.edu/artworks/149075",
+    "palette": [
+      {
+        "hex": "#C2B593",
+        "ratio": 48.43
+      },
+      {
+        "hex": "#CBBE9F",
+        "ratio": 26.58
+      },
+      {
+        "hex": "#B7AA88",
+        "ratio": 18.98
+      },
+      {
+        "hex": "#998D6D",
+        "ratio": 5.24
+      },
+      {
+        "hex": "#5F5843",
+        "ratio": 0.76
+      }
+    ]
+  },
+  "aic:46477": {
+    "title": "Crested Myna Birds and Chrysanthemums",
+    "artist": "Xugu",
+    "source_url": "https://www.artic.edu/artworks/46477",
+    "palette": [
+      {
+        "hex": "#E6E4CD",
+        "ratio": 44.34
+      },
+      {
+        "hex": "#CDCCAF",
+        "ratio": 36.13
+      },
+      {
+        "hex": "#9B9B83",
+        "ratio": 8.75
+      },
+      {
+        "hex": "#5B5C4C",
+        "ratio": 5.74
+      },
+      {
+        "hex": "#FEFEFD",
+        "ratio": 5.04
+      }
+    ]
+  },
+  "aic:81505": {
+    "title": "Lion Hunt",
+    "artist": "Eugène Delacroix",
+    "source_url": "https://www.artic.edu/artworks/81505",
+    "palette": [
+      {
+        "hex": "#2E2416",
+        "ratio": 36.67
+      },
+      {
+        "hex": "#543D1F",
+        "ratio": 27.0
+      },
+      {
+        "hex": "#615940",
+        "ratio": 22.1
+      },
+      {
+        "hex": "#8C774D",
+        "ratio": 9.21
+      },
+      {
+        "hex": "#7A917F",
+        "ratio": 5.03
+      }
+    ]
+  },
+  "aic:110663": {
+    "title": "The Combat of the Giaour and Hassan",
+    "artist": "Eugène Delacroix",
+    "source_url": "https://www.artic.edu/artworks/110663",
+    "palette": [
+      {
+        "hex": "#2E271E",
+        "ratio": 28.41
+      },
+      {
+        "hex": "#71695A",
+        "ratio": 24.63
+      },
+      {
+        "hex": "#544534",
+        "ratio": 24.13
+      },
+      {
+        "hex": "#92866F",
+        "ratio": 18.5
+      },
+      {
+        "hex": "#C6B497",
+        "ratio": 4.33
+      }
+    ]
+  },
+  "aic:81503": {
+    "title": "Arab Horseman Attacked by a Lion",
+    "artist": "Eugène Delacroix",
+    "source_url": "https://www.artic.edu/artworks/81503",
+    "palette": [
+      {
+        "hex": "#2E251D",
+        "ratio": 45.41
+      },
+      {
+        "hex": "#433426",
+        "ratio": 29.94
+      },
+      {
+        "hex": "#574834",
+        "ratio": 17.77
+      },
+      {
+        "hex": "#616666",
+        "ratio": 5.03
+      },
+      {
+        "hex": "#979082",
+        "ratio": 1.85
+      }
+    ]
+  },
+  "aic:71573": {
+    "title": "A Holiday",
+    "artist": "Edward Henry Potthast",
+    "source_url": "https://www.artic.edu/artworks/71573",
+    "palette": [
+      {
+        "hex": "#8FB4AF",
+        "ratio": 29.78
+      },
+      {
+        "hex": "#789395",
+        "ratio": 23.61
+      },
+      {
+        "hex": "#9A8E77",
+        "ratio": 21.34
+      },
+      {
+        "hex": "#C3AD89",
+        "ratio": 13.43
+      },
+      {
+        "hex": "#E3E2CA",
+        "ratio": 11.83
+      }
+    ]
+  },
+  "aic:74967": {
+    "title": "The Fates Gathering in the Stars",
+    "artist": "Elihu Vedder",
+    "source_url": "https://www.artic.edu/artworks/74967",
+    "palette": [
+      {
+        "hex": "#422F25",
+        "ratio": 32.57
+      },
+      {
+        "hex": "#5B432D",
+        "ratio": 24.96
+      },
+      {
+        "hex": "#735D3C",
+        "ratio": 23.12
+      },
+      {
+        "hex": "#857658",
+        "ratio": 16.07
+      },
+      {
+        "hex": "#9F9881",
+        "ratio": 3.28
+      }
+    ]
+  },
+  "aic:203330": {
+    "title": "The Vision of Saint Francis",
+    "artist": "Lodovico Carracci",
+    "source_url": "https://www.artic.edu/artworks/203330",
+    "palette": [
+      {
+        "hex": "#172121",
+        "ratio": 44.41
+      },
+      {
+        "hex": "#444236",
+        "ratio": 23.79
+      },
+      {
+        "hex": "#766756",
+        "ratio": 16.72
+      },
+      {
+        "hex": "#B99776",
+        "ratio": 11.25
+      },
+      {
+        "hex": "#174364",
+        "ratio": 3.83
+      }
+    ]
+  },
+  "aic:111418": {
+    "title": "Panthea, Cyrus, and Araspas",
+    "artist": "Laurent de La Hyre",
+    "source_url": "https://www.artic.edu/artworks/111418",
+    "palette": [
+      {
+        "hex": "#372A22",
+        "ratio": 29.24
+      },
+      {
+        "hex": "#AA9774",
+        "ratio": 24.3
+      },
+      {
+        "hex": "#64513C",
+        "ratio": 22.51
+      },
+      {
+        "hex": "#8A7353",
+        "ratio": 16.83
+      },
+      {
+        "hex": "#C4BC9C",
+        "ratio": 7.13
+      }
+    ]
+  },
+  "aic:62450": {
+    "title": "Still Life with a Basket of Fruit and a Bunch of Asparagus",
+    "artist": "Louise Moillon",
+    "source_url": "https://www.artic.edu/artworks/62450",
+    "palette": [
+      {
+        "hex": "#200712",
+        "ratio": 55.02
+      },
+      {
+        "hex": "#46241A",
+        "ratio": 20.72
+      },
+      {
+        "hex": "#6A492E",
+        "ratio": 10.77
+      },
+      {
+        "hex": "#94714E",
+        "ratio": 8.07
+      },
+      {
+        "hex": "#C4A06F",
+        "ratio": 5.41
+      }
+    ]
+  },
+  "aic:32091": {
+    "title": "Virgin and Child with Angels",
+    "artist": "Giulio Cesare Procaccini",
+    "source_url": "https://www.artic.edu/artworks/32091",
+    "palette": [
+      {
+        "hex": "#1A0F11",
+        "ratio": 55.27
+      },
+      {
+        "hex": "#522A17",
+        "ratio": 18.51
+      },
+      {
+        "hex": "#939383",
+        "ratio": 9.36
+      },
+      {
+        "hex": "#C3C5B2",
+        "ratio": 8.45
+      },
+      {
+        "hex": "#635C4D",
+        "ratio": 8.42
+      }
+    ]
+  },
+  "aic:15305": {
+    "title": "Virgin and Child Adored by Saint Francis",
+    "artist": "Francesco Albani",
+    "source_url": "https://www.artic.edu/artworks/15305",
+    "palette": [
+      {
+        "hex": "#62360F",
+        "ratio": 30.03
+      },
+      {
+        "hex": "#37200E",
+        "ratio": 26.8
+      },
+      {
+        "hex": "#C3814F",
+        "ratio": 20.0
+      },
+      {
+        "hex": "#6C5539",
+        "ratio": 15.64
+      },
+      {
+        "hex": "#807C6C",
+        "ratio": 7.52
+      }
+    ]
+  },
+  "aic:44826": {
+    "title": "Polycrates and the Fisherman",
+    "artist": "Salvator Rosa",
+    "source_url": "https://www.artic.edu/artworks/44826",
+    "palette": [
+      {
+        "hex": "#2D2516",
+        "ratio": 41.18
+      },
+      {
+        "hex": "#4E452F",
+        "ratio": 23.75
+      },
+      {
+        "hex": "#335468",
+        "ratio": 18.42
+      },
+      {
+        "hex": "#6B797C",
+        "ratio": 14.66
+      },
+      {
+        "hex": "#B6B6A1",
+        "ratio": 1.98
+      }
+    ]
+  },
+  "aic:44829": {
+    "title": "Polycrates' Crucifixion",
+    "artist": "Salvator Rosa",
+    "source_url": "https://www.artic.edu/artworks/44829",
+    "palette": [
+      {
+        "hex": "#342A1D",
+        "ratio": 53.32
+      },
+      {
+        "hex": "#423D30",
+        "ratio": 23.96
+      },
+      {
+        "hex": "#7F7A6D",
+        "ratio": 9.89
+      },
+      {
+        "hex": "#635A49",
+        "ratio": 9.53
+      },
+      {
+        "hex": "#B7A37C",
+        "ratio": 3.31
+      }
+    ]
+  },
+  "aic:47159": {
+    "title": "Meekness",
+    "artist": "Eustache Le Sueur",
+    "source_url": "https://www.artic.edu/artworks/47159",
+    "palette": [
+      {
+        "hex": "#E1B02A",
+        "ratio": 32.88
+      },
+      {
+        "hex": "#BE8817",
+        "ratio": 27.97
+      },
+      {
+        "hex": "#694114",
+        "ratio": 18.71
+      },
+      {
+        "hex": "#867A47",
+        "ratio": 10.6
+      },
+      {
+        "hex": "#C2B182",
+        "ratio": 9.84
+      }
+    ]
+  },
+  "aic:8034": {
+    "title": "Saints Augustine and Peter",
+    "artist": "Paolo Veneziano",
+    "source_url": "https://www.artic.edu/artworks/8034",
+    "palette": [
+      {
+        "hex": "#684C2E",
+        "ratio": 30.82
+      },
+      {
+        "hex": "#010000",
+        "ratio": 24.68
+      },
+      {
+        "hex": "#856F4C",
+        "ratio": 18.35
+      },
+      {
+        "hex": "#41382A",
+        "ratio": 18.1
+      },
+      {
+        "hex": "#AC905E",
+        "ratio": 8.05
+      }
+    ]
+  },
+  "aic:16192": {
+    "title": "Bishop Saint Enthroned",
+    "artist": "Allegretto Nuzi",
+    "source_url": "https://www.artic.edu/artworks/16192",
+    "palette": [
+      {
+        "hex": "#5C5C5C",
+        "ratio": 38.6
+      },
+      {
+        "hex": "#7E7E7E",
+        "ratio": 25.51
+      },
+      {
+        "hex": "#FBFBFB",
+        "ratio": 14.04
+      },
+      {
+        "hex": "#2A2A2A",
+        "ratio": 12.53
+      },
+      {
+        "hex": "#B8B8B8",
+        "ratio": 9.32
+      }
+    ]
+  },
+  "aic:41217": {
+    "title": "Pentecost",
+    "artist": "Workshop of Bernard van Orley",
+    "source_url": "https://www.artic.edu/artworks/41217",
+    "palette": [
+      {
+        "hex": "#463425",
+        "ratio": 23.33
+      },
+      {
+        "hex": "#201A12",
+        "ratio": 22.1
+      },
+      {
+        "hex": "#8D6F54",
+        "ratio": 21.87
+      },
+      {
+        "hex": "#744A31",
+        "ratio": 18.76
+      },
+      {
+        "hex": "#B59976",
+        "ratio": 13.94
+      }
+    ]
+  },
+  "aic:59971": {
+    "title": "Saints John the Baptist and Catherine of Alexandria",
+    "artist": "Workshop of Paolo Veneziano",
+    "source_url": "https://www.artic.edu/artworks/59971",
+    "palette": [
+      {
+        "hex": "#000000",
+        "ratio": 28.92
+      },
+      {
+        "hex": "#624626",
+        "ratio": 23.49
+      },
+      {
+        "hex": "#83633D",
+        "ratio": 19.59
+      },
+      {
+        "hex": "#3D2F20",
+        "ratio": 19.16
+      },
+      {
+        "hex": "#A78452",
+        "ratio": 8.84
+      }
+    ]
+  },
+  "aic:65847": {
+    "title": "A Family Meal",
+    "artist": "Evert Pieters",
+    "source_url": "https://www.artic.edu/artworks/65847",
+    "palette": [
+      {
+        "hex": "#0D0B0B",
+        "ratio": 47.17
+      },
+      {
+        "hex": "#2B2314",
+        "ratio": 26.27
+      },
+      {
+        "hex": "#514928",
+        "ratio": 11.39
+      },
+      {
+        "hex": "#7B7343",
+        "ratio": 11.15
+      },
+      {
+        "hex": "#9F9E63",
+        "ratio": 4.01
+      }
+    ]
+  },
+  "aic:80542": {
+    "title": "The Lamentation",
+    "artist": "Netherlandish",
+    "source_url": "https://www.artic.edu/artworks/80542",
+    "palette": [
+      {
+        "hex": "#BAB29C",
+        "ratio": 26.31
+      },
+      {
+        "hex": "#A88A6A",
+        "ratio": 24.41
+      },
+      {
+        "hex": "#856137",
+        "ratio": 24.18
+      },
+      {
+        "hex": "#627B76",
+        "ratio": 13.81
+      },
+      {
+        "hex": "#4E3622",
+        "ratio": 11.28
+      }
+    ]
+  },
+  "aic:80567": {
+    "title": "Landscape",
+    "artist": "Marcel Ordinaire",
+    "source_url": "https://www.artic.edu/artworks/80567",
+    "palette": [
+      {
+        "hex": "#282519",
+        "ratio": 41.98
+      },
+      {
+        "hex": "#3D3723",
+        "ratio": 24.8
+      },
+      {
+        "hex": "#606863",
+        "ratio": 19.35
+      },
+      {
+        "hex": "#5F5035",
+        "ratio": 9.0
+      },
+      {
+        "hex": "#8D785A",
+        "ratio": 4.86
+      }
+    ]
+  },
+  "aic:93784": {
+    "title": "La Fête du Mai",
+    "artist": "After Jean Baptiste Joseph Pater",
+    "source_url": "https://www.artic.edu/artworks/93784",
+    "palette": [
+      {
+        "hex": "#444444",
+        "ratio": 29.77
+      },
+      {
+        "hex": "#2F2F2F",
+        "ratio": 27.12
+      },
+      {
+        "hex": "#5C5C5C",
+        "ratio": 18.44
+      },
+      {
+        "hex": "#7A7A7A",
+        "ratio": 13.3
+      },
+      {
+        "hex": "#9C9C9C",
+        "ratio": 11.36
+      }
+    ]
+  },
+  "aic:105698": {
+    "title": "La Bonne Aventure (The Fortune Teller)",
+    "artist": "After Jean Baptiste Joseph Pater",
+    "source_url": "https://www.artic.edu/artworks/105698",
+    "palette": [
+      {
+        "hex": "#595959",
+        "ratio": 28.08
+      },
+      {
+        "hex": "#989898",
+        "ratio": 23.73
+      },
+      {
+        "hex": "#797979",
+        "ratio": 22.96
+      },
+      {
+        "hex": "#393939",
+        "ratio": 18.84
+      },
+      {
+        "hex": "#BFBFBF",
+        "ratio": 6.39
+      }
+    ]
+  },
+  "aic:109220": {
+    "title": "Annunciation to the Shepherds",
+    "artist": "After Jacopo Bassano",
+    "source_url": "https://www.artic.edu/artworks/109220",
+    "palette": [
+      {
+        "hex": "#3E3227",
+        "ratio": 45.14
+      },
+      {
+        "hex": "#574531",
+        "ratio": 25.76
+      },
+      {
+        "hex": "#736142",
+        "ratio": 15.47
+      },
+      {
+        "hex": "#9C8657",
+        "ratio": 9.26
+      },
+      {
+        "hex": "#CAB575",
+        "ratio": 4.37
+      }
+    ]
+  },
+  "aic:111608": {
+    "title": "Emperor Heraclius Slays the King of Persia",
+    "artist": "Netherlandish",
+    "source_url": "https://www.artic.edu/artworks/111608",
+    "palette": [
+      {
+        "hex": "#5A3419",
+        "ratio": 34.32
+      },
+      {
+        "hex": "#2E190E",
+        "ratio": 25.57
+      },
+      {
+        "hex": "#7D5E39",
+        "ratio": 20.15
+      },
+      {
+        "hex": "#B0A790",
+        "ratio": 11.8
+      },
+      {
+        "hex": "#485F63",
+        "ratio": 8.15
+      }
+    ]
+  },
+  "aic:111609": {
+    "title": "Emperor Heraclius Denied Entry into Jerusalem",
+    "artist": "Netherlandish",
+    "source_url": "https://www.artic.edu/artworks/111609",
+    "palette": [
+      {
+        "hex": "#634D2E",
+        "ratio": 35.26
+      },
+      {
+        "hex": "#3B2211",
+        "ratio": 25.84
+      },
+      {
+        "hex": "#927453",
+        "ratio": 21.99
+      },
+      {
+        "hex": "#BAAE9B",
+        "ratio": 8.48
+      },
+      {
+        "hex": "#881B0D",
+        "ratio": 8.43
+      }
+    ]
+  },
+  "aic:188974": {
+    "title": "Virgin and Child with the Young Saint John the Baptist, Saint Cecilia, and Angels",
+    "artist": "Piero di Cosimo",
+    "source_url": "https://www.artic.edu/artworks/188974",
+    "palette": [
+      {
+        "hex": "#1E140A",
+        "ratio": 37.42
+      },
+      {
+        "hex": "#2C2823",
+        "ratio": 27.41
+      },
+      {
+        "hex": "#502C11",
+        "ratio": 19.13
+      },
+      {
+        "hex": "#8B5E35",
+        "ratio": 10.24
+      },
+      {
+        "hex": "#D09E70",
+        "ratio": 5.8
+      }
+    ]
+  },
+  "aic:222003": {
+    "title": "Les Oies",
+    "artist": "Theodor Esbern Philipsen",
+    "source_url": "https://www.artic.edu/artworks/222003",
+    "palette": [
+      {
+        "hex": "#63512E",
+        "ratio": 30.28
+      },
+      {
+        "hex": "#828076",
+        "ratio": 27.86
+      },
+      {
+        "hex": "#706751",
+        "ratio": 25.58
+      },
+      {
+        "hex": "#AB9C82",
+        "ratio": 8.52
+      },
+      {
+        "hex": "#403A17",
+        "ratio": 7.76
+      }
+    ]
+  },
+  "aic:16197": {
+    "title": "The Baptism of Christ",
+    "artist": "Perugino",
+    "source_url": "https://www.artic.edu/artworks/16197",
+    "palette": [
+      {
+        "hex": "#817142",
+        "ratio": 25.75
+      },
+      {
+        "hex": "#575235",
+        "ratio": 25.05
+      },
+      {
+        "hex": "#798A7A",
+        "ratio": 23.99
+      },
+      {
+        "hex": "#ACAB98",
+        "ratio": 15.43
+      },
+      {
+        "hex": "#2F2B1C",
+        "ratio": 9.78
+      }
+    ]
+  },
+  "aic:16200": {
+    "title": "Christ and the Woman of Samaria",
+    "artist": "Perugino",
+    "source_url": "https://www.artic.edu/artworks/16200",
+    "palette": [
+      {
+        "hex": "#7C602C",
+        "ratio": 29.04
+      },
+      {
+        "hex": "#584A2A",
+        "ratio": 25.08
+      },
+      {
+        "hex": "#817F5B",
+        "ratio": 19.18
+      },
+      {
+        "hex": "#A5A48B",
+        "ratio": 13.69
+      },
+      {
+        "hex": "#2B271A",
+        "ratio": 13.01
+      }
+    ]
+  },
+  "aic:16205": {
+    "title": "The Nativity",
+    "artist": "Perugino",
+    "source_url": "https://www.artic.edu/artworks/16205",
+    "palette": [
+      {
+        "hex": "#7A5125",
+        "ratio": 31.24
+      },
+      {
+        "hex": "#8E7044",
+        "ratio": 22.08
+      },
+      {
+        "hex": "#3C2D21",
+        "ratio": 21.89
+      },
+      {
+        "hex": "#9A9587",
+        "ratio": 14.18
+      },
+      {
+        "hex": "#5A6564",
+        "ratio": 10.61
+      }
+    ]
+  },
+  "aic:16207": {
+    "title": "Noli Me Tangere",
+    "artist": "Perugino",
+    "source_url": "https://www.artic.edu/artworks/16207",
+    "palette": [
+      {
+        "hex": "#7D7245",
+        "ratio": 28.47
+      },
+      {
+        "hex": "#77531F",
+        "ratio": 25.88
+      },
+      {
+        "hex": "#4C3C21",
+        "ratio": 22.67
+      },
+      {
+        "hex": "#18170D",
+        "ratio": 15.98
+      },
+      {
+        "hex": "#949986",
+        "ratio": 7.0
+      }
+    ]
+  },
+  "aic:30365": {
+    "title": "Portrait of a Grand Master of the Knights of Malta, Martin de Redin",
+    "artist": "Mattia Preti",
+    "source_url": "https://www.artic.edu/artworks/30365",
+    "palette": [
+      {
+        "hex": "#21211F",
+        "ratio": 66.17
+      },
+      {
+        "hex": "#3A3427",
+        "ratio": 23.77
+      },
+      {
+        "hex": "#7F8265",
+        "ratio": 4.82
+      },
+      {
+        "hex": "#5A5641",
+        "ratio": 3.5
+      },
+      {
+        "hex": "#BEAF78",
+        "ratio": 1.74
+      }
+    ]
+  },
+  "aic:46382": {
+    "title": "Nymphs and Satyrs Drinking",
+    "artist": "Johann Georg Platzer",
+    "source_url": "https://www.artic.edu/artworks/46382",
+    "palette": [
+      {
+        "hex": "#323232",
+        "ratio": 32.4
+      },
+      {
+        "hex": "#1A1A1A",
+        "ratio": 24.36
+      },
+      {
+        "hex": "#4C4C4C",
+        "ratio": 21.81
+      },
+      {
+        "hex": "#6D6D6D",
+        "ratio": 13.75
+      },
+      {
+        "hex": "#999999",
+        "ratio": 7.68
+      }
+    ]
+  },
+  "aic:46383": {
+    "title": "Bacchic Revels",
+    "artist": "Johann Georg Platzer",
+    "source_url": "https://www.artic.edu/artworks/46383",
+    "palette": [
+      {
+        "hex": "#3C3C3C",
+        "ratio": 26.18
+      },
+      {
+        "hex": "#535353",
+        "ratio": 25.8
+      },
+      {
+        "hex": "#6C6C6C",
+        "ratio": 18.36
+      },
+      {
+        "hex": "#262626",
+        "ratio": 17.72
+      },
+      {
+        "hex": "#8D8D8D",
+        "ratio": 11.94
+      }
+    ]
+  },
+  "aic:53064": {
+    "title": "Antiochus Yearning for Stratonice",
+    "artist": "Stefano Pozzi",
+    "source_url": "https://www.artic.edu/artworks/53064",
+    "palette": [
+      {
+        "hex": "#2C2319",
+        "ratio": 54.18
+      },
+      {
+        "hex": "#423323",
+        "ratio": 25.0
+      },
+      {
+        "hex": "#5F4831",
+        "ratio": 11.6
+      },
+      {
+        "hex": "#7D694E",
+        "ratio": 6.84
+      },
+      {
+        "hex": "#AE9D7D",
+        "ratio": 2.37
+      }
+    ]
+  },
+  "aic:146953": {
+    "title": "Two Cows and a Young Bull beside a Fence in a Meadow",
+    "artist": "Paulus Potter",
+    "source_url": "https://www.artic.edu/artworks/146953",
+    "palette": [
+      {
+        "hex": "#D4C3A7",
+        "ratio": 23.74
+      },
+      {
+        "hex": "#B0A697",
+        "ratio": 21.36
+      },
+      {
+        "hex": "#6E522F",
+        "ratio": 18.63
+      },
+      {
+        "hex": "#332112",
+        "ratio": 18.4
+      },
+      {
+        "hex": "#9E8660",
+        "ratio": 17.87
+      }
+    ]
+  },
+  "aic:5848": {
+    "title": "Landscape with Saint John on Patmos",
+    "artist": "Nicolas Poussin",
+    "source_url": "https://www.artic.edu/artworks/5848",
+    "palette": [
+      {
+        "hex": "#312918",
+        "ratio": 42.0
+      },
+      {
+        "hex": "#5A4530",
+        "ratio": 27.55
+      },
+      {
+        "hex": "#876F5D",
+        "ratio": 12.57
+      },
+      {
+        "hex": "#7B9FB7",
+        "ratio": 12.37
+      },
+      {
+        "hex": "#BDBEB9",
+        "ratio": 5.52
+      }
+    ]
+  },
+  "aic:9672": {
+    "title": "Christ Receiving the Children",
+    "artist": "Sébastien Bourdon",
+    "source_url": "https://www.artic.edu/artworks/9672",
+    "palette": [
+      {
+        "hex": "#644A39",
+        "ratio": 35.57
+      },
+      {
+        "hex": "#38271F",
+        "ratio": 23.95
+      },
+      {
+        "hex": "#5E5D63",
+        "ratio": 20.52
+      },
+      {
+        "hex": "#A37042",
+        "ratio": 10.76
+      },
+      {
+        "hex": "#978E89",
+        "ratio": 9.21
+      }
+    ]
+  },
+  "aic:43145": {
+    "title": "View of Delphi with a Procession",
+    "artist": "Claude Lorrain",
+    "source_url": "https://www.artic.edu/artworks/43145",
+    "palette": [
+      {
+        "hex": "#2C2D24",
+        "ratio": 41.5
+      },
+      {
+        "hex": "#494634",
+        "ratio": 20.74
+      },
+      {
+        "hex": "#92A2C4",
+        "ratio": 20.17
+      },
+      {
+        "hex": "#BBC5DA",
+        "ratio": 11.38
+      },
+      {
+        "hex": "#747161",
+        "ratio": 6.21
+      }
+    ]
+  },
+  "aic:93372": {
+    "title": "Study Head of a Bearded Man",
+    "artist": "Frans Floris, I",
+    "source_url": "https://www.artic.edu/artworks/93372",
+    "palette": [
+      {
+        "hex": "#17120F",
+        "ratio": 47.19
+      },
+      {
+        "hex": "#35291A",
+        "ratio": 16.45
+      },
+      {
+        "hex": "#A48D6B",
+        "ratio": 16.37
+      },
+      {
+        "hex": "#856F4E",
+        "ratio": 10.17
+      },
+      {
+        "hex": "#5B482F",
+        "ratio": 9.82
+      }
+    ]
+  },
+  "aic:28874": {
+    "title": "St. Albert of Louvain",
+    "artist": "Peter Paul Rubens",
+    "source_url": "https://www.artic.edu/artworks/28874",
+    "palette": [
+      {
+        "hex": "#6F4823",
+        "ratio": 27.28
+      },
+      {
+        "hex": "#757A64",
+        "ratio": 26.1
+      },
+      {
+        "hex": "#876339",
+        "ratio": 18.45
+      },
+      {
+        "hex": "#8D9070",
+        "ratio": 18.34
+      },
+      {
+        "hex": "#48301B",
+        "ratio": 9.84
+      }
+    ]
+  },
+  "aic:25790": {
+    "title": "The Adoration of the Eucharist",
+    "artist": "Peter Paul Rubens",
+    "source_url": "https://www.artic.edu/artworks/25790",
+    "palette": [
+      {
+        "hex": "#A9855E",
+        "ratio": 23.59
+      },
+      {
+        "hex": "#8D633B",
+        "ratio": 21.96
+      },
+      {
+        "hex": "#674121",
+        "ratio": 20.76
+      },
+      {
+        "hex": "#C3A780",
+        "ratio": 19.43
+      },
+      {
+        "hex": "#331E16",
+        "ratio": 14.27
+      }
+    ]
+  },
+  "aic:209969": {
+    "title": "Landscape with Hunters",
+    "artist": "Paul Bril",
+    "source_url": "https://www.artic.edu/artworks/209969",
+    "palette": [
+      {
+        "hex": "#211D15",
+        "ratio": 41.24
+      },
+      {
+        "hex": "#959FAC",
+        "ratio": 18.22
+      },
+      {
+        "hex": "#48452F",
+        "ratio": 16.67
+      },
+      {
+        "hex": "#C3C5C5",
+        "ratio": 14.15
+      },
+      {
+        "hex": "#78785B",
+        "ratio": 9.72
+      }
+    ]
+  },
+  "aic:213758": {
+    "title": "Saint John the Baptist in the Wilderness",
+    "artist": "Adam Elsheimer",
+    "source_url": "https://www.artic.edu/artworks/213758",
+    "palette": [
+      {
+        "hex": "#322D1D",
+        "ratio": 34.19
+      },
+      {
+        "hex": "#45402D",
+        "ratio": 29.2
+      },
+      {
+        "hex": "#60553D",
+        "ratio": 18.04
+      },
+      {
+        "hex": "#5A666A",
+        "ratio": 9.9
+      },
+      {
+        "hex": "#856E4F",
+        "ratio": 8.67
+      }
+    ]
+  },
+  "aic:64996": {
+    "title": "Jupiter Rebuked by Venus",
+    "artist": "Abraham Janssens",
+    "source_url": "https://www.artic.edu/artworks/64996",
+    "palette": [
+      {
+        "hex": "#4D3D31",
+        "ratio": 28.95
+      },
+      {
+        "hex": "#37281D",
+        "ratio": 26.92
+      },
+      {
+        "hex": "#785440",
+        "ratio": 19.73
+      },
+      {
+        "hex": "#927B60",
+        "ratio": 13.2
+      },
+      {
+        "hex": "#B79F83",
+        "ratio": 11.2
+      }
+    ]
+  },
+  "met:436528": {
+    "title": "Irises",
+    "artist": "Vincent van Gogh",
+    "source_url": "https://www.metmuseum.org/art/collection/search/436528",
+    "palette": [
+      {
+        "hex": "#DCD7D0",
+        "ratio": 36.96
+      },
+      {
+        "hex": "#86A997",
+        "ratio": 18.31
+      },
+      {
+        "hex": "#658284",
+        "ratio": 18.2
+      },
+      {
+        "hex": "#C7C1B9",
+        "ratio": 15.33
+      },
+      {
+        "hex": "#415768",
+        "ratio": 11.2
+      }
+    ]
+  },
+  "aic:28560": {
+    "title": "The Bedroom",
+    "artist": "Vincent van Gogh",
+    "source_url": "https://www.artic.edu/artworks/28560",
+    "palette": [
+      {
+        "hex": "#868370",
+        "ratio": 35.54
+      },
+      {
+        "hex": "#9B7212",
+        "ratio": 23.56
+      },
+      {
+        "hex": "#798CAC",
+        "ratio": 22.23
+      },
+      {
+        "hex": "#B0AA8C",
+        "ratio": 10.1
+      },
+      {
+        "hex": "#505343",
+        "ratio": 8.56
+      }
+    ]
+  }
+}

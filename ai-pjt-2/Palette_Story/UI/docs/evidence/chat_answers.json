@@ -1,0 +1,32 @@
+[
+  {
+    "question": "이 작품을 그리던 날 작가가 마신 커피의 정확한 브랜드와 영수증 번호를 알려줘.",
+    "artwork_id": "vangogh_starry_night_1889",
+    "result": {
+      "answer": "확인할 수 없습니다. 제공된 근거 문서에는 《별이 빛나는 밤》을 그리던 날 빈센트 반 고흐가 마신 커피의 브랜드나 영수증 번호에 대한 정보가 없습니다.",
+      "sources": [],
+      "cited": false
+    },
+    "seconds": 12.136
+  },
+  {
+    "question": "이 작품의 작가와 제작 시기를 알려줘.",
+    "artwork_id": "monet_impression_sunrise_1872",
+    "result": {
+      "answer": "이 작품의 작가는 Claude Monet이고, 제작 시기는 1872년입니다. [근거 1]",
+      "sources": [
+        {
+          "index": 1,
+          "indices": [
+            1
+          ],
+          "title": "Impression, Sunrise",
+          "url": "https://www.marmottan.fr/en/collections/claude-monet/",
+          "source_type": "artwork_meta"
+        }
+      ],
+      "cited": true
+    },
+    "seconds": 2.185
+  }
+]

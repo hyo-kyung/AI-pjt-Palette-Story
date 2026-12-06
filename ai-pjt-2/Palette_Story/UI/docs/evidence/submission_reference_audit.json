@@ -1,0 +1,75 @@
+{
+  "checked_at": "2026-10-23T15:56:51",
+  "scope": "Local file/ZIP inventory, not remote URL availability or rights clearance",
+  "local_link_count": 62,
+  "broken_local_links": [],
+  "required_files": [
+    {
+      "file": "UI/docs/프로젝트_요구사항_정의서.md",
+      "present": true
+    },
+    {
+      "file": "UI/docs/RAG_파이프라인_설계문서.md",
+      "present": true
+    },
+    {
+      "file": "UI/docs/요구사항_대조표.md",
+      "present": true
+    },
+    {
+      "file": "UI/docs/테스트_결과표.md",
+      "present": true
+    },
+    {
+      "file": "2회차_셀프·상호_체크리스트_제출본.pdf",
+      "present": true
+    },
+    {
+      "file": "UI/README.md",
+      "present": true
+    },
+    {
+      "file": "UI/requirements.txt",
+      "present": true
+    },
+    {
+      "file": "UI/소스코드.zip",
+      "present": true
+    },
+    {
+      "file": "tests/test_requirements.py",
+      "present": true
+    }
+  ],
+  "source_zip_mismatches": [
+    {
+      "file": "UI/src/requirements.txt",
+      "reason": "missing from source ZIP"
+    }
+  ],
+  "artworks": 100,
+  "source_url_missing": 0,
+  "generic_source_pages": 7,
+  "license_field_present": 0,
+  "domains": {
+    "www.artic.edu": 75,
+    "www.metmuseum.org": 1,
+    "www.moma.org": 1,
+    "www.nationalgallery.org.uk": 2,
+    "krollermuller.nl": 1,
+    "artgallery.yale.edu": 1,
+    "www.vangoghmuseum.nl": 2,
+    "www.marmottan.fr": 1,
+    "collection.nmwa.go.jp": 1,
+    "www.nga.gov": 1,
+    "www.getty.edu": 1,
+    "www.musee-orsay.fr": 3,
+    "www.rijksmuseum.nl": 3,
+    "www.hermitagemuseum.org": 2,
+    "www.mauritshuis.nl": 2,
+    "www.khm.at": 1,
+    "www.belvedere.at": 1,
+    "www.centrepompidou.fr": 1
+  },
+  "source_zip_correction": "Added UI/src/requirements.txt; installation instructions still use UI/requirements.txt. Current source content unchanged."
+}

@@ -1,0 +1,36 @@
+REAL COLLECTION TEST 2026-10-23T14:33:34
+Artwork: The Starry Night Question: 이 작품의 제작 배경을 Wikipedia 출처를 바탕으로 설명해줘.
+User-Agent contact configured: True
+
+===== RUN 1 =====
+[실제 검색 반환] The Starry Night 8 건
+[검색 키워드] The Starry Night
+[실제 검색 반환] 별이 빛나는 밤 8 건
+[검색 키워드] 별이 빛나는 밤
+[저장] 별이 빛나는 밤 (17개 신규 청크, 작품 자체 문서=True)
+[검색어 추출] ['The Starry Night', 'The Starry Night Vincent van Gogh', 'Vincent van Gogh', '빈센트 반 고흐 생레미', '1889년 반 고흐 생레미 정신병원', 'Post-Impressionism 정의', '반 고흐 화풍 소용돌이 붓질', 'The Starry Night 제작 배경']
+[실제 검색 반환] The Starry Night Vincent van Gogh 8 건
+[검색 키워드] The Starry Night Vincent van Gogh
+[실제 검색 반환] Vincent van Gogh 8 건
+[검색 키워드] Vincent van Gogh
+[실제 검색 반환] 빈센트 반 고흐 생레미 8 건
+[검색 키워드] 빈센트 반 고흐 생레미
+[실제 검색 반환] 1889년 반 고흐 생레미 정신병원 8 건
+[검색 키워드] 1889년 반 고흐 생레미 정신병원
+[실제 검색 반환] Post-Impressionism 정의 8 건
+[검색 키워드] Post-Impressionism 정의
+[실제 검색 반환] 반 고흐 화풍 소용돌이 붓질 2 건
+[검색 키워드] 반 고흐 화풍 소용돌이 붓질
+[실제 검색 반환] The Starry Night 제작 배경 8 건
+[검색 키워드] The Starry Night 제작 배경
+[LLM 선별] ['빈센트 반 고흐', '생레미 생폴 요양원 (반 고흐)', '후기인상주의', '빈센트 반 고흐의 작품 목록']
+[LLM 제외] ['Starry Night', '론강의 별이 빛나는 밤', 'Vincent (노래)', '보아', 'FIFTY FIFTY', '동방신기의 콘서트 투어 목록', '봉황자리', '별이 빛나는 밤에', '고호의 별이 빛나는 밤에', '별이 빛나는 밤 (밀레)', '별이 빛나는 밤 프로덕션', '별이 빛나는 밤 (영화)', '별이 빛나는 밤 (동음이의)', '풍경화', '비 (반 고흐)', '수확하는 사람', '빈센트 반 고흐의 건강', '빈센트 반 고흐의 사후의 명성', '반 고흐 미술관', '아를의 방', '테오 반 고흐 (미술상)', '빈센트 반 고흐 (러셀)', '아를 빈센트 반 고흐 재단', '반 고흐의 의자', '빈센트 반 고흐의 자화상', '빈센트 반 고흐의 편지', '빈센트 반 고흐의 초상화', '빈센트 반 고흐의 죽음', '붓꽃 (반 고흐)', '밀밭 (반 고흐)', '요하나 반 고흐봉어르', '정원사 (반 고흐)', '인상주의', '생트빅투아르산 (세잔)', '미술 사조 목록', '폴 시냐크', '온실에서', '2차적저작물', '회화의 역사', '유희열', '주스 월드', '엘리 굴딩', 'Strictly 4 My N.I.G.G.A.Z...', '테일즈 오브 시리즈']
+[저장] 빈센트 반 고흐 (59개 신규 청크, 작품 자체 문서=False)
+[저장] 생레미 생폴 요양원 (반 고흐) (14개 신규 청크, 작품 자체 문서=False)
+[저장] 후기인상주의 (10개 신규 청크, 작품 자체 문서=False)
+[저장] 빈센트 반 고흐의 작품 목록 (5개 신규 청크, 작품 자체 문서=False)
+Run summary: {"run": 1, "seconds": 42.66, "calls": {"search": 9, "fetch": 5, "keyword": 1, "select": 1}, "page_count": 5, "chunk_count": 105, "core_page_ids": ["15940"], "titles": ["별이 빛나는 밤", "빈센트 반 고흐", "생레미 생폴 요양원 (반 고흐)", "후기인상주의", "빈센트 반 고흐의 작품 목록"]}
+
+===== RUN 2 =====
+Run summary: {"run": 2, "seconds": 0.362, "calls": {"search": 0, "fetch": 0, "keyword": 0, "select": 0}, "page_count": 5, "chunk_count": 105, "core_page_ids": ["15940"], "titles": ["별이 빛나는 밤", "빈센트 반 고흐", "생레미 생폴 요양원 (반 고흐)", "후기인상주의", "빈센트 반 고흐의 작품 목록"]}
+Verdict: {"checklist3_pass": true, "checklist4_pass": true, "core_document_present": true}

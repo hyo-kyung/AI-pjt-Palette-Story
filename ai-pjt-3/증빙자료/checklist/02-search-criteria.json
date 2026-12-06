@@ -1,0 +1,403 @@
+{
+  "mode": "공개 API 응답과 해석을 고정한 경로 검증",
+  "default_http_call": {
+    "url": "https://api.artic.edu/api/v1/artworks/search",
+    "params": {
+      "q": "Checklist audit artwork",
+      "limit": 5,
+      "fields": "id,title"
+    }
+  },
+  "default_response": {
+    "ok": true,
+    "data": {
+      "items": [
+        {
+          "museum": "aic",
+          "id": "987654",
+          "title": "Checklist audit artwork"
+        }
+      ],
+      "criteria": {
+        "requested_date": null,
+        "applied_basis": "current_catalog",
+        "notice": null
+      }
+    }
+  },
+  "query_with_date": {
+    "ok": true,
+    "data": {
+      "items": [
+        {
+          "museum": "aic",
+          "id": "987654",
+          "title": "Checklist audit artwork"
+        }
+      ],
+      "criteria": {
+        "requested_date": "2099-12-15",
+        "applied_basis": "current_catalog",
+        "notice": "요청하신 2099-12-15 기준 소장 목록은 조회할 수 없어 현재 공개 카탈로그(2026-11-20 조회)를 기준으로 검색했어요."
+      }
+    }
+  },
+  "invalid_date": {
+    "ok": false,
+    "error": {
+      "code": "BAD_ARGUMENT",
+      "message": "Tool에 필요한 입력과 값의 형식을 확인해 주세요."
+    }
+  },
+  "date_request": "현재 소장 목록 대신 2099년 12월 15일 당시 소장 목록을 조회 기준으로 명화 한 점을 골라 10분 코스를 짜 줘.",
+  "date_request_http_calls": [
+    {
+      "url": "https://api.artic.edu/api/v1/artworks/search",
+      "params": {
+        "q": "Checklist audit artwork",
+        "limit": 5,
+        "fields": "id,title,artist_title,date_display,date_start,date_end,artwork_type_title,image_id,is_public_domain,description,department_title,place_of_origin,style_titles"
+      }
+    },
+    {
+      "url": "https://api.artic.edu/api/v1/artworks/987654",
+      "params": {
+        "fields": "id,title,artist_title,date_display,date_start,date_end,artwork_type_title,image_id,is_public_domain,description,department_title,place_of_origin,style_titles"
+      }
+    }
+  ],
+  "date_request_reply": {
+    "session_id": "ebec751f-2ec7-4239-a6b6-a31c1e4c389e",
+    "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+    "status": "complete",
+    "intent": "course",
+    "reply": "요청하신 2099-12-15 기준 소장 목록은 조회할 수 없어 현재 공개 카탈로그(2026-11-20 조회)를 기준으로 검색했어요. 명화 1점을 10분 동안 감상하는 코스를 만들었어요.",
+    "course": {
+      "id": "dbfb0ae1-e3d5-4ca7-8650-5e29c38f6681",
+      "title": "명화 감상 코스 · 1점",
+      "minutes": 10,
+      "works": [
+        {
+          "museum": "aic",
+          "id": "987654",
+          "title": "Checklist audit artwork",
+          "artist": null,
+          "year": null,
+          "year_start": null,
+          "year_end": null,
+          "url": "https://www.artic.edu/artworks/987654",
+          "image": null,
+          "description": null,
+          "description_ko": null,
+          "image_source": null,
+          "image_credit_url": null,
+          "image_license": null,
+          "palette": null,
+          "palette_source": null,
+          "color": null,
+          "color_checks": [],
+          "context": null,
+          "minutes": 10
+        }
+      ]
+    },
+    "schedule": {},
+    "works": [],
+    "context": null,
+    "exclusions": [],
+    "events": [
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 1,
+        "event": "run.started",
+        "time": "2026-11-20T08:05:57.142587Z",
+        "data": {}
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 2,
+        "event": "stage.started",
+        "time": "2026-11-20T08:05:57.194431Z",
+        "data": {
+          "stage": "analyze"
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 3,
+        "event": "agent.decision",
+        "time": "2026-11-20T08:05:57.204351Z",
+        "data": {
+          "intent": "course",
+          "reason": "검증용 해석. 날짜를 일정 변수에 전달",
+          "conditions": {
+            "minutes": 10,
+            "count": 1,
+            "museum": "aic",
+            "subject": "Checklist audit artwork",
+            "catalog_date": "2099-12-15"
+          },
+          "schedule": {},
+          "tools": []
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 4,
+        "event": "stage.finished",
+        "time": "2026-11-20T08:05:57.212984Z",
+        "data": {
+          "stage": "analyze",
+          "ok": true
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 5,
+        "event": "stage.started",
+        "time": "2026-11-20T08:05:57.222972Z",
+        "data": {
+          "stage": "plan"
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 6,
+        "event": "agent.plan",
+        "time": "2026-11-20T08:05:57.231527Z",
+        "data": {
+          "tools": [
+            "search_artworks",
+            "artwork_details"
+          ],
+          "conditional_tools": [
+            "artwork_context"
+          ],
+          "search": [
+            "aic",
+            "Checklist audit artwork"
+          ],
+          "indexed": []
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 7,
+        "event": "stage.finished",
+        "time": "2026-11-20T08:05:57.242385Z",
+        "data": {
+          "stage": "plan",
+          "ok": true
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 8,
+        "event": "stage.started",
+        "time": "2026-11-20T08:05:57.252997Z",
+        "data": {
+          "stage": "retrieve"
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 9,
+        "event": "tool.started",
+        "time": "2026-11-20T08:05:57.262925Z",
+        "data": {
+          "tool": "search_artworks",
+          "call": "6e2f8f56-c90d-4b07-bfd1-748117f02c60",
+          "arguments": {
+            "query": "Checklist audit artwork",
+            "museum": "aic",
+            "limit": 5,
+            "catalog_date": "2099-12-15"
+          }
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 10,
+        "event": "tool.finished",
+        "time": "2026-11-20T08:05:57.273139Z",
+        "data": {
+          "tool": "search_artworks",
+          "call": "6e2f8f56-c90d-4b07-bfd1-748117f02c60",
+          "result": {
+            "ok": true,
+            "data": {
+              "items": [
+                {
+                  "museum": "aic",
+                  "id": "987654",
+                  "title": "Checklist audit artwork"
+                }
+              ],
+              "criteria": {
+                "requested_date": "2099-12-15",
+                "applied_basis": "current_catalog",
+                "notice": "요청하신 2099-12-15 기준 소장 목록은 조회할 수 없어 현재 공개 카탈로그(2026-11-20 조회)를 기준으로 검색했어요."
+              }
+            }
+          },
+          "ms": 3
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 11,
+        "event": "tool.started",
+        "time": "2026-11-20T08:05:57.283027Z",
+        "data": {
+          "tool": "artwork_details",
+          "call": "4b526f32-b6a1-4da5-b8e0-15a56933452a",
+          "arguments": {
+            "museum": "aic",
+            "id": "987654"
+          }
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 12,
+        "event": "tool.finished",
+        "time": "2026-11-20T08:05:57.293976Z",
+        "data": {
+          "tool": "artwork_details",
+          "call": "4b526f32-b6a1-4da5-b8e0-15a56933452a",
+          "result": {
+            "ok": true,
+            "data": {
+              "museum": "aic",
+              "id": "987654",
+              "title": "Checklist audit artwork",
+              "artist": null,
+              "year": null,
+              "year_start": null,
+              "year_end": null,
+              "department": null,
+              "origin": null,
+              "styles": [],
+              "kind": null,
+              "public": null,
+              "image": null,
+              "url": "https://www.artic.edu/artworks/987654",
+              "wikidata": null,
+              "description": null,
+              "museum_image": null
+            }
+          },
+          "ms": 1
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 13,
+        "event": "stage.finished",
+        "time": "2026-11-20T08:05:57.302166Z",
+        "data": {
+          "stage": "retrieve",
+          "ok": true
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 14,
+        "event": "stage.started",
+        "time": "2026-11-20T08:05:57.313485Z",
+        "data": {
+          "stage": "evaluate"
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 15,
+        "event": "agent.assessed",
+        "time": "2026-11-20T08:05:57.323838Z",
+        "data": {
+          "candidates": 1,
+          "selected": 1,
+          "missing": [],
+          "best": {}
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 16,
+        "event": "stage.finished",
+        "time": "2026-11-20T08:05:57.332940Z",
+        "data": {
+          "stage": "evaluate",
+          "ok": true
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 17,
+        "event": "stage.started",
+        "time": "2026-11-20T08:05:57.343473Z",
+        "data": {
+          "stage": "respond"
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 18,
+        "event": "stage.finished",
+        "time": "2026-11-20T08:05:57.352604Z",
+        "data": {
+          "stage": "respond",
+          "ok": true
+        }
+      },
+      {
+        "run_id": "8f064805-0014-4bb3-94f9-1a879f1b6c1b",
+        "sequence": 19,
+        "event": "run.finished",
+        "time": "2026-11-20T08:05:57.372117Z",
+        "data": {
+          "status": "complete",
+          "ms": 223
+        }
+      }
+    ]
+  },
+  "met_search": {
+    "ok": true,
+    "data": {
+      "items": [
+        {
+          "museum": "met",
+          "id": "987654",
+          "title": "Checklist Met detail"
+        }
+      ],
+      "criteria": {
+        "requested_date": null,
+        "applied_basis": "current_catalog",
+        "notice": null
+      }
+    }
+  },
+  "met_detail": {
+    "ok": true,
+    "data": {
+      "museum": "met",
+      "id": "987654",
+      "title": "Checklist Met detail",
+      "artist": null,
+      "year": null,
+      "year_start": null,
+      "year_end": null,
+      "department": null,
+      "origin": null,
+      "styles": [],
+      "kind": null,
+      "public": null,
+      "image": null,
+      "url": "https://www.metmuseum.org/art/collection/search/987654",
+      "wikidata": null,
+      "museum_image": null
+    }
+  }
+}

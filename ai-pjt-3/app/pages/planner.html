@@ -1,0 +1,44 @@
+    <section class="section" id="planner" aria-labelledby="planner-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">감상 플래너</p>
+          <h2 id="planner-title">오늘은 어떤 색으로 시작할까요?</h2>
+        </div>
+      </div>
+      <div class="planner-grid">
+        <form class="panel composer" id="request-form">
+          <label for="prompt">감상 요청</label>
+          <textarea name="message" id="prompt" rows="3" maxlength="2000" placeholder="15분 동안 명화 세 점을 보고 싶어. 파랑으로 시작해서 노랑으로 끝나게 해 줘." required></textarea>
+          <div class="actions">
+            <button id="send" type="submit" class="primary">코스 구성하기</button>
+            <button id="new-session" type="button" class="plain">새 대화</button>
+          </div>
+          <p id="request-status" class="status" role="status" aria-live="polite" hidden></p>
+        </form>
+        <aside class="panel suggestions" aria-label="요청 예시">
+          <h3>요청 예시</h3>
+          <button type="button" data-prompt="15분 동안 명화 세 점을 보고 싶어. 파랑으로 시작하고 노랑으로 끝나는 코스를 짜 줘.">
+            <span class="pair" aria-hidden="true"><i class="blue"></i><i class="yellow"></i></span><span><strong>파랑에서 노랑으로</strong><small>15분 · 3점</small></span>
+          </button>
+          <button type="button" data-prompt="시카고 미술관의 클로드 모네 작품 중 공개 이미지가 있는 두 점으로 10분 코스를 짜 줘.">
+            <span class="pair" aria-hidden="true"><i class="fern"></i><i class="purple"></i></span><span><strong>모네를 만나는 시간</strong><small>10분 · 2점</small></span>
+          </button>
+        </aside>
+      </div>
+      <article id="result" class="panel result" hidden>
+        <div id="answer"></div>
+        <div id="course-works" hidden></div>
+        <button id="view-course" type="button" class="primary" hidden>감상 시작</button>
+        <form id="save-form" class="schedule" hidden>
+          <label>감상 날짜<input id="save-date" type="date" required></label>
+          <label>시작 시각<input id="save-time" type="time" required></label>
+          <button class="primary" type="submit">코스 저장</button>
+          <p id="save-status" class="status" role="status" hidden></p>
+          <ul id="save-overlaps" class="overlaps" hidden></ul>
+        </form>
+      </article>
+      <details id="request-trace" class="panel trace" hidden>
+        <summary>이번 요청의 실행 과정</summary>
+        <ol id="request-events" class="timeline"></ol>
+      </details>
+    </section>

@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+~$*.xlsx
+__pycache__/
+*.db
+credentials.json
+token.json

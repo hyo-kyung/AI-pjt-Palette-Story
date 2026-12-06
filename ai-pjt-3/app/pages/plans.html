@@ -1,0 +1,31 @@
+    <section class="section" id="plans" aria-labelledby="plans-title">
+      <div class="section-heading">
+        <h2 id="plans-title">저장한 감상 계획</h2>
+        <a class="button" href="#planner" data-tab="planner">감상 코스 만들기</a>
+      </div>
+      <p id="plan-status" class="status" role="status" hidden></p>
+      <ul id="plan-overlaps" class="overlaps" hidden></ul>
+      <div class="reservations">
+        <section class="panel reservation-list" aria-labelledby="reservation-list-title">
+          <div class="reservation-list-heading"><h3 id="reservation-list-title">감상 예약</h3><span id="plan-count" class="muted"></span></div>
+          <ul id="plan-list" class="entry-list"></ul>
+        </section>
+        <section class="panel reservation-detail" aria-labelledby="reservation-detail-title">
+          <h3 id="reservation-detail-title">예약 상세</h3>
+          <p id="plan-placeholder" class="muted">예약을 선택하면 일정과 작품을 확인할 수 있어요.</p>
+          <form id="edit-form" hidden>
+            <div id="plan-summary" class="reservation-summary"></div>
+            <div class="reservation-fields">
+              <label class="reservation-name">계획 제목<input id="edit-title" maxlength="180" required></label>
+              <label>감상 날짜<input id="edit-date" type="date" required></label>
+              <label>시작 시각<input id="edit-time" type="time" required></label>
+            </div>
+            <fieldset class="reservation-works">
+              <legend>예약한 작품</legend>
+              <div id="edit-works"></div>
+            </fieldset>
+            <div class="actions reservation-actions"><button type="button" class="primary" id="view-plan">감상 시작</button><button type="submit" class="plain">변경 저장</button><button type="button" class="plain" id="delete-plan">계획 삭제</button></div>
+          </form>
+        </section>
+      </div>
+    </section>

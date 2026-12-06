@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Palette Story에서 작품의 색과 나에게 주어진 시간에 맞는 명화 감상 코스를 만들어 보세요.">
+  <title>Palette Story · 색으로 만나는 미술관</title>
+  <link rel="icon" href="static/art/logo.png" type="image/png">
+  <link rel="stylesheet" href="static/museum.css">
+  <script defer src="static/museum.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">본문으로 건너뛰기</a>
+  <header id="home" class="site-header shell">
+    <a class="identity" href="#collection" data-tab="collection">
+      <img src="static/art/logo.png" alt="" width="38" height="38">
+      <span>Palette Story</span>
+    </a>
+    <nav aria-label="주 메뉴">
+      <div class="menu-tabs" role="tablist" aria-label="Palette Story 화면">
+        <a id="tab-collection" href="#collection" data-tab="collection" role="tab" aria-controls="panel-collection" aria-selected="true">작품 컬렉션</a>
+        <a id="tab-planner" href="#planner" data-tab="planner" role="tab" aria-controls="panel-planner" aria-selected="false" tabindex="-1">감상 코스</a>
+        <a id="tab-plans" href="#plans" data-tab="plans" role="tab" aria-controls="panel-plans" aria-selected="false" tabindex="-1">저장한 계획</a>
+        <a id="tab-logs" href="#logs" data-tab="logs" role="tab" aria-controls="panel-logs" aria-selected="false" tabindex="-1">실행 기록</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell" id="content" tabindex="-1">
+    <div id="panel-collection" role="tabpanel" aria-labelledby="tab-collection" tabindex="0">
+    <section class="masthead" aria-labelledby="main-title">
+      <div class="masthead-content">
+        <p class="eyebrow">색으로 만나는 미술관</p>
+        <h1 id="main-title">PALETTE <span>STORY</span></h1>
+        <p class="subhead">그림의 색으로 짜는 나만의 명화 감상 코스</p>
+        <a class="button primary" href="#planner" data-tab="planner">감상 코스 만들기</a>
+      </div>
+      <a class="masthead-credit" href="https://www.moma.org/collection/works/79802" target="_blank" rel="noopener noreferrer">Vincent van Gogh · The Starry Night · 1889</a>
+    </section>
+
+    <section class="section" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">컬렉션</p>
+          <h2 id="collection-title">팔레트로 보는 작품</h2>
+        </div>
+        <button class="plain" id="gallery-shuffle" type="button" hidden>다른 작품 보기</button>
+      </div>
+      <p id="gallery-status" class="gallery-status muted" role="status" hidden></p>
+      <div class="gallery" id="art-gallery">
+        <button class="gallery-card" type="button" data-art="cabasson">
+          <img src="static/art/cabasson.jpg" alt="파란 바다를 배경으로 한 카바송 해변" width="960" height="673" loading="lazy">
+          <span class="gallery-copy"><strong>카바송 해변</strong><span>Henri Edmond Cross</span><span class="swatches" aria-hidden="true"><i style="--chip:#E3D5C9"></i><i style="--chip:#AEB2C9"></i><i style="--chip:#848BAF"></i><i style="--chip:#C7A796"></i><i style="--chip:#987265"></i></span></span>
+        </button>
+        <button class="gallery-card" type="button" data-art="bedroom">
+          <img src="static/art/bedroom.jpg" alt="노란 침대와 푸른 벽이 보이는 고흐의 방" width="1000" height="785" loading="lazy">
+          <span class="gallery-copy"><strong>침실</strong><span>Vincent van Gogh</span><span class="swatches" aria-hidden="true"><i style="--chip:#868370"></i><i style="--chip:#9B7212"></i><i style="--chip:#798CAC"></i><i style="--chip:#B0AA8C"></i><i style="--chip:#505343"></i></span></span>
+        </button>
+        <button class="gallery-card" type="button" data-art="compiegne">
+          <img src="static/art/compiegne.jpg" alt="연둣빛과 올리브빛으로 물든 콩피에뉴 숲" width="960" height="798" loading="lazy">
+          <span class="gallery-copy"><strong>콩피에뉴 숲</strong><span>Berthe Morisot</span><span class="swatches" aria-hidden="true"><i style="--chip:#8C925E"></i><i style="--chip:#A1A36D"></i><i style="--chip:#6E7F52"></i><i style="--chip:#B2BA8F"></i><i style="--chip:#446038"></i></span></span>
+        </button>
+      </div>
+    </section>
+
+  <dialog id="art-dialog" class="art-dialog" aria-labelledby="art-dialog-title">
+    <div class="dialog-heading">
+      <h2>작품 상세</h2>
+      <form method="dialog"><button class="plain" aria-label="작품 정보 닫기" autofocus>닫기</button></form>
+    </div>
+    <div id="art-dialog-body" class="art-dialog-body"></div>
+    <div class="gallery-nav">
+      <button type="button" class="plain" id="gallery-prev">이전 작품</button>
+      <span id="gallery-position" role="status"></span>
+      <button type="button" class="plain" id="gallery-next">다음 작품</button>
+    </div>
+  </dialog>
+    </div>
+    <!-- additional-tab-panels -->
+  </main>
+
+  <footer class="shell footer"><a class="identity" href="#collection" data-tab="collection">Palette Story</a></footer>
+
+</body>
+</html>

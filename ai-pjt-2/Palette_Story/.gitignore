@@ -1,0 +1,41 @@
+# 실제 환경설정·인증 정보 (예시 파일은 포함)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python 가상환경·캐시
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 실행 중 생성되는 로컬 벡터 DB
+UI/resources/indexes/
+chroma_db/
+chroma_data/
+chroma_store/
+chroma_storage/
+.chroma/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# 실행 로그·임시 파일 (제출용 검증 로그는 포함)
+*.log
+!UI/docs/evidence/*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# 실제 키가 포함된 것으로 확인된 이전 압축파일
+/Palette_Story.zip

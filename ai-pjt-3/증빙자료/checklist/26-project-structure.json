@@ -1,0 +1,35 @@
+{
+  "checked_project_files": {
+    "index.html": true,
+    "static/museum.js": true,
+    "app/main.py": true,
+    "app/agent.py": true,
+    "app/museums.py": true,
+    "app/artwork_images.py": true,
+    "app/descriptions.py": true
+  },
+  "source_urls_in_code": {
+    "app/main.py": [],
+    "app/agent.py": [
+      "https://gms.ssafy.io/gmsapi/api.openai.com/v1"
+    ],
+    "app/museums.py": [
+      "https://api.artic.edu/api/v1/artworks",
+      "https://collectionapi.metmuseum.org/public/collection",
+      "https://www.artic.edu/artworks/{id}",
+      "https://www.artic.edu/iiif/2",
+      "https://www.metmuseum.org/art/collection/search/{id}",
+      "https://www.wikidata.org/w/api.php",
+      "https://www.wikidata.org/wiki/{qid}"
+    ],
+    "app/artwork_images.py": [
+      "https://commons.wikimedia.org/w/api.php",
+      "https://query.wikidata.org/sparql"
+    ],
+    "app/descriptions.py": [
+      "https://gms.ssafy.io/gmsapi/api.openai.com/v1"
+    ]
+  },
+  "readme_setup": "의 `GMS_API_KEY`를 읽는다. 새 환경에서는 SSAFY GMS에서 본인의 키를 발급받아 설정한다. 선택 변수 `GMS_MODEL`의 기본값은 `gpt-5.4-nano`다. 공개 API에 프로젝트와 연락처를 전달하려면 `PALETTE_STORY_USER_AGENT`를 설정한다. 일정, 대화 맥락, 실행 로그는 기본적으로 `palette_story.db`에 저장한다. `PALETTE_STORY_DB`를 지정하면 다른 SQLite 파일을 사용한다. 파일 탐색기에서 `index.html`을 직접 열면 디자인과 컬렉션을 볼 수 있다.",
+  "readme_sources": "- 시카고 미술관 작품 검색·상세와 공개 이미지. 인증 없는 API 호출은 분당 60건이며, 프로젝트 이름과 연락처를 담은 `AIC-User-Agent` 사용을 안내한다. 프로젝트는 공개로 표시된 이미지를 사용한다. [API 호출 조건](https://api.artic.edu/docs/#authentication) · [이용약관](https://www.artic.edu/terms)\n- The Met 후보 보충과 작품 상세. 키 없이 이용할 수 있고, 호출은 초당 80건 이내로 안내한다. API 이용 조건과 Open Access 이미지의 공개 여부를 따른다. [Collection API 및 연결된 이용약관](https://metmuseum.github.io/)\n- Wikidata의 작품 배경과 Wikimedia Commons의 파일 메타데이터는 Wikimedia Action API를 사용한다. Wikimedia 공식 안내에서 식별되지 않은 서버 요청은 분당 10건, 정책에 맞는 User-Agent를 사용하는 비인증 요청은 분당 200건이며 조건에 따라 달라질 수 있다. 429가 반환되면 프로젝트는 해당 Tool 호출의 제한 사실을 기록한다. Commons 이미지는 Public Domain 또는 CC0 표기를 확인한다. Wikidata Query Service는 소장 번호를 Q ID에 연결하는 데 사용한다. [데이터 접근 안내](https://www.wikidata.org/wiki/Help:Data_access) · [Wikimedia 호출 한도](https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits) · [API 이용 지침](https://foundation.wikimedia.org/wiki/Policy%3AWikimedia_Foundation_API_Usage_Guidelines/en) · [Commons 라이선스](https://commons.wikimedia.org/wiki/Commons:Licensing)\n- SSAFY GMS는 자연어 요청 해석과 작품 설명 번역에 사용한다. 발급된 계정의 API 키로 인증하고, 해당 계정에 적용되는 할당량과 SSAFY의 이용 안내를 따른다. 공개 GMS 페이지에서 모든 계정에 공통으로 적용되는 숫자 한도는 확인할 수 없다. 프로젝트는 해석 요청당 모델 호출을 한 번 수행하며 일시적 통신 오류에 한해 클라이언트가 최대 한 번 재시도한다. 정해진 인사에는 GMS 호출이 없고, 작품 설명 번역은 별도 요청에서 실행한다. [SSAFY GMS 포털](https://gms.ssafy.io/web/)\n- 상단 〈별이 빛나는 밤〉 이미지와 작품 컬렉션은 2회차 Palette Story에 포함된 작품 이미지를 사용했다. [The Starry Night](https://www.moma.org/collection/works/79802) · [카바송 해변](https://www.artic.edu/artworks/100476) · [침실](https://www.artic.edu/artworks/28560) · [콩피에뉴 숲](https://www.artic.edu/artworks/53058)"
+}

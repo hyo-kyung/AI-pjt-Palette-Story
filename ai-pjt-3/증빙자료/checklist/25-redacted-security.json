@@ -1,0 +1,163 @@
+{
+  "project_text_files_checked": 30,
+  "matches": [
+    {
+      "file": "README.md",
+      "line": 2,
+      "value": "[가림]"
+    }
+  ],
+  "git_ignored": [
+    ".env",
+    "palette_story.db"
+  ],
+  "git_tracked_secrets": [],
+  "api_checks": {
+    "env_http_status": 404,
+    "invalid_request": {
+      "detail": "요청 형식과 필수 값을 확인해 주세요."
+    },
+    "missing_gms_key": {
+      "session_id": "971e9442-2340-4466-a2d3-a7761d2e9290",
+      "run_id": "43bdcaac-3533-48ce-b090-2faa5ad79ca8",
+      "status": "error",
+      "intent": null,
+      "reply": ".env에 GMS_API_KEY를 설정한 뒤 다시 요청해 주세요.",
+      "course": null,
+      "schedule": null,
+      "works": [],
+      "context": null,
+      "exclusions": [],
+      "events": [
+        {
+          "run_id": "43bdcaac-3533-48ce-b090-2faa5ad79ca8",
+          "sequence": 1,
+          "event": "run.started",
+          "time": "2026-11-20T08:05:59.817290Z",
+          "data": {}
+        },
+        {
+          "run_id": "43bdcaac-3533-48ce-b090-2faa5ad79ca8",
+          "sequence": 2,
+          "event": "stage.started",
+          "time": "2026-11-20T08:06:00.083461Z",
+          "data": {
+            "stage": "analyze"
+          }
+        },
+        {
+          "run_id": "43bdcaac-3533-48ce-b090-2faa5ad79ca8",
+          "sequence": 3,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:06:00.106217Z",
+          "data": {
+            "stage": "analyze",
+            "ok": false
+          }
+        },
+        {
+          "run_id": "43bdcaac-3533-48ce-b090-2faa5ad79ca8",
+          "sequence": 4,
+          "event": "run.error",
+          "time": "2026-11-20T08:06:00.122365Z",
+          "data": {
+            "code": "GMS_KEY_MISSING",
+            "message": ".env에 GMS_API_KEY를 설정한 뒤 다시 요청해 주세요."
+          }
+        },
+        {
+          "run_id": "43bdcaac-3533-48ce-b090-2faa5ad79ca8",
+          "sequence": 5,
+          "event": "run.finished",
+          "time": "2026-11-20T08:06:00.137978Z",
+          "data": {
+            "status": "error",
+            "ms": 310
+          }
+        }
+      ]
+    },
+    "greeting_without_key": {
+      "session_id": "39590dd9-b529-41f1-8ce2-babd11a75988",
+      "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+      "status": "complete",
+      "intent": "conversation",
+      "reply": "안녕하세요. 감상할 작품 수, 시간, 시작과 끝의 색을 알려 주시면 코스를 만들 수 있어요.",
+      "course": null,
+      "schedule": {},
+      "works": [],
+      "context": null,
+      "exclusions": [],
+      "events": [
+        {
+          "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+          "sequence": 1,
+          "event": "run.started",
+          "time": "2026-11-20T08:06:00.168244Z",
+          "data": {}
+        },
+        {
+          "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+          "sequence": 2,
+          "event": "stage.started",
+          "time": "2026-11-20T08:06:00.191674Z",
+          "data": {
+            "stage": "analyze"
+          }
+        },
+        {
+          "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+          "sequence": 3,
+          "event": "agent.decision",
+          "time": "2026-11-20T08:06:00.204770Z",
+          "data": {
+            "intent": "conversation",
+            "reason": "인사 표현과 일치해 외부 호출 없이 응답",
+            "conditions": {},
+            "schedule": {},
+            "tools": []
+          }
+        },
+        {
+          "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+          "sequence": 4,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:06:00.221381Z",
+          "data": {
+            "stage": "analyze",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+          "sequence": 5,
+          "event": "stage.started",
+          "time": "2026-11-20T08:06:00.236082Z",
+          "data": {
+            "stage": "respond"
+          }
+        },
+        {
+          "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+          "sequence": 6,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:06:00.250597Z",
+          "data": {
+            "stage": "respond",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "8d4608fd-538f-485e-a117-9654792d00b3",
+          "sequence": 7,
+          "event": "run.finished",
+          "time": "2026-11-20T08:06:00.303887Z",
+          "data": {
+            "status": "complete",
+            "ms": 125
+          }
+        }
+      ]
+    }
+  }
+}

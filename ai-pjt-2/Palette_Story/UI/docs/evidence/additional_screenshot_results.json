@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-10-23T15:44:18",
+  "screenshots": [
+    {
+      "file": "color_guide_answer.png",
+      "purpose": "실제 생성한 색채 감상 가이드 본문 일부",
+      "sha256": "56d14776fa3bede620bf395938ece99ab3a3b320a2eaf97e2d351fb49908049c",
+      "origin": "Actual browser viewport screenshot; no synthetic rendering"
+    },
+    {
+      "file": "color_guide_sources.png",
+      "purpose": "가이드의 Wikipedia·로컬 이미지 색채 분석 출처",
+      "sha256": "8fd1839ad7b1d3de3b993aca9763b8a274591f77bbcb7a4c9f490890b6cd62ab",
+      "origin": "Actual browser viewport screenshot; no synthetic rendering"
+    },
+    {
+      "file": "search_vangogh_1880s.png",
+      "purpose": "검색 조건과 첫 결과: 시인의 정원, 1888년",
+      "sha256": "b6e3f92decff6e20e8dcaf4d828d9dd5a6173cff2839d80df56c28125d05af77",
+      "origin": "Actual browser viewport screenshot; no synthetic rendering"
+    },
+    {
+      "file": "search_vangogh_1880s_more.png",
+      "purpose": "후속 검색 결과의 반 고흐·1888~1889년 표시",
+      "sha256": "b0491b1697d4082d1ea0c5e499386d6bd6447ec9d531c5bdbcd176116197f00d",
+      "origin": "Actual browser viewport screenshot; no synthetic rendering"
+    },
+    {
+      "file": "missing_key_notice.png",
+      "purpose": "별도 무키 실행 환경의 키 설정 안내",
+      "sha256": "cbdc5135c6b1f0788dc6b62307b4f60b5e9e8b0ae2d442ffa041cfc18f9e7a8a",
+      "origin": "Actual browser viewport screenshot; no synthetic rendering"
+    },
+    {
+      "file": "empty_index_notice.png",
+      "purpose": "별도 빈 색인 실행 환경의 색인 생성 안내",
+      "sha256": "c2278c292d4e2ea95329d1d255507e381e87e7755d29231e44722db554c506e8",
+      "origin": "Actual browser viewport screenshot; no synthetic rendering"
+    }
+  ],
+  "query": "반 고흐가 1880년대에 그린 작품",
+  "displayed_results": [
+    {
+      "title": "시인의 정원",
+      "artist": "Vincent van Gogh",
+      "year": 1888
+    },
+    {
+      "title": "별이 빛나는 밤",
+      "artist": "Vincent van Gogh",
+      "year": 1889
+    },
+    {
+      "title": "침실",
+      "artist": "Vincent van Gogh",
+      "year": 1889
+    },
+    {
+      "title": "해바라기",
+      "artist": "Vincent van Gogh",
+      "year": 1888
+    },
+    {
+      "title": "밤의 카페 테라스",
+      "artist": "Vincent van Gogh",
+      "year": 1888
+    }
+  ],
+  "condition_check": "All five displayed artists/years satisfy the query in this run",
+  "guide_sources": [
+    "작품 메타데이터",
+    "Wikipedia",
+    "로컬 이미지 색채 분석"
+  ],
+  "error_capture_environment": {
+    "source": "Previously extracted candidate",
+    "python": "Separate fresh Python 3.11 venv",
+    "real_key_used": false,
+    "original_env_modified": false,
+    "original_db_modified": false,
+    "empty_index_case": "Nonfunctional dummy key supplied only to instantiate the client; no search/generation/embedding API request submitted",
+    "temporary_servers_stopped": true
+  },
+  "limitations": [
+    "Guide progress text was observed but screenshot completed after generation; screenshots are final answer evidence",
+    "Individual viewport images do not show all five search results at once",
+    "Original production page and previously extracted candidate have different visual styles; tests do not certify the latest README or every subsequent edit"
+  ]
+}

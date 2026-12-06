@@ -1,0 +1,621 @@
+{
+  "artwork_id": "vangogh_starry_night_1889",
+  "question": "이 작품의 제작 배경을 Wikipedia 출처를 바탕으로 설명해줘.",
+  "production_data_modified": false,
+  "max_pages": 5,
+  "contact_configured": true,
+  "runs": [
+    {
+      "run": 1,
+      "seconds": 42.66,
+      "calls": {
+        "search": 9,
+        "fetch": 5,
+        "keyword": 1,
+        "select": 1
+      },
+      "page_count": 5,
+      "chunk_count": 105,
+      "core_page_ids": [
+        "15940"
+      ],
+      "titles": [
+        "별이 빛나는 밤",
+        "빈센트 반 고흐",
+        "생레미 생폴 요양원 (반 고흐)",
+        "후기인상주의",
+        "빈센트 반 고흐의 작품 목록"
+      ],
+      "events": [
+        {
+          "kind": "search",
+          "query": "The Starry Night",
+          "candidates": [
+            {
+              "page_id": 2608963,
+              "title": "Starry Night"
+            },
+            {
+              "page_id": 15940,
+              "title": "별이 빛나는 밤"
+            },
+            {
+              "page_id": 3872644,
+              "title": "론강의 별이 빛나는 밤"
+            },
+            {
+              "page_id": 2334407,
+              "title": "Vincent (노래)"
+            },
+            {
+              "page_id": 3377,
+              "title": "보아"
+            },
+            {
+              "page_id": 3584499,
+              "title": "FIFTY FIFTY"
+            },
+            {
+              "page_id": 1348681,
+              "title": "동방신기의 콘서트 투어 목록"
+            },
+            {
+              "page_id": 22197,
+              "title": "봉황자리"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "별이 빛나는 밤",
+          "candidates": [
+            {
+              "page_id": 15940,
+              "title": "별이 빛나는 밤"
+            },
+            {
+              "page_id": 29836,
+              "title": "별이 빛나는 밤에"
+            },
+            {
+              "page_id": 3872644,
+              "title": "론강의 별이 빛나는 밤"
+            },
+            {
+              "page_id": 1600671,
+              "title": "고호의 별이 빛나는 밤에"
+            },
+            {
+              "page_id": 4260572,
+              "title": "별이 빛나는 밤 (밀레)"
+            },
+            {
+              "page_id": 3069470,
+              "title": "별이 빛나는 밤 프로덕션"
+            },
+            {
+              "page_id": 772262,
+              "title": "별이 빛나는 밤 (영화)"
+            },
+            {
+              "page_id": 503501,
+              "title": "별이 빛나는 밤 (동음이의)"
+            }
+          ]
+        },
+        {
+          "kind": "fetch",
+          "title": "별이 빛나는 밤",
+          "found": true,
+          "length": 12280
+        },
+        {
+          "kind": "keywords",
+          "values": [
+            "The Starry Night",
+            "The Starry Night Vincent van Gogh",
+            "Vincent van Gogh",
+            "빈센트 반 고흐 생레미",
+            "1889년 반 고흐 생레미 정신병원",
+            "Post-Impressionism 정의",
+            "반 고흐 화풍 소용돌이 붓질",
+            "The Starry Night 제작 배경"
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "The Starry Night Vincent van Gogh",
+          "candidates": [
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 15940,
+              "title": "별이 빛나는 밤"
+            },
+            {
+              "page_id": 575185,
+              "title": "풍경화"
+            },
+            {
+              "page_id": 4136209,
+              "title": "비 (반 고흐)"
+            },
+            {
+              "page_id": 4260572,
+              "title": "별이 빛나는 밤 (밀레)"
+            },
+            {
+              "page_id": 4139710,
+              "title": "수확하는 사람"
+            },
+            {
+              "page_id": 4137084,
+              "title": "빈센트 반 고흐의 건강"
+            },
+            {
+              "page_id": 4139438,
+              "title": "빈센트 반 고흐의 사후의 명성"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "Vincent van Gogh",
+          "candidates": [
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 15940,
+              "title": "별이 빛나는 밤"
+            },
+            {
+              "page_id": 1015849,
+              "title": "반 고흐 미술관"
+            },
+            {
+              "page_id": 3844091,
+              "title": "아를의 방"
+            },
+            {
+              "page_id": 14206,
+              "title": "테오 반 고흐 (미술상)"
+            },
+            {
+              "page_id": 4139668,
+              "title": "빈센트 반 고흐 (러셀)"
+            },
+            {
+              "page_id": 4140168,
+              "title": "아를 빈센트 반 고흐 재단"
+            },
+            {
+              "page_id": 4128853,
+              "title": "반 고흐의 의자"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "빈센트 반 고흐 생레미",
+          "candidates": [
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 4139956,
+              "title": "생레미 생폴 요양원 (반 고흐)"
+            },
+            {
+              "page_id": 3124574,
+              "title": "빈센트 반 고흐의 자화상"
+            },
+            {
+              "page_id": 3336243,
+              "title": "빈센트 반 고흐의 편지"
+            },
+            {
+              "page_id": 4103908,
+              "title": "빈센트 반 고흐의 작품 목록"
+            },
+            {
+              "page_id": 1015849,
+              "title": "반 고흐 미술관"
+            },
+            {
+              "page_id": 4104333,
+              "title": "빈센트 반 고흐의 초상화"
+            },
+            {
+              "page_id": 4137316,
+              "title": "빈센트 반 고흐의 죽음"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "1889년 반 고흐 생레미 정신병원",
+          "candidates": [
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 4139956,
+              "title": "생레미 생폴 요양원 (반 고흐)"
+            },
+            {
+              "page_id": 3872527,
+              "title": "붓꽃 (반 고흐)"
+            },
+            {
+              "page_id": 15940,
+              "title": "별이 빛나는 밤"
+            },
+            {
+              "page_id": 3124574,
+              "title": "빈센트 반 고흐의 자화상"
+            },
+            {
+              "page_id": 4138204,
+              "title": "밀밭 (반 고흐)"
+            },
+            {
+              "page_id": 2945657,
+              "title": "요하나 반 고흐봉어르"
+            },
+            {
+              "page_id": 4135646,
+              "title": "정원사 (반 고흐)"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "Post-Impressionism 정의",
+          "candidates": [
+            {
+              "page_id": 5012,
+              "title": "인상주의"
+            },
+            {
+              "page_id": 743095,
+              "title": "후기인상주의"
+            },
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 2559364,
+              "title": "생트빅투아르산 (세잔)"
+            },
+            {
+              "page_id": 4119503,
+              "title": "미술 사조 목록"
+            },
+            {
+              "page_id": 267235,
+              "title": "폴 시냐크"
+            },
+            {
+              "page_id": 4114407,
+              "title": "온실에서"
+            },
+            {
+              "page_id": 570666,
+              "title": "2차적저작물"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "반 고흐 화풍 소용돌이 붓질",
+          "candidates": [
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 4125359,
+              "title": "회화의 역사"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "The Starry Night 제작 배경",
+          "candidates": [
+            {
+              "page_id": 15940,
+              "title": "별이 빛나는 밤"
+            },
+            {
+              "page_id": 70697,
+              "title": "유희열"
+            },
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 4260572,
+              "title": "별이 빛나는 밤 (밀레)"
+            },
+            {
+              "page_id": 2608818,
+              "title": "주스 월드"
+            },
+            {
+              "page_id": 951391,
+              "title": "엘리 굴딩"
+            },
+            {
+              "page_id": 3040713,
+              "title": "Strictly 4 My N.I.G.G.A.Z..."
+            },
+            {
+              "page_id": 366169,
+              "title": "테일즈 오브 시리즈"
+            }
+          ]
+        },
+        {
+          "kind": "selection",
+          "limit": 4,
+          "selected": [
+            {
+              "page_id": 9671,
+              "title": "빈센트 반 고흐"
+            },
+            {
+              "page_id": 4139956,
+              "title": "생레미 생폴 요양원 (반 고흐)"
+            },
+            {
+              "page_id": 743095,
+              "title": "후기인상주의"
+            },
+            {
+              "page_id": 4103908,
+              "title": "빈센트 반 고흐의 작품 목록"
+            }
+          ],
+          "excluded": [
+            {
+              "page_id": 2608963,
+              "title": "Starry Night"
+            },
+            {
+              "page_id": 3872644,
+              "title": "론강의 별이 빛나는 밤"
+            },
+            {
+              "page_id": 2334407,
+              "title": "Vincent (노래)"
+            },
+            {
+              "page_id": 3377,
+              "title": "보아"
+            },
+            {
+              "page_id": 3584499,
+              "title": "FIFTY FIFTY"
+            },
+            {
+              "page_id": 1348681,
+              "title": "동방신기의 콘서트 투어 목록"
+            },
+            {
+              "page_id": 22197,
+              "title": "봉황자리"
+            },
+            {
+              "page_id": 29836,
+              "title": "별이 빛나는 밤에"
+            },
+            {
+              "page_id": 1600671,
+              "title": "고호의 별이 빛나는 밤에"
+            },
+            {
+              "page_id": 4260572,
+              "title": "별이 빛나는 밤 (밀레)"
+            },
+            {
+              "page_id": 3069470,
+              "title": "별이 빛나는 밤 프로덕션"
+            },
+            {
+              "page_id": 772262,
+              "title": "별이 빛나는 밤 (영화)"
+            },
+            {
+              "page_id": 503501,
+              "title": "별이 빛나는 밤 (동음이의)"
+            },
+            {
+              "page_id": 575185,
+              "title": "풍경화"
+            },
+            {
+              "page_id": 4136209,
+              "title": "비 (반 고흐)"
+            },
+            {
+              "page_id": 4139710,
+              "title": "수확하는 사람"
+            },
+            {
+              "page_id": 4137084,
+              "title": "빈센트 반 고흐의 건강"
+            },
+            {
+              "page_id": 4139438,
+              "title": "빈센트 반 고흐의 사후의 명성"
+            },
+            {
+              "page_id": 1015849,
+              "title": "반 고흐 미술관"
+            },
+            {
+              "page_id": 3844091,
+              "title": "아를의 방"
+            },
+            {
+              "page_id": 14206,
+              "title": "테오 반 고흐 (미술상)"
+            },
+            {
+              "page_id": 4139668,
+              "title": "빈센트 반 고흐 (러셀)"
+            },
+            {
+              "page_id": 4140168,
+              "title": "아를 빈센트 반 고흐 재단"
+            },
+            {
+              "page_id": 4128853,
+              "title": "반 고흐의 의자"
+            },
+            {
+              "page_id": 3124574,
+              "title": "빈센트 반 고흐의 자화상"
+            },
+            {
+              "page_id": 3336243,
+              "title": "빈센트 반 고흐의 편지"
+            },
+            {
+              "page_id": 4104333,
+              "title": "빈센트 반 고흐의 초상화"
+            },
+            {
+              "page_id": 4137316,
+              "title": "빈센트 반 고흐의 죽음"
+            },
+            {
+              "page_id": 3872527,
+              "title": "붓꽃 (반 고흐)"
+            },
+            {
+              "page_id": 4138204,
+              "title": "밀밭 (반 고흐)"
+            },
+            {
+              "page_id": 2945657,
+              "title": "요하나 반 고흐봉어르"
+            },
+            {
+              "page_id": 4135646,
+              "title": "정원사 (반 고흐)"
+            },
+            {
+              "page_id": 5012,
+              "title": "인상주의"
+            },
+            {
+              "page_id": 2559364,
+              "title": "생트빅투아르산 (세잔)"
+            },
+            {
+              "page_id": 4119503,
+              "title": "미술 사조 목록"
+            },
+            {
+              "page_id": 267235,
+              "title": "폴 시냐크"
+            },
+            {
+              "page_id": 4114407,
+              "title": "온실에서"
+            },
+            {
+              "page_id": 570666,
+              "title": "2차적저작물"
+            },
+            {
+              "page_id": 4125359,
+              "title": "회화의 역사"
+            },
+            {
+              "page_id": 70697,
+              "title": "유희열"
+            },
+            {
+              "page_id": 2608818,
+              "title": "주스 월드"
+            },
+            {
+              "page_id": 951391,
+              "title": "엘리 굴딩"
+            },
+            {
+              "page_id": 3040713,
+              "title": "Strictly 4 My N.I.G.G.A.Z..."
+            },
+            {
+              "page_id": 366169,
+              "title": "테일즈 오브 시리즈"
+            }
+          ]
+        },
+        {
+          "kind": "fetch",
+          "title": "빈센트 반 고흐",
+          "found": true,
+          "length": 39758
+        },
+        {
+          "kind": "fetch",
+          "title": "생레미 생폴 요양원 (반 고흐)",
+          "found": true,
+          "length": 11130
+        },
+        {
+          "kind": "fetch",
+          "title": "후기인상주의",
+          "found": true,
+          "length": 6147
+        },
+        {
+          "kind": "fetch",
+          "title": "빈센트 반 고흐의 작품 목록",
+          "found": true,
+          "length": 2628
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "seconds": 0.362,
+      "calls": {
+        "search": 0,
+        "fetch": 0,
+        "keyword": 0,
+        "select": 0
+      },
+      "page_count": 5,
+      "chunk_count": 105,
+      "core_page_ids": [
+        "15940"
+      ],
+      "titles": [
+        "별이 빛나는 밤",
+        "빈센트 반 고흐",
+        "생레미 생폴 요양원 (반 고흐)",
+        "후기인상주의",
+        "빈센트 반 고흐의 작품 목록"
+      ],
+      "events": []
+    }
+  ],
+  "checklist3_pass": true,
+  "checklist4_pass": true,
+  "core_document_present": true,
+  "status": "completed"
+}

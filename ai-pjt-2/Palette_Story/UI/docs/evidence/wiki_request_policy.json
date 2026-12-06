@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-10-23T15:06:53",
+  "retry_tests": [
+    {
+      "test": "429 Retry-After seconds",
+      "calls": 2,
+      "waits_seconds": [
+        12.0
+      ],
+      "error_type": null,
+      "passed": true
+    },
+    {
+      "test": "429 invalid Retry-After fallback",
+      "calls": 2,
+      "waits_seconds": [
+        5.0
+      ],
+      "error_type": null,
+      "passed": true
+    },
+    {
+      "test": "503 retry",
+      "calls": 2,
+      "waits_seconds": [
+        1.0
+      ],
+      "error_type": null,
+      "passed": true
+    },
+    {
+      "test": "timeout retry",
+      "calls": 2,
+      "waits_seconds": [
+        1.0
+      ],
+      "error_type": null,
+      "passed": true
+    },
+    {
+      "test": "connection error retry",
+      "calls": 2,
+      "waits_seconds": [
+        1.0
+      ],
+      "error_type": null,
+      "passed": true
+    },
+    {
+      "test": "404 not retried",
+      "calls": 1,
+      "waits_seconds": [],
+      "error_type": "HTTPError",
+      "passed": true
+    },
+    {
+      "test": "timeout retry cap",
+      "calls": 4,
+      "waits_seconds": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "error_type": "Timeout",
+      "passed": true
+    },
+    {
+      "test": "429 retry cap",
+      "calls": 4,
+      "waits_seconds": [
+        5.0,
+        5.0,
+        8.0,
+        16.0
+      ],
+      "error_type": "RuntimeError",
+      "passed": true
+    }
+  ],
+  "header_and_serial_collector_checks": {
+    "contact_present": true,
+    "contact_format_valid": true,
+    "contact_in_actual_session_header": true,
+    "gzip_requested": true,
+    "search_wait_0_5_in_collector": true,
+    "download_wait_1_in_collector": true
+  },
+  "passed": true,
+  "limits": "HTTP failures simulated with real request wrapper; collector sleep checked in code. Real successful API requests were verified in earlier live runs. Does not certify all deployment concurrency/rate policies."
+}

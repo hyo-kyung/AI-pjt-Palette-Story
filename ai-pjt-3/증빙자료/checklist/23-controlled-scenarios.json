@@ -1,0 +1,2439 @@
+[
+  {
+    "scenario": "첫 조회에서 충족",
+    "case": "normal",
+    "request": "시카고 미술관 풍경화 두 점을 10분 동안 감상하는 코스를 짜 줘.",
+    "expected": {
+      "status": "complete",
+      "replans": 0,
+      "failures": 0
+    },
+    "actual": {
+      "status": "complete",
+      "replans": 0,
+      "failures": 0,
+      "tool_calls": 3
+    },
+    "matches": true,
+    "api_roundtrip_ms": 221,
+    "reply": {
+      "session_id": "af330026-62a8-4df6-9a6c-48c8763cad68",
+      "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+      "status": "complete",
+      "intent": "course",
+      "reply": "명화 2점을 10분 동안 감상하는 코스를 만들었어요.",
+      "course": {
+        "id": "dd5f5d5b-b5ee-4985-bd52-a3db8fa1ca97",
+        "title": "명화 감상 코스 · 2점",
+        "minutes": 10,
+        "works": [
+          {
+            "museum": "aic",
+            "id": "100476",
+            "title": "카바송 해변",
+            "artist": "검증용 작가",
+            "year": null,
+            "year_start": null,
+            "year_end": null,
+            "url": null,
+            "image": null,
+            "description": null,
+            "description_ko": null,
+            "image_source": null,
+            "image_credit_url": null,
+            "image_license": null,
+            "palette": [
+              {
+                "hex": "#FFFF00",
+                "ratio": 80.0
+              }
+            ],
+            "palette_source": "기존 Palette Story 색채 분석",
+            "color": null,
+            "color_checks": [],
+            "context": null,
+            "minutes": 5
+          },
+          {
+            "museum": "aic",
+            "id": "28560",
+            "title": "침실",
+            "artist": "검증용 작가",
+            "year": null,
+            "year_start": null,
+            "year_end": null,
+            "url": null,
+            "image": null,
+            "description": "침실의 벽이 보입니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. ",
+            "description_ko": null,
+            "image_source": null,
+            "image_credit_url": null,
+            "image_license": null,
+            "palette": [
+              {
+                "hex": "#FF0000",
+                "ratio": 80.0
+              }
+            ],
+            "palette_source": "기존 Palette Story 색채 분석",
+            "color": null,
+            "color_checks": [],
+            "context": null,
+            "minutes": 5
+          }
+        ]
+      },
+      "schedule": {},
+      "works": [],
+      "context": null,
+      "exclusions": [],
+      "events": [
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 1,
+          "event": "run.started",
+          "time": "2026-11-20T08:05:57.673521Z",
+          "data": {}
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 2,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.691479Z",
+          "data": {
+            "stage": "analyze"
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 3,
+          "event": "agent.decision",
+          "time": "2026-11-20T08:05:57.702410Z",
+          "data": {
+            "intent": "course",
+            "reason": "색과 시간 조건이 있는 코스",
+            "conditions": {
+              "minutes": 10,
+              "count": 2,
+              "museum": "aic",
+              "subject": "normal"
+            },
+            "schedule": {},
+            "tools": [
+              "search_artworks",
+              "artwork_details",
+              "artwork_context"
+            ]
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 4,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:57.710538Z",
+          "data": {
+            "stage": "analyze",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 5,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.721054Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 6,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:57.730201Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "aic",
+              "normal"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 7,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:57.738484Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 8,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.749827Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 9,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:57.756604Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "ca48e1f0-cc0b-490c-a77f-f3b2f3eedbfe",
+            "arguments": {
+              "query": "normal",
+              "museum": "aic",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 10,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:57.766178Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "ca48e1f0-cc0b-490c-a77f-f3b2f3eedbfe",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "100476",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "28560",
+                    "museum": "aic"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 11,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:57.774108Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "a9f23efc-4b4e-4739-86af-8ea05f14410c",
+            "arguments": {
+              "museum": "aic",
+              "id": "100476"
+            }
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 12,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:57.783343Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "a9f23efc-4b4e-4739-86af-8ea05f14410c",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "100476",
+                "title": "카바송 해변",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": null,
+                "palette": [
+                  {
+                    "hex": "#FFFF00",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 13,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:57.790178Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "529203a4-457b-41ba-aa0e-884dd5c5cc69",
+            "arguments": {
+              "museum": "aic",
+              "id": "28560"
+            }
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 14,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:57.800710Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "529203a4-457b-41ba-aa0e-884dd5c5cc69",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "28560",
+                "title": "침실",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": "침실의 벽이 보입니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. ",
+                "palette": [
+                  {
+                    "hex": "#FF0000",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 15,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:57.809265Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 16,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.818186Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 17,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:57.828580Z",
+          "data": {
+            "candidates": 2,
+            "selected": 2,
+            "missing": [],
+            "best": {}
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 18,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:57.836951Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 19,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.846946Z",
+          "data": {
+            "stage": "respond"
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 20,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:57.855157Z",
+          "data": {
+            "stage": "respond",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "9e2ec369-68c3-4290-b329-7923393b9e50",
+          "sequence": 21,
+          "event": "run.finished",
+          "time": "2026-11-20T08:05:57.875422Z",
+          "data": {
+            "status": "complete",
+            "ms": 195
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "재계획 후 충족",
+    "case": "replan",
+    "request": "15분 동안 명화 세 점을 보고 싶어. 파랑으로 시작하고 노랑으로 끝나는 코스를 짜 줘.",
+    "expected": {
+      "status": "complete",
+      "replans": 1,
+      "failures": 0
+    },
+    "actual": {
+      "status": "complete",
+      "replans": 1,
+      "failures": 0,
+      "tool_calls": 6
+    },
+    "matches": true,
+    "api_roundtrip_ms": 460,
+    "reply": {
+      "session_id": "a26ce94f-24ea-4658-abb1-c287a9bfadd7",
+      "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+      "status": "complete",
+      "intent": "course",
+      "reply": "명화 3점을 15분 동안 감상하는 코스를 만들었어요.",
+      "course": {
+        "id": "6bc3ba3d-d163-43c4-be2f-7758c39efb7d",
+        "title": "명화 감상 코스 · 3점",
+        "minutes": 15,
+        "works": [
+          {
+            "museum": "met",
+            "id": "100476",
+            "title": "푸른 화병",
+            "artist": "검증용 작가",
+            "year": null,
+            "year_start": null,
+            "year_end": null,
+            "url": null,
+            "image": null,
+            "description": "푸른 화병이 놓여 있습니다. 빛이 가장자리에 닿습니다. 배경은 어둡습니다.",
+            "description_ko": null,
+            "image_source": null,
+            "image_credit_url": null,
+            "image_license": null,
+            "palette": [
+              {
+                "hex": "#0000FF",
+                "ratio": 80.0
+              }
+            ],
+            "palette_source": "기존 Palette Story 색채 분석",
+            "color": {
+              "target": "#0000FF",
+              "percent": 80.0,
+              "minimum": 20.0,
+              "source": "기존 Palette Story 색채 분석",
+              "clusters": [
+                {
+                  "hex": "#0000FF",
+                  "ratio": 80.0
+                }
+              ]
+            },
+            "color_checks": [
+              {
+                "target": "#0000FF",
+                "minimum": 20.0,
+                "percent": 80.0,
+                "applies": true
+              },
+              {
+                "target": "#FFFF00",
+                "minimum": 20.0,
+                "percent": 0.0,
+                "applies": false
+              }
+            ],
+            "context": {
+              "id": "Q12418",
+              "title": "모나리자",
+              "description": "검증용 배경 응답",
+              "url": "https://www.wikidata.org/wiki/Q12418"
+            },
+            "minutes": 5
+          },
+          {
+            "museum": "aic",
+            "id": "28560",
+            "title": "침실",
+            "artist": "검증용 작가",
+            "year": null,
+            "year_start": null,
+            "year_end": null,
+            "url": null,
+            "image": null,
+            "description": "침실의 벽이 보입니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. ",
+            "description_ko": null,
+            "image_source": null,
+            "image_credit_url": null,
+            "image_license": null,
+            "palette": [
+              {
+                "hex": "#FF0000",
+                "ratio": 80.0
+              }
+            ],
+            "palette_source": "기존 Palette Story 색채 분석",
+            "color": null,
+            "color_checks": [
+              {
+                "target": "#0000FF",
+                "minimum": 20.0,
+                "percent": 0.0,
+                "applies": false
+              },
+              {
+                "target": "#FFFF00",
+                "minimum": 20.0,
+                "percent": 0.0,
+                "applies": false
+              }
+            ],
+            "context": null,
+            "minutes": 5
+          },
+          {
+            "museum": "aic",
+            "id": "100476",
+            "title": "카바송 해변",
+            "artist": "검증용 작가",
+            "year": null,
+            "year_start": null,
+            "year_end": null,
+            "url": null,
+            "image": null,
+            "description": null,
+            "description_ko": null,
+            "image_source": null,
+            "image_credit_url": null,
+            "image_license": null,
+            "palette": [
+              {
+                "hex": "#FFFF00",
+                "ratio": 80.0
+              }
+            ],
+            "palette_source": "기존 Palette Story 색채 분석",
+            "color": {
+              "target": "#FFFF00",
+              "percent": 80.0,
+              "minimum": 20.0,
+              "source": "기존 Palette Story 색채 분석",
+              "clusters": [
+                {
+                  "hex": "#FFFF00",
+                  "ratio": 80.0
+                }
+              ]
+            },
+            "color_checks": [
+              {
+                "target": "#0000FF",
+                "minimum": 20.0,
+                "percent": 0.0,
+                "applies": false
+              },
+              {
+                "target": "#FFFF00",
+                "minimum": 20.0,
+                "percent": 80.0,
+                "applies": true
+              }
+            ],
+            "context": null,
+            "minutes": 5
+          }
+        ]
+      },
+      "schedule": {},
+      "works": [],
+      "context": null,
+      "exclusions": [],
+      "events": [
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 1,
+          "event": "run.started",
+          "time": "2026-11-20T08:05:57.894789Z",
+          "data": {}
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 2,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.916863Z",
+          "data": {
+            "stage": "analyze"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 3,
+          "event": "agent.decision",
+          "time": "2026-11-20T08:05:57.926061Z",
+          "data": {
+            "intent": "course",
+            "reason": "색과 시간 조건이 있는 코스",
+            "conditions": {
+              "minutes": 15,
+              "count": 3,
+              "first_color": "#0000FF",
+              "last_color": "#FFFF00",
+              "subject": "replan"
+            },
+            "schedule": {},
+            "tools": [
+              "search_artworks",
+              "artwork_details",
+              "artwork_context"
+            ]
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 4,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:57.935933Z",
+          "data": {
+            "stage": "analyze",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 5,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.946089Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 6,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:57.954364Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "aic",
+              "replan"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 7,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:57.964198Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 8,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:57.972230Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 9,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:57.980654Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "41787eb1-e007-4c9c-8d56-4dfa5365f1db",
+            "arguments": {
+              "query": "replan",
+              "museum": "aic",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 10,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:57.988841Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "41787eb1-e007-4c9c-8d56-4dfa5365f1db",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "100476",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "28560",
+                    "museum": "aic"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 11,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:57.998764Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "26229052-983b-48ce-9077-349ba126e724",
+            "arguments": {
+              "museum": "aic",
+              "id": "100476"
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 12,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.005899Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "26229052-983b-48ce-9077-349ba126e724",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "100476",
+                "title": "카바송 해변",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": null,
+                "palette": [
+                  {
+                    "hex": "#FFFF00",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 13,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.016914Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "d0bff1a9-9757-4eb5-825b-217626100bf2",
+            "arguments": {
+              "museum": "aic",
+              "id": "28560"
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 14,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.025931Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "d0bff1a9-9757-4eb5-825b-217626100bf2",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "28560",
+                "title": "침실",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": "침실의 벽이 보입니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. ",
+                "palette": [
+                  {
+                    "hex": "#FF0000",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 15,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.036944Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 16,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.048353Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 17,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:58.056038Z",
+          "data": {
+            "candidates": 2,
+            "selected": 0,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "best": {
+              "첫 작품": 0,
+              "마지막 작품": 80.0
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 18,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.065053Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 19,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.077007Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 20,
+          "event": "agent.replan",
+          "time": "2026-11-20T08:05:58.086009Z",
+          "data": {
+            "number": 1,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "next_search": [
+              "met",
+              "replan"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 21,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:58.105262Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "met",
+              "replan"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 22,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.118117Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 23,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.134598Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 24,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.149293Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "a6a5c469-485b-4fb5-9e30-cf93c4037070",
+            "arguments": {
+              "query": "replan",
+              "museum": "met",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 25,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.162661Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "a6a5c469-485b-4fb5-9e30-cf93c4037070",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "100476",
+                    "museum": "met"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 26,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.175290Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "23ef56ef-fd12-4a85-9e09-89009a679f1a",
+            "arguments": {
+              "museum": "met",
+              "id": "100476"
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 27,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.186868Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "23ef56ef-fd12-4a85-9e09-89009a679f1a",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "met",
+                "id": "100476",
+                "title": "푸른 화병",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": "푸른 화병이 놓여 있습니다. 빛이 가장자리에 닿습니다. 배경은 어둡습니다.",
+                "palette": [
+                  {
+                    "hex": "#0000FF",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": "Q12418"
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 28,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.201496Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 29,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.215135Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 30,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.229796Z",
+          "data": {
+            "tool": "artwork_context",
+            "call": "7d8e38f9-31a8-4366-9719-c029c5841ace",
+            "arguments": {
+              "qid": "Q12418"
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 31,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.245119Z",
+          "data": {
+            "tool": "artwork_context",
+            "call": "7d8e38f9-31a8-4366-9719-c029c5841ace",
+            "result": {
+              "ok": true,
+              "data": {
+                "id": "Q12418",
+                "title": "모나리자",
+                "description": "검증용 배경 응답",
+                "url": "https://www.wikidata.org/wiki/Q12418"
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 32,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:58.257353Z",
+          "data": {
+            "candidates": 3,
+            "selected": 3,
+            "missing": [],
+            "best": {
+              "첫 작품": 80.0,
+              "마지막 작품": 80.0
+            }
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 33,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.271171Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 34,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.285883Z",
+          "data": {
+            "stage": "respond"
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 35,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.300666Z",
+          "data": {
+            "stage": "respond",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "6f50c0c5-4e17-43a7-8b0b-10946599418a",
+          "sequence": 36,
+          "event": "run.finished",
+          "time": "2026-11-20T08:05:58.329586Z",
+          "data": {
+            "status": "complete",
+            "ms": 426
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "제약 미충족으로 상한 도달",
+    "case": "cap",
+    "request": "시카고 미술관 명화 세 점을 15분 동안 보고 싶어. 첫 작품의 파랑 계열 비율이 99% 이상이어야 해.",
+    "expected": {
+      "status": "partial",
+      "replans": 3,
+      "failures": 0
+    },
+    "actual": {
+      "status": "partial",
+      "replans": 3,
+      "failures": 0,
+      "tool_calls": 6
+    },
+    "matches": true,
+    "api_roundtrip_ms": 754,
+    "reply": {
+      "session_id": "9177dc6f-a960-4754-99aa-38075f8dc5d9",
+      "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+      "status": "partial",
+      "intent": "course",
+      "reply": "확인한 작품에서 다음 조건을 채우지 못했어요. 작품 3점, 첫 작품의 색상. 확인한 비율은 첫 작품 최대 0%입니다. 감상 조건을 조정해 주시겠어요? 후보 검색을 최대 3회 다시 진행했어요.",
+      "course": null,
+      "schedule": {},
+      "works": [],
+      "context": null,
+      "exclusions": [
+        "카바송 해변 · 첫 작품 색상 0% / 기준 99.0% 미달",
+        "침실 · 첫 작품 색상 0% / 기준 99.0% 미달"
+      ],
+      "events": [
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 1,
+          "event": "run.started",
+          "time": "2026-11-20T08:05:58.354937Z",
+          "data": {}
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 2,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.378923Z",
+          "data": {
+            "stage": "analyze"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 3,
+          "event": "agent.decision",
+          "time": "2026-11-20T08:05:58.391445Z",
+          "data": {
+            "intent": "course",
+            "reason": "색과 시간 조건이 있는 코스",
+            "conditions": {
+              "minutes": 15,
+              "count": 3,
+              "first_color": "#0000FF",
+              "first_ratio": 99.0,
+              "museum": "aic",
+              "subject": "cap"
+            },
+            "schedule": {},
+            "tools": [
+              "search_artworks",
+              "artwork_details",
+              "artwork_context"
+            ]
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 4,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.405098Z",
+          "data": {
+            "stage": "analyze",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 5,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.418597Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 6,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:58.430311Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "aic",
+              "cap"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 7,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.444379Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 8,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.458329Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 9,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.470813Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "c0fd02b0-8b7e-4281-a356-dad7a7999ca3",
+            "arguments": {
+              "query": "cap",
+              "museum": "aic",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 10,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.483656Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "c0fd02b0-8b7e-4281-a356-dad7a7999ca3",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "100476",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "28560",
+                    "museum": "aic"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 11,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.496686Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "8e9b5199-2fcf-4721-a3cc-ad56554cf5df",
+            "arguments": {
+              "museum": "aic",
+              "id": "100476"
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 12,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.510606Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "8e9b5199-2fcf-4721-a3cc-ad56554cf5df",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "100476",
+                "title": "카바송 해변",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": null,
+                "palette": [
+                  {
+                    "hex": "#FFFF00",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 13,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.524533Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "1f066cb5-0ec3-429d-9827-6bbe5e018d54",
+            "arguments": {
+              "museum": "aic",
+              "id": "28560"
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 14,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.538546Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "1f066cb5-0ec3-429d-9827-6bbe5e018d54",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "28560",
+                "title": "침실",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": "침실의 벽이 보입니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. ",
+                "palette": [
+                  {
+                    "hex": "#FF0000",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 15,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.551203Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 16,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.565920Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 17,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:58.578152Z",
+          "data": {
+            "candidates": 2,
+            "selected": 0,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "best": {
+              "첫 작품": 0
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 18,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.589725Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 19,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.605107Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 20,
+          "event": "agent.replan",
+          "time": "2026-11-20T08:05:58.618159Z",
+          "data": {
+            "number": 1,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "next_search": [
+              "aic",
+              "Landscape"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 21,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:58.630010Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "aic",
+              "Landscape"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 22,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.642310Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 23,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.655313Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 24,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.668517Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "4d24f2ee-7cc3-4ecc-9e71-c11ea605c2fd",
+            "arguments": {
+              "query": "Landscape",
+              "museum": "aic",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 25,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.680197Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "4d24f2ee-7cc3-4ecc-9e71-c11ea605c2fd",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "100476",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "28560",
+                    "museum": "aic"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 26,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.692918Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 27,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.706189Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 28,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:58.719019Z",
+          "data": {
+            "candidates": 2,
+            "selected": 0,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "best": {
+              "첫 작품": 0
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 29,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.732053Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 30,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.745693Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 31,
+          "event": "agent.replan",
+          "time": "2026-11-20T08:05:58.756260Z",
+          "data": {
+            "number": 2,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "next_search": [
+              "aic",
+              "Painting"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 32,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:58.769429Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "aic",
+              "Painting"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 33,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.782056Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 34,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.795260Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 35,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.808336Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "2f10d2de-9590-4471-bd6a-a67ae90c6919",
+            "arguments": {
+              "query": "Painting",
+              "museum": "aic",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 36,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.822243Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "2f10d2de-9590-4471-bd6a-a67ae90c6919",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "100476",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "28560",
+                    "museum": "aic"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 37,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.834803Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 38,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.849405Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 39,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:58.862090Z",
+          "data": {
+            "candidates": 2,
+            "selected": 0,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "best": {
+              "첫 작품": 0
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 40,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.874616Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 41,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.888847Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 42,
+          "event": "agent.replan",
+          "time": "2026-11-20T08:05:58.901750Z",
+          "data": {
+            "number": 3,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "next_search": [
+              "aic",
+              "Still life"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 43,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:58.916151Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "aic",
+              "Still life"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 44,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.931388Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 45,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:58.955874Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 46,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:58.968526Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "815084de-dc4c-4097-a53e-779171ffa2ad",
+            "arguments": {
+              "query": "Still life",
+              "museum": "aic",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 47,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:58.981536Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "815084de-dc4c-4097-a53e-779171ffa2ad",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "100476",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "28560",
+                    "museum": "aic"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 48,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:58.993186Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 49,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.006836Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 50,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:59.019349Z",
+          "data": {
+            "candidates": 2,
+            "selected": 0,
+            "missing": [
+              "작품 3점",
+              "첫 작품의 색상"
+            ],
+            "best": {
+              "첫 작품": 0
+            }
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 51,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.030256Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 52,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.044434Z",
+          "data": {
+            "stage": "respond"
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 53,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.057541Z",
+          "data": {
+            "stage": "respond",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "a34e0b7f-bea1-4a5e-8463-886337bc1737",
+          "sequence": 54,
+          "event": "run.finished",
+          "time": "2026-11-20T08:05:59.084350Z",
+          "data": {
+            "status": "partial",
+            "ms": 719
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "상세 Tool 한 건 실패 후 정상 코스",
+    "case": "failure",
+    "request": "시카고 미술관 작품 두 점을 10분 동안 감상하는 코스를 짜 줘.",
+    "expected": {
+      "status": "complete",
+      "replans": 0,
+      "failures": 1
+    },
+    "actual": {
+      "status": "complete",
+      "replans": 0,
+      "failures": 1,
+      "tool_calls": 4
+    },
+    "matches": true,
+    "api_roundtrip_ms": 354,
+    "reply": {
+      "session_id": "e7841ba1-8729-4ae4-8bcf-5d917cf0cade",
+      "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+      "status": "complete",
+      "intent": "course",
+      "reply": "명화 2점을 10분 동안 감상하는 코스를 만들었어요.",
+      "course": {
+        "id": "bc679c0a-de14-43c7-a219-f4ccb12b6c3d",
+        "title": "명화 감상 코스 · 2점",
+        "minutes": 10,
+        "works": [
+          {
+            "museum": "aic",
+            "id": "100476",
+            "title": "카바송 해변",
+            "artist": "검증용 작가",
+            "year": null,
+            "year_start": null,
+            "year_end": null,
+            "url": null,
+            "image": null,
+            "description": null,
+            "description_ko": null,
+            "image_source": null,
+            "image_credit_url": null,
+            "image_license": null,
+            "palette": [
+              {
+                "hex": "#FFFF00",
+                "ratio": 80.0
+              }
+            ],
+            "palette_source": "기존 Palette Story 색채 분석",
+            "color": null,
+            "color_checks": [],
+            "context": null,
+            "minutes": 5
+          },
+          {
+            "museum": "aic",
+            "id": "28560",
+            "title": "침실",
+            "artist": "검증용 작가",
+            "year": null,
+            "year_start": null,
+            "year_end": null,
+            "url": null,
+            "image": null,
+            "description": "침실의 벽이 보입니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. ",
+            "description_ko": null,
+            "image_source": null,
+            "image_credit_url": null,
+            "image_license": null,
+            "palette": [
+              {
+                "hex": "#FF0000",
+                "ratio": 80.0
+              }
+            ],
+            "palette_source": "기존 Palette Story 색채 분석",
+            "color": null,
+            "color_checks": [],
+            "context": null,
+            "minutes": 5
+          }
+        ]
+      },
+      "schedule": {},
+      "works": [],
+      "context": null,
+      "exclusions": [
+        "검증에서 의도한 작품 상세 실패"
+      ],
+      "events": [
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 1,
+          "event": "run.started",
+          "time": "2026-11-20T08:05:59.109586Z",
+          "data": {}
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 2,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.133488Z",
+          "data": {
+            "stage": "analyze"
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 3,
+          "event": "agent.decision",
+          "time": "2026-11-20T08:05:59.145732Z",
+          "data": {
+            "intent": "course",
+            "reason": "색과 시간 조건이 있는 코스",
+            "conditions": {
+              "minutes": 10,
+              "count": 2,
+              "museum": "aic",
+              "subject": "failure"
+            },
+            "schedule": {},
+            "tools": [
+              "search_artworks",
+              "artwork_details",
+              "artwork_context"
+            ]
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 4,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.157520Z",
+          "data": {
+            "stage": "analyze",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 5,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.171888Z",
+          "data": {
+            "stage": "plan"
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 6,
+          "event": "agent.plan",
+          "time": "2026-11-20T08:05:59.185849Z",
+          "data": {
+            "tools": [
+              "search_artworks",
+              "artwork_details"
+            ],
+            "conditional_tools": [
+              "artwork_context"
+            ],
+            "search": [
+              "aic",
+              "failure"
+            ],
+            "indexed": []
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 7,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.197856Z",
+          "data": {
+            "stage": "plan",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 8,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.211768Z",
+          "data": {
+            "stage": "retrieve"
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 9,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:59.222819Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "6e1f78ec-bd98-4788-bb2b-d6cdd510472f",
+            "arguments": {
+              "query": "failure",
+              "museum": "aic",
+              "limit": 5
+            }
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 10,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:59.234612Z",
+          "data": {
+            "tool": "search_artworks",
+            "call": "6e1f78ec-bd98-4788-bb2b-d6cdd510472f",
+            "result": {
+              "ok": true,
+              "data": {
+                "items": [
+                  {
+                    "id": "999",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "100476",
+                    "museum": "aic"
+                  },
+                  {
+                    "id": "28560",
+                    "museum": "aic"
+                  }
+                ]
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 11,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:59.247155Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "e43aa6aa-8c03-4522-83a8-5cd87fb6c70e",
+            "arguments": {
+              "museum": "aic",
+              "id": "999"
+            }
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 12,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:59.260396Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "e43aa6aa-8c03-4522-83a8-5cd87fb6c70e",
+            "result": {
+              "ok": false,
+              "error": {
+                "code": "NOT_FOUND",
+                "message": "검증에서 의도한 작품 상세 실패"
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 13,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:59.271612Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "4db9e39e-e99a-4a52-9e67-4716fe330101",
+            "arguments": {
+              "museum": "aic",
+              "id": "100476"
+            }
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 14,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:59.285112Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "4db9e39e-e99a-4a52-9e67-4716fe330101",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "100476",
+                "title": "카바송 해변",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": null,
+                "palette": [
+                  {
+                    "hex": "#FFFF00",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 15,
+          "event": "tool.started",
+          "time": "2026-11-20T08:05:59.296970Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "e3adf754-e9b3-491e-9312-0bd99dcdd47d",
+            "arguments": {
+              "museum": "aic",
+              "id": "28560"
+            }
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 16,
+          "event": "tool.finished",
+          "time": "2026-11-20T08:05:59.310862Z",
+          "data": {
+            "tool": "artwork_details",
+            "call": "e3adf754-e9b3-491e-9312-0bd99dcdd47d",
+            "result": {
+              "ok": true,
+              "data": {
+                "museum": "aic",
+                "id": "28560",
+                "title": "침실",
+                "artist": "검증용 작가",
+                "kind": "Painting",
+                "public": false,
+                "image": null,
+                "description": "침실의 벽이 보입니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. 작품 설명 안에서 스크롤할 수 있는지 확인합니다. ",
+                "palette": [
+                  {
+                    "hex": "#FF0000",
+                    "ratio": 80.0
+                  }
+                ],
+                "palette_source": "기존 Palette Story 색채 분석",
+                "wikidata": null
+              }
+            },
+            "ms": 0
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 17,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.323699Z",
+          "data": {
+            "stage": "retrieve",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 18,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.338491Z",
+          "data": {
+            "stage": "evaluate"
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 19,
+          "event": "agent.assessed",
+          "time": "2026-11-20T08:05:59.362537Z",
+          "data": {
+            "candidates": 2,
+            "selected": 2,
+            "missing": [],
+            "best": {}
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 20,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.375623Z",
+          "data": {
+            "stage": "evaluate",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 21,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.390100Z",
+          "data": {
+            "stage": "respond"
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 22,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.410329Z",
+          "data": {
+            "stage": "respond",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "1b31bb8b-bb40-4898-ba3a-d51d9d835d20",
+          "sequence": 23,
+          "event": "run.finished",
+          "time": "2026-11-20T08:05:59.438435Z",
+          "data": {
+            "status": "complete",
+            "ms": 317
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "인사에는 Tool 호출 0회",
+    "case": "안녕",
+    "request": "안녕",
+    "expected": {
+      "status": "complete",
+      "replans": 0,
+      "failures": 0
+    },
+    "actual": {
+      "status": "complete",
+      "replans": 0,
+      "failures": 0,
+      "tool_calls": 0
+    },
+    "matches": true,
+    "api_roundtrip_ms": 131,
+    "reply": {
+      "session_id": "3a83ef50-79dd-47ab-be91-dd4013c9498e",
+      "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+      "status": "complete",
+      "intent": "conversation",
+      "reply": "안녕하세요. 감상할 작품 수, 시간, 시작과 끝의 색을 알려 주시면 코스를 만들 수 있어요.",
+      "course": null,
+      "schedule": {},
+      "works": [],
+      "context": null,
+      "exclusions": [],
+      "events": [
+        {
+          "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+          "sequence": 1,
+          "event": "run.started",
+          "time": "2026-11-20T08:05:59.463411Z",
+          "data": {}
+        },
+        {
+          "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+          "sequence": 2,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.488721Z",
+          "data": {
+            "stage": "analyze"
+          }
+        },
+        {
+          "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+          "sequence": 3,
+          "event": "agent.decision",
+          "time": "2026-11-20T08:05:59.502490Z",
+          "data": {
+            "intent": "conversation",
+            "reason": "일반 인사",
+            "conditions": {},
+            "schedule": {},
+            "tools": []
+          }
+        },
+        {
+          "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+          "sequence": 4,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.515926Z",
+          "data": {
+            "stage": "analyze",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+          "sequence": 5,
+          "event": "stage.started",
+          "time": "2026-11-20T08:05:59.530194Z",
+          "data": {
+            "stage": "respond"
+          }
+        },
+        {
+          "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+          "sequence": 6,
+          "event": "stage.finished",
+          "time": "2026-11-20T08:05:59.542984Z",
+          "data": {
+            "stage": "respond",
+            "ok": true
+          }
+        },
+        {
+          "run_id": "ae03ec75-d078-48e5-ab61-9d91cc9648d2",
+          "sequence": 7,
+          "event": "run.finished",
+          "time": "2026-11-20T08:05:59.570415Z",
+          "data": {
+            "status": "complete",
+            "ms": 95
+          }
+        }
+      ]
+    }
+  }
+]

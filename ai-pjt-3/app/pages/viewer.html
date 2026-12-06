@@ -1,0 +1,38 @@
+  <dialog id="course-viewer" class="course-viewer" aria-labelledby="viewer-title">
+    <div id="viewer-surface">
+    <header class="dialog-heading">
+      <div><h2 id="viewer-title">명화 감상</h2><p id="viewer-course" class="muted"></p></div>
+      <form method="dialog"><button type="submit" class="plain" aria-label="감상 모드 닫기" autofocus>닫기</button></form>
+    </header>
+    <div id="viewer-content">
+      <div class="viewer-stage" id="viewer-art"></div>
+      <p class="viewer-curation" id="viewer-curation" aria-label="작품 큐레이션" aria-live="polite" aria-atomic="true"></p>
+      <div class="viewer-caption">
+        <div>
+          <h3 id="viewer-work" aria-live="polite" tabindex="-1"></h3>
+          <p id="viewer-meta" class="muted"></p>
+          <div id="viewer-source"></div>
+          <div id="viewer-notes"></div>
+        </div>
+        <div class="viewer-timing">
+          <p id="viewer-position"></p>
+          <p>남은 시간 <strong id="viewer-time"></strong></p>
+        </div>
+      </div>
+      <progress id="viewer-progress" aria-label="현재 작품 감상 진행률"></progress>
+      <div class="viewer-actions">
+        <button class="plain" id="viewer-prev" type="button">이전 작품</button>
+        <button class="primary" id="viewer-pause" type="button">일시정지</button>
+        <button class="plain" id="viewer-next" type="button">다음 작품</button>
+        <button class="plain" id="viewer-fullscreen" type="button">전체화면</button>
+      </div>
+      <p id="viewer-status" class="status" role="status" hidden></p>
+    </div>
+    <div id="viewer-complete" class="viewer-complete" hidden>
+      <h3 id="viewer-complete-title" tabindex="-1">감상 코스를 마쳤어요.</h3>
+      <p id="viewer-total" class="muted"></p>
+      <button class="primary" id="viewer-replay" type="button">처음부터 다시 감상</button>
+    </div>
+    </div>
+  </dialog>
+  <script defer src="/static/viewer.js"></script>

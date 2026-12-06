@@ -1,0 +1,161 @@
+[
+  {
+    "tool": "search_artworks",
+    "arguments": {
+      "query": "The Basket of Apples"
+    },
+    "result": {
+      "ok": true,
+      "data": {
+        "items": [
+          {
+            "museum": "aic",
+            "id": "111436",
+            "title": "The Basket of Apples"
+          },
+          {
+            "museum": "aic",
+            "id": "64957",
+            "title": "Grapes, Lemons, Pears, and Apples"
+          },
+          {
+            "museum": "aic",
+            "id": "65811",
+            "title": "The Plate of Apples"
+          },
+          {
+            "museum": "aic",
+            "id": "82058",
+            "title": "Still Life with an Apple"
+          },
+          {
+            "museum": "aic",
+            "id": "4882",
+            "title": "Woman with Basket"
+          }
+        ],
+        "criteria": {
+          "requested_date": null,
+          "applied_basis": "current_catalog",
+          "notice": null
+        }
+      }
+    }
+  },
+  {
+    "tool": "artwork_details",
+    "arguments": {
+      "museum": "aic",
+      "id": "100476"
+    },
+    "result": {
+      "ok": true,
+      "data": {
+        "museum": "aic",
+        "id": "100476",
+        "title": "Beach at Cabasson (Baigne-Cul)",
+        "artist": "Henri Edmond Cross",
+        "year": "1891–92",
+        "year_start": 1891,
+        "year_end": 1892,
+        "department": "Painting and Sculpture of Europe",
+        "origin": "France",
+        "styles": [
+          "Post-Impressionism",
+          "19th century"
+        ],
+        "kind": "Painting",
+        "public": true,
+        "image": "/static/art/collection/aic-100476.jpg",
+        "url": "https://www.artic.edu/artworks/100476",
+        "wikidata": null,
+        "description": "In 1891, as a result of his rheumatoid arthritis, Cross moved to the Côte d’Azur in southeastern France. The move deeply affected his art: after settling on the Mediterranean coast, he embraced the divided brushwork (small dashes and dots of color) and tonal gradations of “scientific Impressionism.” This methodical technique was a departure from the Impressionists’ more intuitive quick strokes of color to capture fleeting atmospheric conditions.",
+        "description_ko": "1891년, 앙리 에드몽 크로스는 류마티스 관절염으로 프랑스 남동부의 코트다쥐르로 이주했습니다. 지중해 연안에 정착한 뒤에는 색을 작은 점과 짧은 획으로 나누어 찍고 색조를 단계적으로 바꾸는 ‘과학적 인상주의’ 기법을 받아들였습니다. 이 체계적인 붓질은 대기의 순간적인 변화를 포착하려고 직관적으로 색을 빠르게 덧칠하던 인상주의 화가들의 방식과 달랐습니다.",
+        "palette": [
+          {
+            "hex": "#E3D5C9",
+            "ratio": 28.67
+          },
+          {
+            "hex": "#AEB2C9",
+            "ratio": 25.32
+          },
+          {
+            "hex": "#848BAF",
+            "ratio": 20.72
+          },
+          {
+            "hex": "#C7A796",
+            "ratio": 12.91
+          },
+          {
+            "hex": "#987265",
+            "ratio": 12.38
+          }
+        ],
+        "palette_source": "기존 Palette Story 색채 분석",
+        "image_source": "Palette Story 컬렉션",
+        "museum_image": "https://www.artic.edu/iiif/2/16e53257-ade2-4f5d-3521-2bc9666bc4cf/full/843,/0/default.jpg"
+      }
+    }
+  },
+  {
+    "tool": "artwork_context",
+    "arguments": {
+      "qid": "Q12418"
+    },
+    "result": {
+      "ok": true,
+      "data": {
+        "id": "Q12418",
+        "title": "모나리자",
+        "description": "16세기 르네상스 시대에 레오나르도 다 빈치가 그린 초상화",
+        "url": "https://www.wikidata.org/wiki/Q12418"
+      }
+    }
+  },
+  {
+    "tool": "search_artworks",
+    "arguments": {
+      "museum": "met",
+      "query": "Rembrandt"
+    },
+    "result": {
+      "ok": true,
+      "data": {
+        "items": [
+          {
+            "museum": "met",
+            "id": "437403",
+            "title": "Christ and the Woman of Samaria"
+          },
+          {
+            "museum": "met",
+            "id": "437420",
+            "title": "Rembrandt's Son Titus (1641–1668)"
+          },
+          {
+            "museum": "met",
+            "id": "437406",
+            "title": "Portrait of a Man (\"The Auctioneer\")"
+          },
+          {
+            "museum": "met",
+            "id": "437416",
+            "title": "Man in Armor (Mars?)"
+          },
+          {
+            "museum": "met",
+            "id": "437418",
+            "title": "Man with a Beard"
+          }
+        ],
+        "criteria": {
+          "requested_date": null,
+          "applied_basis": "current_catalog",
+          "notice": null
+        }
+      }
+    }
+  }
+]

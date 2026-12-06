@@ -1,0 +1,2902 @@
+{
+  "80567": {
+    "artwork_id": "80567",
+    "image_file": "80567.jpg",
+    "palette": [
+      {
+        "hex": "#282519",
+        "ratio": 41.98
+      },
+      {
+        "hex": "#3D3723",
+        "ratio": 24.8
+      },
+      {
+        "hex": "#606863",
+        "ratio": 19.35
+      },
+      {
+        "hex": "#5F5035",
+        "ratio": 9.0
+      },
+      {
+        "hex": "#8D785A",
+        "ratio": 4.86
+      }
+    ],
+    "average_brightness": 62.06,
+    "brightness_contrast": 72.52,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "65821": {
+    "artwork_id": "65821",
+    "image_file": "65821.jpg",
+    "palette": [
+      {
+        "hex": "#E6E5E2",
+        "ratio": 62.47
+      },
+      {
+        "hex": "#C0BFC1",
+        "ratio": 27.37
+      },
+      {
+        "hex": "#22181C",
+        "ratio": 6.98
+      },
+      {
+        "hex": "#767070",
+        "ratio": 1.89
+      },
+      {
+        "hex": "#CF492A",
+        "ratio": 1.3
+      }
+    ],
+    "average_brightness": 200.89,
+    "brightness_contrast": 86.72,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "kandinsky_yellow_red_blue": {
+    "artwork_id": "kandinsky_yellow_red_blue",
+    "image_file": "kandinsky_yellow_red_blue.jpg",
+    "palette": [
+      {
+        "hex": "#CAC7B0",
+        "ratio": 51.13
+      },
+      {
+        "hex": "#8F8B9E",
+        "ratio": 17.66
+      },
+      {
+        "hex": "#77525E",
+        "ratio": 12.97
+      },
+      {
+        "hex": "#233758",
+        "ratio": 10.19
+      },
+      {
+        "hex": "#D4AE33",
+        "ratio": 8.06
+      }
+    ],
+    "average_brightness": 157.36,
+    "brightness_contrast": 136.5,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "109819": {
+    "artwork_id": "109819",
+    "image_file": "109819.jpg",
+    "palette": [
+      {
+        "hex": "#E9EAEA",
+        "ratio": 61.74
+      },
+      {
+        "hex": "#D4D7D9",
+        "ratio": 25.09
+      },
+      {
+        "hex": "#DBC65D",
+        "ratio": 5.19
+      },
+      {
+        "hex": "#060505",
+        "ratio": 5.05
+      },
+      {
+        "hex": "#21336D",
+        "ratio": 2.93
+      }
+    ],
+    "average_brightness": 210.17,
+    "brightness_contrast": 45.96,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "198905": {
+    "artwork_id": "198905",
+    "image_file": "198905.jpg",
+    "palette": [
+      {
+        "hex": "#25231E",
+        "ratio": 47.99
+      },
+      {
+        "hex": "#1B1A18",
+        "ratio": 40.24
+      },
+      {
+        "hex": "#423427",
+        "ratio": 7.59
+      },
+      {
+        "hex": "#635645",
+        "ratio": 3.3
+      },
+      {
+        "hex": "#978A6D",
+        "ratio": 0.88
+      }
+    ],
+    "average_brightness": 35.57,
+    "brightness_contrast": 23.34,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "228951": {
+    "artwork_id": "228951",
+    "image_file": "228951.jpg",
+    "palette": [
+      {
+        "hex": "#E0D0C0",
+        "ratio": 64.73
+      },
+      {
+        "hex": "#D5C4B0",
+        "ratio": 19.93
+      },
+      {
+        "hex": "#B3A38E",
+        "ratio": 8.51
+      },
+      {
+        "hex": "#8B7C67",
+        "ratio": 6.06
+      },
+      {
+        "hex": "#37312B",
+        "ratio": 0.77
+      }
+    ],
+    "average_brightness": 197.84,
+    "brightness_contrast": 52.45,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "14586": {
+    "artwork_id": "14586",
+    "image_file": "14586.jpg",
+    "palette": [
+      {
+        "hex": "#394A21",
+        "ratio": 27.77
+      },
+      {
+        "hex": "#4B5F24",
+        "ratio": 25.25
+      },
+      {
+        "hex": "#929947",
+        "ratio": 21.79
+      },
+      {
+        "hex": "#213020",
+        "ratio": 13.43
+      },
+      {
+        "hex": "#6F6C2B",
+        "ratio": 11.75
+      }
+    ],
+    "average_brightness": 90.37,
+    "brightness_contrast": 94.73,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "9021": {
+    "artwork_id": "9021",
+    "image_file": "9021.jpg",
+    "palette": [
+      {
+        "hex": "#CBD1D2",
+        "ratio": 25.85
+      },
+      {
+        "hex": "#276272",
+        "ratio": 21.85
+      },
+      {
+        "hex": "#879CA0",
+        "ratio": 18.52
+      },
+      {
+        "hex": "#373D38",
+        "ratio": 18.04
+      },
+      {
+        "hex": "#AA5B43",
+        "ratio": 15.74
+      }
+    ],
+    "average_brightness": 128.21,
+    "brightness_contrast": 154.56,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "16571": {
+    "artwork_id": "16571",
+    "image_file": "16571.jpg",
+    "palette": [
+      {
+        "hex": "#747D7F",
+        "ratio": 24.98
+      },
+      {
+        "hex": "#939AA0",
+        "ratio": 22.33
+      },
+      {
+        "hex": "#515D64",
+        "ratio": 19.94
+      },
+      {
+        "hex": "#BCBBBF",
+        "ratio": 19.63
+      },
+      {
+        "hex": "#2D353D",
+        "ratio": 13.12
+      }
+    ],
+    "average_brightness": 126.82,
+    "brightness_contrast": 124.74,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "36678": {
+    "artwork_id": "36678",
+    "image_file": "36678.jpg",
+    "palette": [
+      {
+        "hex": "#251411",
+        "ratio": 59.87
+      },
+      {
+        "hex": "#DCCFB9",
+        "ratio": 12.15
+      },
+      {
+        "hex": "#B1A38D",
+        "ratio": 10.87
+      },
+      {
+        "hex": "#524131",
+        "ratio": 9.08
+      },
+      {
+        "hex": "#80745E",
+        "ratio": 8.03
+      }
+    ],
+    "average_brightness": 72.77,
+    "brightness_contrast": 174.66,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "53058": {
+    "artwork_id": "53058",
+    "image_file": "53058.jpg",
+    "palette": [
+      {
+        "hex": "#8C925E",
+        "ratio": 32.65
+      },
+      {
+        "hex": "#A1A36D",
+        "ratio": 29.81
+      },
+      {
+        "hex": "#6E7F52",
+        "ratio": 18.72
+      },
+      {
+        "hex": "#B2BA8F",
+        "ratio": 11.64
+      },
+      {
+        "hex": "#446038",
+        "ratio": 7.19
+      }
+    ],
+    "average_brightness": 142.99,
+    "brightness_contrast": 61.57,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "56905": {
+    "artwork_id": "56905",
+    "image_file": "56905.jpg",
+    "palette": [
+      {
+        "hex": "#565443",
+        "ratio": 28.38
+      },
+      {
+        "hex": "#616252",
+        "ratio": 26.03
+      },
+      {
+        "hex": "#707160",
+        "ratio": 22.41
+      },
+      {
+        "hex": "#838471",
+        "ratio": 11.73
+      },
+      {
+        "hex": "#464433",
+        "ratio": 11.46
+      }
+    ],
+    "average_brightness": 96.8,
+    "brightness_contrast": 47.94,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "65709": {
+    "artwork_id": "65709",
+    "image_file": "65709.jpg",
+    "palette": [
+      {
+        "hex": "#7C7359",
+        "ratio": 36.39
+      },
+      {
+        "hex": "#71664C",
+        "ratio": 33.07
+      },
+      {
+        "hex": "#60533B",
+        "ratio": 14.62
+      },
+      {
+        "hex": "#90805F",
+        "ratio": 10.45
+      },
+      {
+        "hex": "#A59875",
+        "ratio": 5.47
+      }
+    ],
+    "average_brightness": 109.82,
+    "brightness_contrast": 41.29,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "80084": {
+    "artwork_id": "80084",
+    "image_file": "80084.jpg",
+    "palette": [
+      {
+        "hex": "#0F0B02",
+        "ratio": 80.08
+      },
+      {
+        "hex": "#322815",
+        "ratio": 6.45
+      },
+      {
+        "hex": "#C6AC8C",
+        "ratio": 5.1
+      },
+      {
+        "hex": "#5C4C34",
+        "ratio": 4.47
+      },
+      {
+        "hex": "#8E7B64",
+        "ratio": 3.9
+      }
+    ],
+    "average_brightness": 28.76,
+    "brightness_contrast": 81.62,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "81555": {
+    "artwork_id": "81555",
+    "image_file": "81555.jpg",
+    "palette": [
+      {
+        "hex": "#A1B1A8",
+        "ratio": 24.88
+      },
+      {
+        "hex": "#497166",
+        "ratio": 22.77
+      },
+      {
+        "hex": "#6D9393",
+        "ratio": 19.78
+      },
+      {
+        "hex": "#22414D",
+        "ratio": 18.54
+      },
+      {
+        "hex": "#898E68",
+        "ratio": 14.03
+      }
+    ],
+    "average_brightness": 124.56,
+    "brightness_contrast": 112.56,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "95654": {
+    "artwork_id": "95654",
+    "image_file": "95654.jpg",
+    "palette": [
+      {
+        "hex": "#869576",
+        "ratio": 24.66
+      },
+      {
+        "hex": "#557A64",
+        "ratio": 22.14
+      },
+      {
+        "hex": "#2E473E",
+        "ratio": 21.5
+      },
+      {
+        "hex": "#685443",
+        "ratio": 19.44
+      },
+      {
+        "hex": "#A9B6B1",
+        "ratio": 12.25
+      }
+    ],
+    "average_brightness": 113.09,
+    "brightness_contrast": 106.28,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "100476": {
+    "artwork_id": "100476",
+    "image_file": "100476.jpg",
+    "palette": [
+      {
+        "hex": "#E3D5C9",
+        "ratio": 28.67
+      },
+      {
+        "hex": "#AEB2C9",
+        "ratio": 25.32
+      },
+      {
+        "hex": "#848BAF",
+        "ratio": 20.72
+      },
+      {
+        "hex": "#C7A796",
+        "ratio": 12.91
+      },
+      {
+        "hex": "#987265",
+        "ratio": 12.38
+      }
+    ],
+    "average_brightness": 173.26,
+    "brightness_contrast": 94.69,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "110759": {
+    "artwork_id": "110759",
+    "image_file": "110759.jpg",
+    "palette": [
+      {
+        "hex": "#14100C",
+        "ratio": 41.03
+      },
+      {
+        "hex": "#292117",
+        "ratio": 33.44
+      },
+      {
+        "hex": "#653B24",
+        "ratio": 11.4
+      },
+      {
+        "hex": "#965E41",
+        "ratio": 7.75
+      },
+      {
+        "hex": "#D99C72",
+        "ratio": 6.38
+      }
+    ],
+    "average_brightness": 44.46,
+    "brightness_contrast": 89.26,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "111478": {
+    "artwork_id": "111478",
+    "image_file": "111478.jpg",
+    "palette": [
+      {
+        "hex": "#584935",
+        "ratio": 32.65
+      },
+      {
+        "hex": "#776B56",
+        "ratio": 22.18
+      },
+      {
+        "hex": "#675B47",
+        "ratio": 20.87
+      },
+      {
+        "hex": "#463A2C",
+        "ratio": 12.63
+      },
+      {
+        "hex": "#8B7B62",
+        "ratio": 11.67
+      }
+    ],
+    "average_brightness": 89.66,
+    "brightness_contrast": 53.19,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "152851": {
+    "artwork_id": "152851",
+    "image_file": "152851.jpg",
+    "palette": [
+      {
+        "hex": "#211D14",
+        "ratio": 33.3
+      },
+      {
+        "hex": "#4F2E19",
+        "ratio": 28.29
+      },
+      {
+        "hex": "#795226",
+        "ratio": 19.84
+      },
+      {
+        "hex": "#9E814B",
+        "ratio": 14.03
+      },
+      {
+        "hex": "#C8B47D",
+        "ratio": 4.54
+      }
+    ],
+    "average_brightness": 68.14,
+    "brightness_contrast": 112.12,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "25865": {
+    "artwork_id": "25865",
+    "image_file": "25865.jpg",
+    "palette": [
+      {
+        "hex": "#857861",
+        "ratio": 33.62
+      },
+      {
+        "hex": "#706753",
+        "ratio": 26.38
+      },
+      {
+        "hex": "#27261F",
+        "ratio": 19.06
+      },
+      {
+        "hex": "#444B3F",
+        "ratio": 14.73
+      },
+      {
+        "hex": "#9A9D85",
+        "ratio": 6.21
+      }
+    ],
+    "average_brightness": 95.49,
+    "brightness_contrast": 90.99,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "28849": {
+    "artwork_id": "28849",
+    "image_file": "28849.jpg",
+    "palette": [
+      {
+        "hex": "#CFBD9A",
+        "ratio": 39.64
+      },
+      {
+        "hex": "#93A561",
+        "ratio": 21.86
+      },
+      {
+        "hex": "#64774D",
+        "ratio": 15.15
+      },
+      {
+        "hex": "#DBD9D3",
+        "ratio": 12.79
+      },
+      {
+        "hex": "#3A4930",
+        "ratio": 10.56
+      }
+    ],
+    "average_brightness": 161.34,
+    "brightness_contrast": 124.43,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "64729": {
+    "artwork_id": "64729",
+    "image_file": "64729.jpg",
+    "palette": [
+      {
+        "hex": "#433626",
+        "ratio": 29.58
+      },
+      {
+        "hex": "#5C513C",
+        "ratio": 27.44
+      },
+      {
+        "hex": "#9D9790",
+        "ratio": 18.29
+      },
+      {
+        "hex": "#74736C",
+        "ratio": 14.27
+      },
+      {
+        "hex": "#835932",
+        "ratio": 10.41
+      }
+    ],
+    "average_brightness": 92.93,
+    "brightness_contrast": 97.47,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "76571": {
+    "artwork_id": "76571",
+    "image_file": "76571.jpg",
+    "palette": [
+      {
+        "hex": "#79806F",
+        "ratio": 33.57
+      },
+      {
+        "hex": "#272215",
+        "ratio": 25.37
+      },
+      {
+        "hex": "#403520",
+        "ratio": 17.49
+      },
+      {
+        "hex": "#594A33",
+        "ratio": 14.9
+      },
+      {
+        "hex": "#715E46",
+        "ratio": 8.68
+      }
+    ],
+    "average_brightness": 79.77,
+    "brightness_contrast": 95.51,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "90048": {
+    "artwork_id": "90048",
+    "image_file": "90048.jpg",
+    "palette": [
+      {
+        "hex": "#4D3623",
+        "ratio": 34.52
+      },
+      {
+        "hex": "#2C190E",
+        "ratio": 27.94
+      },
+      {
+        "hex": "#75614A",
+        "ratio": 14.26
+      },
+      {
+        "hex": "#D0C4B1",
+        "ratio": 11.97
+      },
+      {
+        "hex": "#9D8C77",
+        "ratio": 11.31
+      }
+    ],
+    "average_brightness": 81.75,
+    "brightness_contrast": 153.39,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "120154": {
+    "artwork_id": "120154",
+    "image_file": "120154.jpg",
+    "palette": [
+      {
+        "hex": "#191511",
+        "ratio": 45.75
+      },
+      {
+        "hex": "#462D18",
+        "ratio": 29.26
+      },
+      {
+        "hex": "#745C3C",
+        "ratio": 18.71
+      },
+      {
+        "hex": "#BFB49E",
+        "ratio": 4.76
+      },
+      {
+        "hex": "#D79A0C",
+        "ratio": 1.51
+      }
+    ],
+    "average_brightness": 52.92,
+    "brightness_contrast": 89.87,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "156596": {
+    "artwork_id": "156596",
+    "image_file": "156596.jpg",
+    "palette": [
+      {
+        "hex": "#514C47",
+        "ratio": 43.75
+      },
+      {
+        "hex": "#3E291E",
+        "ratio": 31.69
+      },
+      {
+        "hex": "#7F654E",
+        "ratio": 15.05
+      },
+      {
+        "hex": "#AB5818",
+        "ratio": 4.91
+      },
+      {
+        "hex": "#A08C7A",
+        "ratio": 4.6
+      }
+    ],
+    "average_brightness": 75.11,
+    "brightness_contrast": 72.47,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "259839": {
+    "artwork_id": "259839",
+    "image_file": "259839.jpg",
+    "palette": [
+      {
+        "hex": "#433B29",
+        "ratio": 31.05
+      },
+      {
+        "hex": "#181711",
+        "ratio": 27.57
+      },
+      {
+        "hex": "#7E6E3D",
+        "ratio": 20.35
+      },
+      {
+        "hex": "#B8AB86",
+        "ratio": 11.19
+      },
+      {
+        "hex": "#F3EFE5",
+        "ratio": 9.85
+      }
+    ],
+    "average_brightness": 89.91,
+    "brightness_contrast": 189.0,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "35620": {
+    "artwork_id": "35620",
+    "image_file": "35620.jpg",
+    "palette": [
+      {
+        "hex": "#C0B394",
+        "ratio": 46.11
+      },
+      {
+        "hex": "#AC9F82",
+        "ratio": 32.33
+      },
+      {
+        "hex": "#8A8067",
+        "ratio": 12.09
+      },
+      {
+        "hex": "#6D6350",
+        "ratio": 5.73
+      },
+      {
+        "hex": "#D0CEBB",
+        "ratio": 3.74
+      }
+    ],
+    "average_brightness": 163.47,
+    "brightness_contrast": 62.84,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "149075": {
+    "artwork_id": "149075",
+    "image_file": "149075.jpg",
+    "palette": [
+      {
+        "hex": "#C2B593",
+        "ratio": 48.43
+      },
+      {
+        "hex": "#CBBE9F",
+        "ratio": 26.58
+      },
+      {
+        "hex": "#B7AA88",
+        "ratio": 18.98
+      },
+      {
+        "hex": "#998D6D",
+        "ratio": 5.24
+      },
+      {
+        "hex": "#5F5843",
+        "ratio": 0.76
+      }
+    ],
+    "average_brightness": 178.84,
+    "brightness_contrast": 24.79,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "46477": {
+    "artwork_id": "46477",
+    "image_file": "46477.jpg",
+    "palette": [
+      {
+        "hex": "#E6E4CD",
+        "ratio": 44.34
+      },
+      {
+        "hex": "#CDCCAF",
+        "ratio": 36.13
+      },
+      {
+        "hex": "#9B9B83",
+        "ratio": 8.75
+      },
+      {
+        "hex": "#5B5C4C",
+        "ratio": 5.74
+      },
+      {
+        "hex": "#FEFEFD",
+        "ratio": 5.04
+      }
+    ],
+    "average_brightness": 205.05,
+    "brightness_contrast": 82.92,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "81505": {
+    "artwork_id": "81505",
+    "image_file": "81505.jpg",
+    "palette": [
+      {
+        "hex": "#2E2416",
+        "ratio": 36.67
+      },
+      {
+        "hex": "#543D1F",
+        "ratio": 27.0
+      },
+      {
+        "hex": "#615940",
+        "ratio": 22.1
+      },
+      {
+        "hex": "#8C774D",
+        "ratio": 9.21
+      },
+      {
+        "hex": "#7A917F",
+        "ratio": 5.03
+      }
+    ],
+    "average_brightness": 68.58,
+    "brightness_contrast": 82.92,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "110663": {
+    "artwork_id": "110663",
+    "image_file": "110663.jpg",
+    "palette": [
+      {
+        "hex": "#2E271E",
+        "ratio": 28.41
+      },
+      {
+        "hex": "#71695A",
+        "ratio": 24.63
+      },
+      {
+        "hex": "#544534",
+        "ratio": 24.13
+      },
+      {
+        "hex": "#92866F",
+        "ratio": 18.5
+      },
+      {
+        "hex": "#C6B497",
+        "ratio": 4.33
+      }
+    ],
+    "average_brightness": 87.41,
+    "brightness_contrast": 102.85,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "81503": {
+    "artwork_id": "81503",
+    "image_file": "81503.jpg",
+    "palette": [
+      {
+        "hex": "#2E251D",
+        "ratio": 45.41
+      },
+      {
+        "hex": "#433426",
+        "ratio": 29.94
+      },
+      {
+        "hex": "#574834",
+        "ratio": 17.77
+      },
+      {
+        "hex": "#616666",
+        "ratio": 5.03
+      },
+      {
+        "hex": "#979082",
+        "ratio": 1.85
+      }
+    ],
+    "average_brightness": 54.62,
+    "brightness_contrast": 47.48,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "71573": {
+    "artwork_id": "71573",
+    "image_file": "71573.jpg",
+    "palette": [
+      {
+        "hex": "#8FB4AF",
+        "ratio": 29.78
+      },
+      {
+        "hex": "#789395",
+        "ratio": 23.61
+      },
+      {
+        "hex": "#9A8E77",
+        "ratio": 21.34
+      },
+      {
+        "hex": "#C3AD89",
+        "ratio": 13.43
+      },
+      {
+        "hex": "#E3E2CA",
+        "ratio": 11.83
+      }
+    ],
+    "average_brightness": 165.01,
+    "brightness_contrast": 73.71,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "74967": {
+    "artwork_id": "74967",
+    "image_file": "74967.jpg",
+    "palette": [
+      {
+        "hex": "#422F25",
+        "ratio": 32.57
+      },
+      {
+        "hex": "#5B432D",
+        "ratio": 24.96
+      },
+      {
+        "hex": "#735D3C",
+        "ratio": 23.12
+      },
+      {
+        "hex": "#857658",
+        "ratio": 16.07
+      },
+      {
+        "hex": "#9F9881",
+        "ratio": 3.28
+      }
+    ],
+    "average_brightness": 79.84,
+    "brightness_contrast": 73.56,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "203330": {
+    "artwork_id": "203330",
+    "image_file": "203330.jpg",
+    "palette": [
+      {
+        "hex": "#172121",
+        "ratio": 44.41
+      },
+      {
+        "hex": "#444236",
+        "ratio": 23.79
+      },
+      {
+        "hex": "#766756",
+        "ratio": 16.72
+      },
+      {
+        "hex": "#B99776",
+        "ratio": 11.25
+      },
+      {
+        "hex": "#174364",
+        "ratio": 3.83
+      }
+    ],
+    "average_brightness": 66.7,
+    "brightness_contrast": 109.97,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "111418": {
+    "artwork_id": "111418",
+    "image_file": "111418.jpg",
+    "palette": [
+      {
+        "hex": "#372A22",
+        "ratio": 29.24
+      },
+      {
+        "hex": "#AA9774",
+        "ratio": 24.3
+      },
+      {
+        "hex": "#64513C",
+        "ratio": 22.51
+      },
+      {
+        "hex": "#8A7353",
+        "ratio": 16.83
+      },
+      {
+        "hex": "#C4BC9C",
+        "ratio": 7.13
+      }
+    ],
+    "average_brightness": 102.04,
+    "brightness_contrast": 124.71,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "62450": {
+    "artwork_id": "62450",
+    "image_file": "62450.jpg",
+    "palette": [
+      {
+        "hex": "#200712",
+        "ratio": 55.02
+      },
+      {
+        "hex": "#46241A",
+        "ratio": 20.72
+      },
+      {
+        "hex": "#6A492E",
+        "ratio": 10.77
+      },
+      {
+        "hex": "#94714E",
+        "ratio": 8.07
+      },
+      {
+        "hex": "#C4A06F",
+        "ratio": 5.41
+      }
+    ],
+    "average_brightness": 42.83,
+    "brightness_contrast": 105.73,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "32091": {
+    "artwork_id": "32091",
+    "image_file": "32091.jpg",
+    "palette": [
+      {
+        "hex": "#1A0F11",
+        "ratio": 55.27
+      },
+      {
+        "hex": "#522A17",
+        "ratio": 18.51
+      },
+      {
+        "hex": "#939383",
+        "ratio": 9.36
+      },
+      {
+        "hex": "#C3C5B2",
+        "ratio": 8.45
+      },
+      {
+        "hex": "#635C4D",
+        "ratio": 8.42
+      }
+    ],
+    "average_brightness": 56.35,
+    "brightness_contrast": 148.15,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "15305": {
+    "artwork_id": "15305",
+    "image_file": "15305.jpg",
+    "palette": [
+      {
+        "hex": "#62360F",
+        "ratio": 30.03
+      },
+      {
+        "hex": "#37200E",
+        "ratio": 26.8
+      },
+      {
+        "hex": "#C3814F",
+        "ratio": 20.0
+      },
+      {
+        "hex": "#6C5539",
+        "ratio": 15.64
+      },
+      {
+        "hex": "#807C6C",
+        "ratio": 7.52
+      }
+    ],
+    "average_brightness": 78.65,
+    "brightness_contrast": 108.01,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "44826": {
+    "artwork_id": "44826",
+    "image_file": "44826.jpg",
+    "palette": [
+      {
+        "hex": "#2D2516",
+        "ratio": 41.18
+      },
+      {
+        "hex": "#4E452F",
+        "ratio": 23.75
+      },
+      {
+        "hex": "#335468",
+        "ratio": 18.42
+      },
+      {
+        "hex": "#6B797C",
+        "ratio": 14.66
+      },
+      {
+        "hex": "#B6B6A1",
+        "ratio": 1.98
+      }
+    ],
+    "average_brightness": 67.17,
+    "brightness_contrast": 87.17,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "44829": {
+    "artwork_id": "44829",
+    "image_file": "44829.jpg",
+    "palette": [
+      {
+        "hex": "#342A1D",
+        "ratio": 53.32
+      },
+      {
+        "hex": "#423D30",
+        "ratio": 23.96
+      },
+      {
+        "hex": "#7F7A6D",
+        "ratio": 9.89
+      },
+      {
+        "hex": "#635A49",
+        "ratio": 9.53
+      },
+      {
+        "hex": "#B7A37C",
+        "ratio": 3.31
+      }
+    ],
+    "average_brightness": 63.98,
+    "brightness_contrast": 77.23,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "47159": {
+    "artwork_id": "47159",
+    "image_file": "47159.jpg",
+    "palette": [
+      {
+        "hex": "#E1B02A",
+        "ratio": 32.88
+      },
+      {
+        "hex": "#BE8817",
+        "ratio": 27.97
+      },
+      {
+        "hex": "#694114",
+        "ratio": 18.71
+      },
+      {
+        "hex": "#867A47",
+        "ratio": 10.6
+      },
+      {
+        "hex": "#C2B182",
+        "ratio": 9.84
+      }
+    ],
+    "average_brightness": 140.53,
+    "brightness_contrast": 114.3,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "8034": {
+    "artwork_id": "8034",
+    "image_file": "8034.jpg",
+    "palette": [
+      {
+        "hex": "#684C2E",
+        "ratio": 30.82
+      },
+      {
+        "hex": "#010000",
+        "ratio": 24.68
+      },
+      {
+        "hex": "#856F4C",
+        "ratio": 18.35
+      },
+      {
+        "hex": "#41382A",
+        "ratio": 18.1
+      },
+      {
+        "hex": "#AC905E",
+        "ratio": 8.05
+      }
+    ],
+    "average_brightness": 67.57,
+    "brightness_contrast": 126.06,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "16192": {
+    "artwork_id": "16192",
+    "image_file": "16192.jpg",
+    "palette": [
+      {
+        "hex": "#5C5C5C",
+        "ratio": 38.6
+      },
+      {
+        "hex": "#7E7E7E",
+        "ratio": 25.51
+      },
+      {
+        "hex": "#FBFBFB",
+        "ratio": 14.04
+      },
+      {
+        "hex": "#2A2A2A",
+        "ratio": 12.53
+      },
+      {
+        "hex": "#B8B8B8",
+        "ratio": 9.32
+      }
+    ],
+    "average_brightness": 125.5,
+    "brightness_contrast": 196.0,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "41217": {
+    "artwork_id": "41217",
+    "image_file": "41217.jpg",
+    "palette": [
+      {
+        "hex": "#463425",
+        "ratio": 23.33
+      },
+      {
+        "hex": "#201A12",
+        "ratio": 22.1
+      },
+      {
+        "hex": "#8D6F54",
+        "ratio": 21.87
+      },
+      {
+        "hex": "#744A31",
+        "ratio": 18.76
+      },
+      {
+        "hex": "#B59976",
+        "ratio": 13.94
+      }
+    ],
+    "average_brightness": 80.97,
+    "brightness_contrast": 119.3,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "59971": {
+    "artwork_id": "59971",
+    "image_file": "59971.jpg",
+    "palette": [
+      {
+        "hex": "#000000",
+        "ratio": 28.92
+      },
+      {
+        "hex": "#624626",
+        "ratio": 23.49
+      },
+      {
+        "hex": "#83633D",
+        "ratio": 19.59
+      },
+      {
+        "hex": "#3D2F20",
+        "ratio": 19.16
+      },
+      {
+        "hex": "#A78452",
+        "ratio": 8.84
+      }
+    ],
+    "average_brightness": 58.97,
+    "brightness_contrast": 117.04,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "65847": {
+    "artwork_id": "65847",
+    "image_file": "65847.jpg",
+    "palette": [
+      {
+        "hex": "#0D0B0B",
+        "ratio": 47.17
+      },
+      {
+        "hex": "#2B2314",
+        "ratio": 26.27
+      },
+      {
+        "hex": "#514928",
+        "ratio": 11.39
+      },
+      {
+        "hex": "#7B7343",
+        "ratio": 11.15
+      },
+      {
+        "hex": "#9F9E63",
+        "ratio": 4.01
+      }
+    ],
+    "average_brightness": 41.83,
+    "brightness_contrast": 106.45,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "80542": {
+    "artwork_id": "80542",
+    "image_file": "80542.jpg",
+    "palette": [
+      {
+        "hex": "#BAB29C",
+        "ratio": 26.31
+      },
+      {
+        "hex": "#A88A6A",
+        "ratio": 24.41
+      },
+      {
+        "hex": "#856137",
+        "ratio": 24.18
+      },
+      {
+        "hex": "#627B76",
+        "ratio": 13.81
+      },
+      {
+        "hex": "#4E3622",
+        "ratio": 11.28
+      }
+    ],
+    "average_brightness": 128.89,
+    "brightness_contrast": 107.72,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "93784": {
+    "artwork_id": "93784",
+    "image_file": "93784.jpg",
+    "palette": [
+      {
+        "hex": "#444444",
+        "ratio": 29.77
+      },
+      {
+        "hex": "#2F2F2F",
+        "ratio": 27.12
+      },
+      {
+        "hex": "#5C5C5C",
+        "ratio": 18.44
+      },
+      {
+        "hex": "#7A7A7A",
+        "ratio": 13.3
+      },
+      {
+        "hex": "#9C9C9C",
+        "ratio": 11.36
+      }
+    ],
+    "average_brightness": 84.22,
+    "brightness_contrast": 97.0,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "105698": {
+    "artwork_id": "105698",
+    "image_file": "105698.jpg",
+    "palette": [
+      {
+        "hex": "#595959",
+        "ratio": 28.08
+      },
+      {
+        "hex": "#989898",
+        "ratio": 23.73
+      },
+      {
+        "hex": "#797979",
+        "ratio": 22.96
+      },
+      {
+        "hex": "#393939",
+        "ratio": 18.84
+      },
+      {
+        "hex": "#BFBFBF",
+        "ratio": 6.39
+      }
+    ],
+    "average_brightness": 111.48,
+    "brightness_contrast": 103.0,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "109220": {
+    "artwork_id": "109220",
+    "image_file": "109220.jpg",
+    "palette": [
+      {
+        "hex": "#3E3227",
+        "ratio": 45.14
+      },
+      {
+        "hex": "#574531",
+        "ratio": 25.76
+      },
+      {
+        "hex": "#736142",
+        "ratio": 15.47
+      },
+      {
+        "hex": "#9C8657",
+        "ratio": 9.26
+      },
+      {
+        "hex": "#CAB575",
+        "ratio": 4.37
+      }
+    ],
+    "average_brightness": 77.33,
+    "brightness_contrast": 83.29,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "111608": {
+    "artwork_id": "111608",
+    "image_file": "111608.jpg",
+    "palette": [
+      {
+        "hex": "#5A3419",
+        "ratio": 34.32
+      },
+      {
+        "hex": "#2E190E",
+        "ratio": 25.57
+      },
+      {
+        "hex": "#7D5E39",
+        "ratio": 20.15
+      },
+      {
+        "hex": "#B0A790",
+        "ratio": 11.8
+      },
+      {
+        "hex": "#485F63",
+        "ratio": 8.15
+      }
+    ],
+    "average_brightness": 74.33,
+    "brightness_contrast": 117.52,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "111609": {
+    "artwork_id": "111609",
+    "image_file": "111609.jpg",
+    "palette": [
+      {
+        "hex": "#634D2E",
+        "ratio": 35.26
+      },
+      {
+        "hex": "#3B2211",
+        "ratio": 25.84
+      },
+      {
+        "hex": "#927453",
+        "ratio": 21.99
+      },
+      {
+        "hex": "#BAAE9B",
+        "ratio": 8.48
+      },
+      {
+        "hex": "#881B0D",
+        "ratio": 8.43
+      }
+    ],
+    "average_brightness": 83.26,
+    "brightness_contrast": 107.84,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "188974": {
+    "artwork_id": "188974",
+    "image_file": "188974.jpg",
+    "palette": [
+      {
+        "hex": "#1E140A",
+        "ratio": 37.42
+      },
+      {
+        "hex": "#2C2823",
+        "ratio": 27.41
+      },
+      {
+        "hex": "#502C11",
+        "ratio": 19.13
+      },
+      {
+        "hex": "#8B5E35",
+        "ratio": 10.24
+      },
+      {
+        "hex": "#D09E70",
+        "ratio": 5.8
+      }
+    ],
+    "average_brightness": 48.54,
+    "brightness_contrast": 87.43,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "222003": {
+    "artwork_id": "222003",
+    "image_file": "222003.jpg",
+    "palette": [
+      {
+        "hex": "#63512E",
+        "ratio": 30.28
+      },
+      {
+        "hex": "#828076",
+        "ratio": 27.86
+      },
+      {
+        "hex": "#706751",
+        "ratio": 25.58
+      },
+      {
+        "hex": "#AB9C82",
+        "ratio": 8.52
+      },
+      {
+        "hex": "#403A17",
+        "ratio": 7.76
+      }
+    ],
+    "average_brightness": 104.73,
+    "brightness_contrast": 66.7,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "16197": {
+    "artwork_id": "16197",
+    "image_file": "16197.jpg",
+    "palette": [
+      {
+        "hex": "#817142",
+        "ratio": 25.75
+      },
+      {
+        "hex": "#575235",
+        "ratio": 25.05
+      },
+      {
+        "hex": "#798A7A",
+        "ratio": 23.99
+      },
+      {
+        "hex": "#ACAB98",
+        "ratio": 15.43
+      },
+      {
+        "hex": "#2F2B1C",
+        "ratio": 9.78
+      }
+    ],
+    "average_brightness": 111.71,
+    "brightness_contrast": 101.21,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "16200": {
+    "artwork_id": "16200",
+    "image_file": "16200.jpg",
+    "palette": [
+      {
+        "hex": "#7C602C",
+        "ratio": 29.04
+      },
+      {
+        "hex": "#584A2A",
+        "ratio": 25.08
+      },
+      {
+        "hex": "#817F5B",
+        "ratio": 19.18
+      },
+      {
+        "hex": "#A5A48B",
+        "ratio": 13.69
+      },
+      {
+        "hex": "#2B271A",
+        "ratio": 13.01
+      }
+    ],
+    "average_brightness": 98.39,
+    "brightness_contrast": 104.32,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "16205": {
+    "artwork_id": "16205",
+    "image_file": "16205.jpg",
+    "palette": [
+      {
+        "hex": "#7A5125",
+        "ratio": 31.24
+      },
+      {
+        "hex": "#8E7044",
+        "ratio": 22.08
+      },
+      {
+        "hex": "#3C2D21",
+        "ratio": 21.89
+      },
+      {
+        "hex": "#9A9587",
+        "ratio": 14.18
+      },
+      {
+        "hex": "#5A6564",
+        "ratio": 10.61
+      }
+    ],
+    "average_brightness": 94.48,
+    "brightness_contrast": 95.4,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "16207": {
+    "artwork_id": "16207",
+    "image_file": "16207.jpg",
+    "palette": [
+      {
+        "hex": "#7D7245",
+        "ratio": 28.47
+      },
+      {
+        "hex": "#77531F",
+        "ratio": 25.88
+      },
+      {
+        "hex": "#4C3C21",
+        "ratio": 22.67
+      },
+      {
+        "hex": "#18170D",
+        "ratio": 15.98
+      },
+      {
+        "hex": "#949986",
+        "ratio": 7.0
+      }
+    ],
+    "average_brightness": 82.83,
+    "brightness_contrast": 99.25,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "30365": {
+    "artwork_id": "30365",
+    "image_file": "30365.jpg",
+    "palette": [
+      {
+        "hex": "#21211F",
+        "ratio": 66.17
+      },
+      {
+        "hex": "#3A3427",
+        "ratio": 23.77
+      },
+      {
+        "hex": "#7F8265",
+        "ratio": 4.82
+      },
+      {
+        "hex": "#5A5641",
+        "ratio": 3.5
+      },
+      {
+        "hex": "#BEAF78",
+        "ratio": 1.74
+      }
+    ],
+    "average_brightness": 46.43,
+    "brightness_contrast": 39.88,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "46382": {
+    "artwork_id": "46382",
+    "image_file": "46382.jpg",
+    "palette": [
+      {
+        "hex": "#323232",
+        "ratio": 32.4
+      },
+      {
+        "hex": "#1A1A1A",
+        "ratio": 24.36
+      },
+      {
+        "hex": "#4C4C4C",
+        "ratio": 21.81
+      },
+      {
+        "hex": "#6D6D6D",
+        "ratio": 13.75
+      },
+      {
+        "hex": "#999999",
+        "ratio": 7.68
+      }
+    ],
+    "average_brightness": 65.52,
+    "brightness_contrast": 98.0,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "46383": {
+    "artwork_id": "46383",
+    "image_file": "46383.jpg",
+    "palette": [
+      {
+        "hex": "#3C3C3C",
+        "ratio": 26.18
+      },
+      {
+        "hex": "#535353",
+        "ratio": 25.8
+      },
+      {
+        "hex": "#6C6C6C",
+        "ratio": 18.36
+      },
+      {
+        "hex": "#262626",
+        "ratio": 17.72
+      },
+      {
+        "hex": "#8D8D8D",
+        "ratio": 11.94
+      }
+    ],
+    "average_brightness": 80.62,
+    "brightness_contrast": 88.0,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "53064": {
+    "artwork_id": "53064",
+    "image_file": "53064.jpg",
+    "palette": [
+      {
+        "hex": "#2C2319",
+        "ratio": 54.18
+      },
+      {
+        "hex": "#423323",
+        "ratio": 25.0
+      },
+      {
+        "hex": "#5F4831",
+        "ratio": 11.6
+      },
+      {
+        "hex": "#7D694E",
+        "ratio": 6.84
+      },
+      {
+        "hex": "#AE9D7D",
+        "ratio": 2.37
+      }
+    ],
+    "average_brightness": 52.72,
+    "brightness_contrast": 57.55,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "146953": {
+    "artwork_id": "146953",
+    "image_file": "146953.jpg",
+    "palette": [
+      {
+        "hex": "#D4C3A7",
+        "ratio": 23.74
+      },
+      {
+        "hex": "#B0A697",
+        "ratio": 21.36
+      },
+      {
+        "hex": "#6E522F",
+        "ratio": 18.63
+      },
+      {
+        "hex": "#332112",
+        "ratio": 18.4
+      },
+      {
+        "hex": "#9E8660",
+        "ratio": 17.87
+      }
+    ],
+    "average_brightness": 129.21,
+    "brightness_contrast": 158.51,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "5848": {
+    "artwork_id": "5848",
+    "image_file": "5848.jpg",
+    "palette": [
+      {
+        "hex": "#312918",
+        "ratio": 42.0
+      },
+      {
+        "hex": "#5A4530",
+        "ratio": 27.55
+      },
+      {
+        "hex": "#876F5D",
+        "ratio": 12.57
+      },
+      {
+        "hex": "#7B9FB7",
+        "ratio": 12.37
+      },
+      {
+        "hex": "#BDBEB9",
+        "ratio": 5.52
+      }
+    ],
+    "average_brightness": 81.04,
+    "brightness_contrast": 122.6,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "9672": {
+    "artwork_id": "9672",
+    "image_file": "9672.jpg",
+    "palette": [
+      {
+        "hex": "#644A39",
+        "ratio": 35.57
+      },
+      {
+        "hex": "#38271F",
+        "ratio": 23.95
+      },
+      {
+        "hex": "#5E5D63",
+        "ratio": 20.52
+      },
+      {
+        "hex": "#A37042",
+        "ratio": 10.76
+      },
+      {
+        "hex": "#978E89",
+        "ratio": 9.21
+      }
+    ],
+    "average_brightness": 83.18,
+    "brightness_contrast": 86.1,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "43145": {
+    "artwork_id": "43145",
+    "image_file": "43145.jpg",
+    "palette": [
+      {
+        "hex": "#2C2D24",
+        "ratio": 41.5
+      },
+      {
+        "hex": "#494634",
+        "ratio": 20.74
+      },
+      {
+        "hex": "#92A2C4",
+        "ratio": 20.17
+      },
+      {
+        "hex": "#BBC5DA",
+        "ratio": 11.38
+      },
+      {
+        "hex": "#747161",
+        "ratio": 6.21
+      }
+    ],
+    "average_brightness": 94.46,
+    "brightness_contrast": 144.91,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "93372": {
+    "artwork_id": "93372",
+    "image_file": "93372.jpg",
+    "palette": [
+      {
+        "hex": "#17120F",
+        "ratio": 47.19
+      },
+      {
+        "hex": "#35291A",
+        "ratio": 16.45
+      },
+      {
+        "hex": "#A48D6B",
+        "ratio": 16.37
+      },
+      {
+        "hex": "#856F4E",
+        "ratio": 10.17
+      },
+      {
+        "hex": "#5B482F",
+        "ratio": 9.82
+      }
+    ],
+    "average_brightness": 58.1,
+    "brightness_contrast": 123.88,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "28874": {
+    "artwork_id": "28874",
+    "image_file": "28874.jpg",
+    "palette": [
+      {
+        "hex": "#6F4823",
+        "ratio": 27.28
+      },
+      {
+        "hex": "#757A64",
+        "ratio": 26.1
+      },
+      {
+        "hex": "#876339",
+        "ratio": 18.45
+      },
+      {
+        "hex": "#8D9070",
+        "ratio": 18.34
+      },
+      {
+        "hex": "#48301B",
+        "ratio": 9.84
+      }
+    ],
+    "average_brightness": 102.26,
+    "brightness_contrast": 74.22,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "25790": {
+    "artwork_id": "25790",
+    "image_file": "25790.jpg",
+    "palette": [
+      {
+        "hex": "#A9855E",
+        "ratio": 23.59
+      },
+      {
+        "hex": "#8D633B",
+        "ratio": 21.96
+      },
+      {
+        "hex": "#674121",
+        "ratio": 20.76
+      },
+      {
+        "hex": "#C3A780",
+        "ratio": 19.43
+      },
+      {
+        "hex": "#331E16",
+        "ratio": 14.27
+      }
+    ],
+    "average_brightness": 108.13,
+    "brightness_contrast": 124.72,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "209969": {
+    "artwork_id": "209969",
+    "image_file": "209969.jpg",
+    "palette": [
+      {
+        "hex": "#211D15",
+        "ratio": 41.24
+      },
+      {
+        "hex": "#959FAC",
+        "ratio": 18.22
+      },
+      {
+        "hex": "#48452F",
+        "ratio": 16.67
+      },
+      {
+        "hex": "#C3C5C5",
+        "ratio": 14.15
+      },
+      {
+        "hex": "#78785B",
+        "ratio": 9.72
+      }
+    ],
+    "average_brightness": 91.55,
+    "brightness_contrast": 167.31,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "213758": {
+    "artwork_id": "213758",
+    "image_file": "213758.jpg",
+    "palette": [
+      {
+        "hex": "#322D1D",
+        "ratio": 34.19
+      },
+      {
+        "hex": "#45402D",
+        "ratio": 29.2
+      },
+      {
+        "hex": "#60553D",
+        "ratio": 18.04
+      },
+      {
+        "hex": "#5A666A",
+        "ratio": 9.9
+      },
+      {
+        "hex": "#856E4F",
+        "ratio": 8.67
+      }
+    ],
+    "average_brightness": 69.15,
+    "brightness_contrast": 61.32,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "64996": {
+    "artwork_id": "64996",
+    "image_file": "64996.jpg",
+    "palette": [
+      {
+        "hex": "#4D3D31",
+        "ratio": 28.95
+      },
+      {
+        "hex": "#37281D",
+        "ratio": 26.92
+      },
+      {
+        "hex": "#785440",
+        "ratio": 19.73
+      },
+      {
+        "hex": "#927B60",
+        "ratio": 13.2
+      },
+      {
+        "hex": "#B79F83",
+        "ratio": 11.2
+      }
+    ],
+    "average_brightness": 82.35,
+    "brightness_contrast": 107.33,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_irises_1890": {
+    "artwork_id": "vangogh_irises_1890",
+    "image_file": "vangogh_irises_1890.jpg",
+    "palette": [
+      {
+        "hex": "#DCD7D0",
+        "ratio": 36.96
+      },
+      {
+        "hex": "#86A997",
+        "ratio": 18.31
+      },
+      {
+        "hex": "#658284",
+        "ratio": 18.2
+      },
+      {
+        "hex": "#C7C1B9",
+        "ratio": 15.33
+      },
+      {
+        "hex": "#415768",
+        "ratio": 11.2
+      }
+    ],
+    "average_brightness": 170.64,
+    "brightness_contrast": 119.83,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_starry_night_1889": {
+    "artwork_id": "vangogh_starry_night_1889",
+    "image_file": "vangogh_starry_night_1889.jpg",
+    "palette": [
+      {
+        "hex": "#222628",
+        "ratio": 24.09
+      },
+      {
+        "hex": "#46618D",
+        "ratio": 24.07
+      },
+      {
+        "hex": "#6C8498",
+        "ratio": 21.36
+      },
+      {
+        "hex": "#334164",
+        "ratio": 18.77
+      },
+      {
+        "hex": "#A2A986",
+        "ratio": 11.71
+      }
+    ],
+    "average_brightness": 90.56,
+    "brightness_contrast": 118.91,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_bedroom_1889": {
+    "artwork_id": "vangogh_bedroom_1889",
+    "image_file": "vangogh_bedroom_1889.jpg",
+    "palette": [
+      {
+        "hex": "#868370",
+        "ratio": 35.54
+      },
+      {
+        "hex": "#9B7212",
+        "ratio": 23.56
+      },
+      {
+        "hex": "#798CAC",
+        "ratio": 22.23
+      },
+      {
+        "hex": "#B0AA8C",
+        "ratio": 10.1
+      },
+      {
+        "hex": "#505343",
+        "ratio": 8.56
+      }
+    ],
+    "average_brightness": 128.21,
+    "brightness_contrast": 55.51,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_sunflowers_1888": {
+    "artwork_id": "vangogh_sunflowers_1888",
+    "image_file": "vangogh_sunflowers_1888.jpg",
+    "palette": [
+      {
+        "hex": "#DFCD7E",
+        "ratio": 29.44
+      },
+      {
+        "hex": "#B1902D",
+        "ratio": 27.98
+      },
+      {
+        "hex": "#936922",
+        "ratio": 22.76
+      },
+      {
+        "hex": "#CAB469",
+        "ratio": 13.65
+      },
+      {
+        "hex": "#696F39",
+        "ratio": 6.17
+      }
+    ],
+    "average_brightness": 155.93,
+    "brightness_contrast": 102.01,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_cafe_terrace_1888": {
+    "artwork_id": "vangogh_cafe_terrace_1888",
+    "image_file": "vangogh_cafe_terrace_1888.jpg",
+    "palette": [
+      {
+        "hex": "#272E2F",
+        "ratio": 29.67
+      },
+      {
+        "hex": "#615530",
+        "ratio": 22.29
+      },
+      {
+        "hex": "#917A2D",
+        "ratio": 19.32
+      },
+      {
+        "hex": "#324E7D",
+        "ratio": 17.05
+      },
+      {
+        "hex": "#6B7574",
+        "ratio": 11.67
+      }
+    ],
+    "average_brightness": 82.03,
+    "brightness_contrast": 85.75,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_night_cafe_1888": {
+    "artwork_id": "vangogh_night_cafe_1888",
+    "image_file": "vangogh_night_cafe_1888.jpg",
+    "palette": [
+      {
+        "hex": "#856D29",
+        "ratio": 34.84
+      },
+      {
+        "hex": "#713E21",
+        "ratio": 23.84
+      },
+      {
+        "hex": "#A4934E",
+        "ratio": 22.02
+      },
+      {
+        "hex": "#363529",
+        "ratio": 11.23
+      },
+      {
+        "hex": "#53684C",
+        "ratio": 8.07
+      }
+    ],
+    "average_brightness": 100.69,
+    "brightness_contrast": 86.6,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_almond_blossom_1890": {
+    "artwork_id": "vangogh_almond_blossom_1890",
+    "image_file": "vangogh_almond_blossom_1890.jpg",
+    "palette": [
+      {
+        "hex": "#7EA9AD",
+        "ratio": 43.48
+      },
+      {
+        "hex": "#6A979D",
+        "ratio": 26.92
+      },
+      {
+        "hex": "#8F9D7E",
+        "ratio": 12.3
+      },
+      {
+        "hex": "#BBC2A8",
+        "ratio": 9.64
+      },
+      {
+        "hex": "#5D725B",
+        "ratio": 7.66
+      }
+    ],
+    "average_brightness": 153.21,
+    "brightness_contrast": 42.91,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vangogh_wheatfield_crows_1890": {
+    "artwork_id": "vangogh_wheatfield_crows_1890",
+    "image_file": "vangogh_wheatfield_crows_1890.jpg",
+    "palette": [
+      {
+        "hex": "#A88F28",
+        "ratio": 32.54
+      },
+      {
+        "hex": "#755E26",
+        "ratio": 26.69
+      },
+      {
+        "hex": "#2D5A92",
+        "ratio": 16.42
+      },
+      {
+        "hex": "#182F49",
+        "ratio": 13.74
+      },
+      {
+        "hex": "#5F8AB1",
+        "ratio": 10.6
+      }
+    ],
+    "average_brightness": 104.82,
+    "brightness_contrast": 100.94,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_impression_sunrise_1872": {
+    "artwork_id": "monet_impression_sunrise_1872",
+    "image_file": "monet_impression_sunrise_1872.jpg",
+    "palette": [
+      {
+        "hex": "#70766A",
+        "ratio": 40.1
+      },
+      {
+        "hex": "#5B685D",
+        "ratio": 31.49
+      },
+      {
+        "hex": "#856955",
+        "ratio": 12.73
+      },
+      {
+        "hex": "#8F806F",
+        "ratio": 12.62
+      },
+      {
+        "hex": "#3E4C3E",
+        "ratio": 3.07
+      }
+    ],
+    "average_brightness": 110.88,
+    "brightness_contrast": 31.68,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_water_lily_pond_1899": {
+    "artwork_id": "monet_water_lily_pond_1899",
+    "image_file": "monet_water_lily_pond_1899.jpg",
+    "palette": [
+      {
+        "hex": "#4F6955",
+        "ratio": 30.76
+      },
+      {
+        "hex": "#6F7D5B",
+        "ratio": 22.38
+      },
+      {
+        "hex": "#375446",
+        "ratio": 21.16
+      },
+      {
+        "hex": "#5F7776",
+        "ratio": 13.12
+      },
+      {
+        "hex": "#8E926F",
+        "ratio": 12.58
+      }
+    ],
+    "average_brightness": 106.13,
+    "brightness_contrast": 57.4,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_water_lilies_1916": {
+    "artwork_id": "monet_water_lilies_1916",
+    "image_file": "monet_water_lilies_1916.jpg",
+    "palette": [
+      {
+        "hex": "#4C5B58",
+        "ratio": 29.13
+      },
+      {
+        "hex": "#455D81",
+        "ratio": 27.09
+      },
+      {
+        "hex": "#324143",
+        "ratio": 18.14
+      },
+      {
+        "hex": "#727677",
+        "ratio": 15.89
+      },
+      {
+        "hex": "#95979A",
+        "ratio": 9.75
+      }
+    ],
+    "average_brightness": 94.74,
+    "brightness_contrast": 69.33,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_woman_parasol_1875": {
+    "artwork_id": "monet_woman_parasol_1875",
+    "image_file": "monet_woman_parasol_1875.jpg",
+    "palette": [
+      {
+        "hex": "#B7C3C8",
+        "ratio": 29.51
+      },
+      {
+        "hex": "#8EA2B0",
+        "ratio": 22.3
+      },
+      {
+        "hex": "#3E5943",
+        "ratio": 19.11
+      },
+      {
+        "hex": "#7B8157",
+        "ratio": 16.08
+      },
+      {
+        "hex": "#64829B",
+        "ratio": 13.0
+      }
+    ],
+    "average_brightness": 144.29,
+    "brightness_contrast": 112.4,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_rouen_cathedral_1894": {
+    "artwork_id": "monet_rouen_cathedral_1894",
+    "image_file": "monet_rouen_cathedral_1894.jpg",
+    "palette": [
+      {
+        "hex": "#9CA0A6",
+        "ratio": 25.51
+      },
+      {
+        "hex": "#B3B3B3",
+        "ratio": 23.68
+      },
+      {
+        "hex": "#858896",
+        "ratio": 22.94
+      },
+      {
+        "hex": "#717381",
+        "ratio": 19.19
+      },
+      {
+        "hex": "#D9D4C3",
+        "ratio": 8.69
+      }
+    ],
+    "average_brightness": 154.87,
+    "brightness_contrast": 72.82,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_houses_parliament_1904": {
+    "artwork_id": "monet_houses_parliament_1904",
+    "image_file": "monet_houses_parliament_1904.jpg",
+    "palette": [
+      {
+        "hex": "#677C94",
+        "ratio": 30.81
+      },
+      {
+        "hex": "#8D8996",
+        "ratio": 30.11
+      },
+      {
+        "hex": "#807B85",
+        "ratio": 17.14
+      },
+      {
+        "hex": "#A4817D",
+        "ratio": 16.77
+      },
+      {
+        "hex": "#CA9279",
+        "ratio": 5.17
+      }
+    ],
+    "average_brightness": 131.43,
+    "brightness_contrast": 27.22,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_poppies_1873": {
+    "artwork_id": "monet_poppies_1873",
+    "image_file": "monet_poppies_1873.jpg",
+    "palette": [
+      {
+        "hex": "#D4D5CA",
+        "ratio": 36.44
+      },
+      {
+        "hex": "#A19678",
+        "ratio": 29.57
+      },
+      {
+        "hex": "#8E8261",
+        "ratio": 19.96
+      },
+      {
+        "hex": "#5B5B45",
+        "ratio": 7.9
+      },
+      {
+        "hex": "#ADC4C6",
+        "ratio": 6.13
+      }
+    ],
+    "average_brightness": 166.44,
+    "brightness_contrast": 97.27,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "monet_bridge_argenteuil_1874": {
+    "artwork_id": "monet_bridge_argenteuil_1874",
+    "image_file": "monet_bridge_argenteuil_1874.jpg",
+    "palette": [
+      {
+        "hex": "#7997AC",
+        "ratio": 28.48
+      },
+      {
+        "hex": "#4D5A5A",
+        "ratio": 24.35
+      },
+      {
+        "hex": "#707870",
+        "ratio": 23.19
+      },
+      {
+        "hex": "#AFB2B0",
+        "ratio": 12.86
+      },
+      {
+        "hex": "#9C947A",
+        "ratio": 11.13
+      }
+    ],
+    "average_brightness": 129.42,
+    "brightness_contrast": 81.03,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "rembrandt_night_watch_1642": {
+    "artwork_id": "rembrandt_night_watch_1642",
+    "image_file": "rembrandt_night_watch_1642.jpg",
+    "palette": [
+      {
+        "hex": "#151108",
+        "ratio": 49.39
+      },
+      {
+        "hex": "#32210D",
+        "ratio": 26.36
+      },
+      {
+        "hex": "#5A3A14",
+        "ratio": 13.66
+      },
+      {
+        "hex": "#8F6424",
+        "ratio": 7.18
+      },
+      {
+        "hex": "#BE9F63",
+        "ratio": 3.41
+      }
+    ],
+    "average_brightness": 39.43,
+    "brightness_contrast": 72.6,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "rembrandt_prodigal_son_1669": {
+    "artwork_id": "rembrandt_prodigal_son_1669",
+    "image_file": "rembrandt_prodigal_son_1669.jpg",
+    "palette": [
+      {
+        "hex": "#443124",
+        "ratio": 32.44
+      },
+      {
+        "hex": "#2D2419",
+        "ratio": 24.66
+      },
+      {
+        "hex": "#5B4134",
+        "ratio": 22.08
+      },
+      {
+        "hex": "#945231",
+        "ratio": 12.84
+      },
+      {
+        "hex": "#BA7A4B",
+        "ratio": 7.98
+      }
+    ],
+    "average_brightness": 63.84,
+    "brightness_contrast": 69.32,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "rembrandt_jewish_bride_1665": {
+    "artwork_id": "rembrandt_jewish_bride_1665",
+    "image_file": "rembrandt_jewish_bride_1665.jpg",
+    "palette": [
+      {
+        "hex": "#201913",
+        "ratio": 37.51
+      },
+      {
+        "hex": "#3A2518",
+        "ratio": 36.77
+      },
+      {
+        "hex": "#602A1B",
+        "ratio": 14.17
+      },
+      {
+        "hex": "#82502A",
+        "ratio": 7.25
+      },
+      {
+        "hex": "#BF864B",
+        "ratio": 4.31
+      }
+    ],
+    "average_brightness": 44.46,
+    "brightness_contrast": 53.72,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vermeer_girl_pearl_earring_1665": {
+    "artwork_id": "vermeer_girl_pearl_earring_1665",
+    "image_file": "vermeer_girl_pearl_earring_1665.jpg",
+    "palette": [
+      {
+        "hex": "#261F14",
+        "ratio": 59.9
+      },
+      {
+        "hex": "#4C493D",
+        "ratio": 14.79
+      },
+      {
+        "hex": "#AF9979",
+        "ratio": 10.01
+      },
+      {
+        "hex": "#82735A",
+        "ratio": 8.57
+      },
+      {
+        "hex": "#D5C6B3",
+        "ratio": 6.73
+      }
+    ],
+    "average_brightness": 68.79,
+    "brightness_contrast": 136.5,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vermeer_milkmaid_1660": {
+    "artwork_id": "vermeer_milkmaid_1660",
+    "image_file": "vermeer_milkmaid_1660.jpg",
+    "palette": [
+      {
+        "hex": "#191D22",
+        "ratio": 28.54
+      },
+      {
+        "hex": "#D3CCB9",
+        "ratio": 25.57
+      },
+      {
+        "hex": "#4D3A29",
+        "ratio": 23.97
+      },
+      {
+        "hex": "#AF9E80",
+        "ratio": 11.39
+      },
+      {
+        "hex": "#7D6A53",
+        "ratio": 10.54
+      }
+    ],
+    "average_brightness": 104.61,
+    "brightness_contrast": 184.24,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vermeer_view_delft_1660": {
+    "artwork_id": "vermeer_view_delft_1660",
+    "image_file": "vermeer_view_delft_1660.jpg",
+    "palette": [
+      {
+        "hex": "#E4E3DB",
+        "ratio": 28.67
+      },
+      {
+        "hex": "#55473C",
+        "ratio": 19.47
+      },
+      {
+        "hex": "#928472",
+        "ratio": 18.5
+      },
+      {
+        "hex": "#BFCAD2",
+        "ratio": 18.18
+      },
+      {
+        "hex": "#CCB499",
+        "ratio": 15.18
+      }
+    ],
+    "average_brightness": 168.24,
+    "brightness_contrast": 153.11,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "vermeer_art_of_painting_1666": {
+    "artwork_id": "vermeer_art_of_painting_1666",
+    "image_file": "vermeer_art_of_painting_1666.jpg",
+    "palette": [
+      {
+        "hex": "#29231A",
+        "ratio": 40.66
+      },
+      {
+        "hex": "#44392A",
+        "ratio": 27.27
+      },
+      {
+        "hex": "#6F6048",
+        "ratio": 16.94
+      },
+      {
+        "hex": "#938268",
+        "ratio": 11.56
+      },
+      {
+        "hex": "#D5C7AC",
+        "ratio": 3.57
+      }
+    ],
+    "average_brightness": 69.09,
+    "brightness_contrast": 96.39,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "matisse_harmony_in_red_1908": {
+    "artwork_id": "matisse_harmony_in_red_1908",
+    "image_file": "matisse_harmony_in_red_1908.jpg",
+    "palette": [
+      {
+        "hex": "#900D30",
+        "ratio": 47.06
+      },
+      {
+        "hex": "#282E33",
+        "ratio": 26.32
+      },
+      {
+        "hex": "#4C5872",
+        "ratio": 11.26
+      },
+      {
+        "hex": "#CB7F2D",
+        "ratio": 7.69
+      },
+      {
+        "hex": "#C4B4A4",
+        "ratio": 7.67
+      }
+    ],
+    "average_brightness": 66.51,
+    "brightness_contrast": 108.31,
+    "method": "KMeans RGB clustering (5 colors)"
+  },
+  "klimt_the_kiss_1908": {
+    "artwork_id": "klimt_the_kiss_1908",
+    "image_file": "klimt_the_kiss_1908.jpg",
+    "palette": [
+      {
+        "hex": "#93844A",
+        "ratio": 35.42
+      },
+      {
+        "hex": "#7C6A36",
+        "ratio": 26.98
+      },
+      {
+        "hex": "#C1A84E",
+        "ratio": 20.52
+      },
+      {
+        "hex": "#9C9588",
+        "ratio": 13.82
+      },
+      {
+        "hex": "#3E372B",
+        "ratio": 3.26
+      }
+    ],
+    "average_brightness": 131.78,
+    "brightness_contrast": 71.7,
+    "method": "KMeans RGB clustering (5 colors)"
+  }
+}

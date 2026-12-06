@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-10-23T14:22:47",
+  "loaded": 100,
+  "indexed": 100,
+  "counts": [
+    100,
+    100,
+    100
+  ],
+  "missing": [],
+  "extra": [],
+  "sample_id": "artworks.json:vangogh_starry_night_1889",
+  "fields": {
+    "작품명": true,
+    "작가": true,
+    "제작 시기": true,
+    "재료": true,
+    "미술 양식": true,
+    "작품 유형": true,
+    "소장 미술관": true,
+    "작품 설명": true
+  },
+  "nonempty": {
+    "작품명": true,
+    "작가": true,
+    "제작 시기": true,
+    "재료": true,
+    "미술 양식": true,
+    "작품 유형": true,
+    "소장 미술관": true,
+    "작품 설명": true
+  },
+  "sample_matches": true,
+  "text_mismatch_ids": [],
+  "checklist1_pass": true,
+  "checklist2_pass": true
+}

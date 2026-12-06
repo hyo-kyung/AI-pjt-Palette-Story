@@ -1,0 +1,551 @@
+@import url('https://spoqa.github.io/spoqa-han-sans/css/SpoqaHanSansNeo.css');
+:root{color-scheme:dark}
+[data-testid="InputInstructions"]{display:none}
+.stApp{background:#111311;color:#f4f1e9;font-family:"Spoqa Han Sans Neo","Malgun Gothic",sans-serif;line-height:1.75}
+.stApp h1,.stApp h2,.stApp h3,.stApp p,.stApp label,.stApp button,[data-testid="stTextInput"] input,[data-testid="stChatInput"] textarea,[data-testid="stSelectbox"]{font-family:"Spoqa Han Sans Neo","Malgun Gothic",sans-serif}
+.stApp h1,.stApp h2,.stApp h3{color:#f4f1e9;font-weight:500;letter-spacing:-.035em;line-height:1.45}
+[data-testid="stMainBlockContainer"]{max-width:1920px;padding:1.5rem clamp(1rem,3vw,4rem) 4rem}
+[data-testid="stHeader"],[data-testid="stBottomBlockContainer"]{background:#111311}
+[data-testid="stCaptionContainer"]{color:#bcb8ac;line-height:1.8}
+[data-testid="stSidebar"]{background:#191c19;border-right:1px solid #3c4139}
+.stApp a{color:#ddc69e;text-underline-offset:.2em}
+.stApp hr{border-color:#3c4139;margin:1.5rem 0}
+.st-key-collection_tools{background:#1b1f1b;border-top:1px solid #494d43;border-bottom:1px solid #494d43;padding:clamp(18px,2vw,30px);margin:.75rem 0 2rem}
+.st-key-collection_tools h3{font-size:1.45rem;font-weight:600;margin-bottom:.5rem}
+.st-key-collection_tools [data-testid="stCaptionContainer"]{font-size:.72rem;letter-spacing:.08em;color:#cabda3}
+.st-key-collection_tools [data-testid="stForm"]{border:0;padding:0}
+[data-testid="stExpander"] details{border-color:#454a40;border-radius:0;background:#191d19}
+.st-key-collection_tools [data-testid="stExpander"] details{border:0;border-top:1px solid #454a40;background:transparent}
+[data-testid="stTextInput"] input,[data-testid="stChatInput"] textarea{color:#f4f1e9;caret-color:#ddc69e}
+[data-testid="stTextInput"] input::placeholder,[data-testid="stChatInput"] textarea::placeholder{color:#aaa99d;opacity:1}
+[data-testid="stChatInput"]{border-color:#5b6053}
+[data-testid="stChatMessage"]{background:#1b1f1b;border:1px solid #3c4139;border-radius:2px;padding:1.25rem}
+.stButton > button,.stFormSubmitButton > button{background:#20251f;color:#f4f1e9;border:1px solid #676c5b;border-radius:0;min-height:2.8rem;padding:.55rem 1rem;transition:background-color .15s ease}
+.stButton > button:hover,.stFormSubmitButton > button:hover{background:#343b2f;color:#fff;border-color:#cdb68e}
+.stApp button:focus-visible,.stApp a:focus-visible{outline:2px solid #e4c493;outline-offset:3px}
+.stApp button:disabled{opacity:.5}
+.st-key-collection_tools .stFormSubmitButton > button,.st-key-gallery_open button{background:#d5b98d;color:#171a16;border-color:#d5b98d}
+.st-key-collection_tools .stFormSubmitButton > button:hover,.st-key-gallery_open button:hover{background:#ead4ae;color:#171a16}
+.st-key-gallery_home{background:#181c18;color:#f4f1e9;border:1px solid #33392f;padding:clamp(16px,2.5vw,36px);margin:0 0 1.25rem}
+.st-key-gallery_home h3{color:#f4f1e9;font-size:clamp(1.4rem,2.4vw,2.4rem)}
+.st-key-gallery_home [data-testid="stCaptionContainer"]{color:#c4bdaa;letter-spacing:.035em}
+.st-key-gallery_home [data-testid="stImage"]{width:100%;background:#0c100d;margin:.5rem 0 1.25rem}
+.st-key-gallery_home [data-testid="stImage"] img{width:100%;height:clamp(300px,64vh,820px);object-fit:contain}
+@media(max-width:640px){[data-testid="stMainBlockContainer"]{padding:1rem 1rem 3rem}.st-key-collection_tools [data-testid="stHorizontalBlock"]{flex-direction:column;gap:1.5rem}.st-key-collection_tools [data-testid="stColumn"]{width:100% !important;flex:1 1 100% !important;min-width:0}.st-key-gallery_home{padding:16px}.st-key-gallery_home [data-testid="stImage"] img{height:clamp(240px,48vh,480px)}.stButton > button{padding:.5rem .5rem}}
+@media(prefers-reduced-motion:reduce){.stButton > button,.stFormSubmitButton > button{transition:none}}
+.palette-swatch{height:42px;min-width:12px;border:1px solid #ffffff35;border-radius:2px;margin-bottom:6px}
+[class*="_preview"]{padding:20px;background:#242a22;border-top:1px solid #7a806c;margin-top:16px}
+[data-testid="stSelectbox"] [data-baseweb="select"]{max-width:100%}
+[data-baseweb="popover"] [role="option"]{white-space:normal;overflow-wrap:anywhere;line-height:1.6;font-size:.85rem}
+
+/* Clear input boundaries on a dark surface, including keyboard focus. */
+[data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+  background:#101710;border:2px solid #a99c80;border-radius:3px;
+}
+[data-testid="stTextInput"] [data-baseweb="input"]:hover,
+[data-testid="stSelectbox"] [data-baseweb="select"] > div:hover {border-color:#dbc79f}
+[data-testid="stTextInput"] [data-baseweb="input"]:focus-within,
+[data-testid="stSelectbox"] [data-baseweb="select"] > div:focus-within {
+  border-color:#f2d29a;box-shadow:0 0 0 3px #d5b98d38;
+}
+[data-testid="stTextInput"] input {padding:.8rem .9rem}
+[data-testid="stChatInput"] {border:2px solid #a99c80;border-radius:3px}
+[data-testid="stChatInput"]:focus-within {border-color:#f2d29a;box-shadow:0 0 0 3px #d5b98d38}
+
+/* Page buttons styled as tabs; render only the chosen page. */
+.st-key-museum_navigation {border-bottom:1px solid #58604e;padding:14px 0 0;margin-bottom:20px}
+.st-key-museum_navigation .stButton > button {
+  background:transparent;color:#b9bcaf;border:0;border-bottom:3px solid transparent;
+  min-height:3.3rem;font-size:1.05rem;font-weight:500;padding:.8rem 1rem;
+}
+.st-key-museum_navigation .stButton > button:hover {background:#22291e;color:#fff;border-bottom-color:#8d947f}
+.st-key-museum_navigation .stButton > button[kind="primary"],
+.st-key-museum_navigation [data-testid="stBaseButton-primary"] {
+  background:#22291e;color:#f1d5a6;border-bottom-color:#d5b98d;font-weight:700;
+}
+
+/* Equal image, heading and description slots keep palettes aligned. */
+.collection-thumbnail{height:340px;width:100%;background:#101410;border:1px solid #4b5344;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.collection-thumbnail img{display:block;width:100%;height:100%;object-fit:contain}
+.collection-missing{color:#bcb8ac;font-size:.85rem}
+.collection-card-title{height:88px;overflow:hidden;line-height:1.5;padding-top:6px}
+.collection-card-title strong,.collection-card-title span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.collection-card-title strong{font-size:1rem;color:#f4f1e9;font-weight:600}
+.collection-card-title span{font-size:.8rem;color:#bcb8ac;margin-top:4px}
+.collection-card-description{height:80px;overflow:auto;line-height:1.75;font-size:.9rem;white-space:pre-wrap;padding-right:8px}
+[class*="st-key-palette_grid_"] [data-testid="stCaptionContainer"]{min-height:22px}
+[class*="st-key-palette_grid_"] .stButton > button{min-height:38px;padding:6px 2px}
+[class*="st-key-palette_grid_"] .stButton > button p{font-size:.72rem;white-space:nowrap}
+[class*="_result_card"] .collection-thumbnail{height:300px}
+[class*="st-key-palette_grid_"] [data-testid="stVerticalBlock"]{gap:.5rem}
+[class*="st-key-palette_grid_"] .palette-swatch{height:36px;margin-bottom:2px}
+[class*="_preview"]{padding:16px;margin-top:8px}
+
+/* Scope styles to these fields; the label containers have no visible border. */
+.st-key-artwork_selection_field,.st-key-artwork_search_field {
+  background:transparent;border:0 !important;border-radius:0;
+  padding:0;min-height:0;box-shadow:none;
+}
+.st-key-artwork_search_field [data-baseweb="input"] {
+  border:0 !important;box-shadow:none !important;background:transparent;
+}
+.st-key-artwork_search_field input:not([type="hidden"]),
+.st-key-artwork_selection_field [data-baseweb="select"] > div:first-child {
+  background:#141b14 !important;border:2px solid #d5bd91 !important;
+  border-radius:4px !important;min-height:44px;box-sizing:border-box;
+}
+.st-key-artwork_search_field input:not([type="hidden"]):hover,
+.st-key-artwork_selection_field [data-baseweb="select"] > div:first-child:hover {
+  border-color:#f0dab2 !important;
+}
+.st-key-artwork_search_field input:not([type="hidden"]):focus,
+.st-key-artwork_selection_field [data-baseweb="select"] > div:first-child:focus-within {
+  border-color:#ffe0a6 !important;box-shadow:0 0 0 2px #d5b98d40 !important;outline:none;
+}
+.st-key-artwork_short_description {background:#1b211b;border:1px solid #d5bd91;border-radius:4px;padding:16px 20px;margin:4px 0 18px}
+
+/* Uniform single-pixel lines, with no additional focus halo. */
+.st-key-artwork_search_field input:not([type="hidden"]),
+.st-key-artwork_selection_field [data-baseweb="select"] > div:first-child {
+  border:1px solid #d5bd91 !important;box-shadow:none !important;
+}
+.st-key-artwork_search_field input:not([type="hidden"]):focus,
+.st-key-artwork_selection_field [data-baseweb="select"] > div:first-child:focus-within {
+  border:1px solid #ffe0a6 !important;box-shadow:none !important;
+}
+[class*="_description_text"] {font-size:1.02rem;line-height:1.9;max-height:16rem;overflow:auto;padding-right:8px}
+[class*="_description_text"] p {font-size:1.02rem;line-height:1.9;margin-bottom:.9rem;color:#eeeade}
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] {max-width:90ch}
+[data-testid="stChatMessage"] p,[data-testid="stChatMessage"] li {font-size:1rem;line-height:1.95;letter-spacing:.005em}
+[data-testid="stChatMessage"] p {margin-bottom:1.2rem}
+.st-key-artwork_short_description p {font-size:1rem;line-height:1.85}
+
+/* Discreet arrow links replace toggles. */
+[class*="_arrow_link"] .stButton > button {
+  border:0 !important;background:transparent !important;box-shadow:none !important;
+  color:#e6cba1 !important;padding:.35rem 0;min-height:2rem;
+  text-align:left;text-decoration:underline;text-underline-offset:5px;
+}
+[class*="_arrow_link"] .stButton > button:hover {color:#fff !important}
+[class*="_arrow_link"] .stButton > button p {font-size:.95rem !important;white-space:normal !important}
+.artwork-preview-image{height:300px;max-width:390px;background:#111710;display:flex;align-items:center;justify-content:center}
+.artwork-preview-image img{width:100%;height:100%;object-fit:contain}
+.artwork-detail-image{height:430px;width:100%;max-width:850px;margin:12px auto;background:#111710;border:1px solid #424b3d;padding:16px}
+.artwork-detail-image img{width:100%;height:100%;object-fit:contain}
+[class*="_preview"] p{font-size:1rem;line-height:1.9;max-width:65ch}
+@media(max-width:640px){
+  .artwork-detail-image{height:330px;padding:10px}
+  [class*="_preview"] [data-testid="stHorizontalBlock"]{flex-direction:column}
+  [class*="_preview"] [data-testid="stColumn"]{width:100% !important;flex:1 1 100% !important;min-width:0}
+  .artwork-preview-image{height:260px;max-width:none}
+}
+
+/* Keep the conversation in the page flow, at a comfortable reading width. */
+.st-key-artwork_curator {width:100%;max-width:1000px;margin:24px auto 12px}
+.st-key-artwork_curator [data-testid="stChatInput"] {width:100%;max-width:100%;min-height:52px}
+.st-key-artwork_curator [data-testid="stChatInput"] textarea {font-size:1rem;line-height:1.6}
+.st-key-artwork_curator [data-testid="stChatMessage"] {padding:16px 20px}
+.st-key-artwork_curator [data-testid="stExpander"] summary {
+  display:flex;align-items:center;min-height:44px;padding:8px 14px;line-height:1.4;
+}
+.st-key-artwork_curator [data-testid="stExpander"] summary p {
+  margin:0 !important;padding:0;line-height:1.4 !important;
+}
+.st-key-artwork_curator [data-testid="stExpander"] summary svg {align-self:center;flex-shrink:0}
+
+/* Remove frames and excess space from previews and their arrow links. */
+div[class*="st-key-"][class*="_preview"] {
+  border:0 !important;box-shadow:none !important;background:transparent;
+  padding:4px 0 !important;margin:4px 0 !important;
+}
+
+/* Outline the complete control, including the select's clear/arrow buttons. */
+.st-key-artwork_selection_field [data-baseweb="select"],
+.st-key-artwork_search_field [data-baseweb="input"] {
+  border:1px solid #d5bd91 !important;border-radius:4px !important;
+  box-shadow:none !important;background:#141b14;
+}
+.st-key-artwork_selection_field [data-baseweb="select"] > div:first-child,
+.st-key-artwork_selection_field [data-baseweb="select"] > div:first-child:focus-within,
+.st-key-artwork_search_field input:not([type="hidden"]),
+.st-key-artwork_search_field input:not([type="hidden"]):focus {
+  border:0 !important;box-shadow:none !important;outline:0;
+}
+.st-key-artwork_selection_field [data-baseweb="select"]:focus-within,
+.st-key-artwork_search_field [data-baseweb="input"]:focus-within {
+  border-color:#ffe0a6 !important;
+}
+@media(max-width:640px){
+  .st-key-artwork_curator{margin:16px auto 8px}
+  .st-key-artwork_curator [data-testid="stChatMessage"]{padding:12px}
+}
+
+/* Artwork composition: image | information/palette, with a separate right curator. */
+.st-key-artwork_information_layout .artwork-detail-image {
+  height:360px;max-width:480px;margin:0;padding:0;border:0;background:transparent;
+}
+.st-key-artwork_information_layout [data-testid="stMetricValue"] {font-size:1.3rem}
+.st-key-artwork_information_layout p {font-size:.98rem;line-height:1.85}
+.st-key-artwork_information_layout [data-testid="stCaptionContainer"] p {font-size:.8rem}
+.st-key-artwork_information_layout .palette-swatch {height:42px}
+.st-key-artwork_curator {
+  max-width:none;margin:0;padding:16px;background:#1b211b;
+  border:1px solid #5a624f;border-radius:4px;
+}
+.st-key-artwork_curator h3 {font-size:1.3rem}
+.st-key-artwork_curator [data-testid="stChatMessage"] {padding:12px}
+.st-key-artwork_curator [data-testid="stChatMessage"] p {font-size:.95rem;line-height:1.85}
+.st-key-artwork_curator [data-testid="stChatInput"] {min-height:64px}
+
+/* Always-visible input lines, for both BaseWeb and combobox-based controls. */
+.st-key-artwork_search_field input:not([type="hidden"]),
+.st-key-artwork_search_field input:not([type="hidden"]):focus {
+  border:1px solid #d5bd91 !important;border-radius:4px !important;box-shadow:none !important;
+}
+.st-key-artwork_search_field [data-baseweb="input"],
+.st-key-artwork_search_field [data-baseweb="input"]:focus-within {border:0 !important;box-shadow:none !important}
+.st-key-artwork_selection_field [data-baseweb="select"],
+.st-key-artwork_selection_field [data-baseweb="select"]:focus-within,
+.st-key-artwork_selection_field [role="combobox"]:not(input) {
+  border:1px solid #d5bd91 !important;border-radius:4px !important;box-shadow:none !important;
+}
+.st-key-artwork_selection_field [data-baseweb="select"]:has([role="combobox"]:not(input)) {border:0 !important}
+@media(max-width:1100px){
+  .st-key-artwork_detail_layout > [data-testid="stHorizontalBlock"],
+  .st-key-artwork_detail_layout > div > [data-testid="stHorizontalBlock"] {flex-direction:column}
+  .st-key-artwork_detail_layout > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"],
+  .st-key-artwork_detail_layout > div > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {width:100% !important;flex:1 1 100% !important;min-width:0}
+}
+@media(max-width:640px){
+  .st-key-artwork_information_layout [data-testid="stHorizontalBlock"]{flex-direction:column}
+  .st-key-artwork_information_layout [data-testid="stColumn"]{width:100% !important;flex:1 1 100% !important;min-width:0}
+  .st-key-artwork_information_layout .artwork-detail-image{height:300px;max-width:none}
+}
+
+/* One rectangular border per complete control, in every interaction state. */
+.stApp .st-key-artwork_selection_field [data-baseweb="select"],
+.stApp .st-key-artwork_selection_field [data-baseweb="select"]:focus-within,
+.stApp .st-key-artwork_selection_field [data-baseweb="select"]:has([role="combobox"]:not(input)),
+.stApp .st-key-artwork_search_field [data-baseweb="input"],
+.stApp .st-key-artwork_search_field [data-baseweb="input"]:focus-within {
+  border:1px solid #d5bd91 !important;border-radius:0 !important;outline:0 !important;box-shadow:none !important;
+}
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] > div:first-child,
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] > div:first-child:focus-within,
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] [role="combobox"]:not(input),
+.stApp .st-key-artwork_search_field input:not([type="hidden"]),
+.stApp .st-key-artwork_search_field input:not([type="hidden"]):focus {
+  border:0 !important;border-radius:0 !important;outline:0 !important;box-shadow:none !important;
+}
+.stApp .st-key-artwork_curator [data-testid="stChatInput"],
+.stApp .st-key-artwork_curator [data-testid="stChatInput"]:focus-within {
+  border:1px solid #d5bd91 !important;border-radius:0 !important;outline:0 !important;box-shadow:none !important;
+}
+.stApp .st-key-artwork_curator [data-testid="stChatInput"] * {
+  border:0 !important;border-radius:0 !important;outline:0 !important;box-shadow:none !important;
+}
+.stApp .st-key-artwork_curator [data-testid="stChatInput"] button:focus-visible {background:#535c46 !important}
+.artwork-zoom-viewport{max-height:65vh;overflow:auto;background:#0d120e;border:1px solid #56614d;padding:8px}
+.artwork-zoom-viewport img{display:block;height:auto;object-fit:initial}
+.stApp sup.source-footnote {
+  font-family:inherit !important;font-size:.75em !important;font-weight:500 !important;
+  line-height:0 !important;vertical-align:super;letter-spacing:0;white-space:nowrap;
+  font-variant-numeric:lining-nums tabular-nums;color:#ddc69e;margin-left:.15em;
+}
+.stApp [role="dialog"]:has(.large-artwork-viewer),
+[role="dialog"]:has(.large-artwork-viewer) {width:min(96vw,1400px);max-width:1400px}
+.large-artwork-viewer {display:flex;align-items:center;justify-content:center;width:100%;background:#0d120e;padding:8px}
+.large-artwork-viewer img {display:block;width:auto;height:auto;max-width:100%;max-height:75vh;object-fit:contain}
+
+/* Center result-card artwork vertically without changing its display size. */
+[class*="_picture_slot"] {margin-block:auto}
+[class*="_picture_slot"] .collection-thumbnail {
+  display:flex;align-items:center;justify-content:center;
+}
+[class*="_picture_slot"] .collection-thumbnail img {object-fit:contain;object-position:center center}
+
+/* Brighter olive fields; keep the existing single outline. */
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] > div:first-child,
+.stApp .st-key-artwork_selection_field [role="combobox"],
+.stApp .st-key-artwork_search_field [data-baseweb="input"],
+.stApp .st-key-artwork_search_field input:not([type="hidden"]) {
+  background-color:#2b332b !important;color:#f4f1e9 !important;
+}
+[role="dialog"] [data-testid="stMarkdown"]:has(.large-artwork-viewer),
+[role="dialog"] [data-testid="stMarkdownContainer"]:has(.large-artwork-viewer) {
+  width:100% !important;max-width:none !important;
+}
+[role="dialog"] .large-artwork-viewer {box-sizing:border-box;margin-inline:auto;}
+
+/* Match the clear button and dropdown arrow area to the whole select control. */
+.stApp .st-key-artwork_selection_field [data-baseweb="select"],
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] > div,
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] [data-baseweb="select"] div,
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] [role="button"],
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] button {
+  background-color:#2b332b !important;
+}
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] svg {
+  background:transparent !important;color:#f4f1e9 !important;
+}
+.st-key-gallery_play_pause button {min-width:44px;min-height:44px;font-size:1.2rem;padding:.3rem .7rem;}
+@keyframes gallery-artwork-arrive {
+  from {opacity:0;transform:translateY(5px);}
+  to {opacity:1;transform:translateY(0);}
+}
+[class*="st-key-gallery_frame_"] {animation:gallery-artwork-arrive 1.2s ease-out both;}
+@media (prefers-reduced-motion:reduce) {
+  [class*="st-key-gallery_frame_"] {animation:none;}
+}
+
+/* Fill all nested select adornment slots, including the clear-button gutter. */
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] div,
+.stApp .st-key-artwork_selection_field [data-baseweb="select"] span {
+  background-color:#2b332b !important;
+}
+.gallery-slide-art {width:100%;background:#0c100d;display:flex;justify-content:center;align-items:center;}
+.gallery-slide-art img {display:block;width:100%;height:clamp(300px,64vh,820px);object-fit:contain;}
+.gallery-list-image {height:180px;display:flex;align-items:center;justify-content:center;background:#181c18;}
+.gallery-list-image img {display:block;max-width:100%;max-height:100%;object-fit:contain;}
+.st-key-gallery_artwork_list button {min-height:4.5rem;}
+@media(max-width:640px){.gallery-slide-art img{height:48vh}.gallery-list-image{height:130px}}
+
+/* Include the clear icon's entire slot rather than only its SVG. */
+.stApp .st-key-artwork_selection_field [data-testid="stSelectbox"] [data-baseweb="select"] *,
+.stApp .st-key-artwork_selection_field [data-testid="stSelectbox"] [data-baseweb="select"] *:hover,
+.stApp .st-key-artwork_selection_field [data-testid="stSelectbox"] [data-baseweb="select"] *:focus {
+  background-color:#2b332b !important;
+}
+.stApp .st-key-gallery_artwork_list .stButton > button,
+.stApp .st-key-gallery_artwork_list .stButton > button:hover,
+.stApp .st-key-gallery_artwork_list .stButton > button:focus {
+  border:0 !important;box-shadow:none !important;border-radius:0;background:transparent !important;
+  padding:.7rem 0 .2rem;min-height:0;text-align:left;justify-content:flex-start;color:#f4f1e9;
+}
+.st-key-gallery_artwork_list .stButton > button:hover p {color:#d5bd91;text-decoration:underline;}
+.st-key-gallery_artwork_list [data-testid="stCaptionContainer"] {margin-bottom:1.7rem;color:#b9bcaf;}
+.gallery-list-image {background:transparent;}
+.st-key-gallery_list_navigation {max-width:380px;margin:0 auto 1.5rem;}
+
+/* Let the zoom canvas span the dialog body and center art in both directions. */
+[role="dialog"] .st-key-artwork_zoom_image,
+[role="dialog"] .st-key-artwork_zoom_image [data-testid="stElementContainer"],
+[role="dialog"] .st-key-artwork_zoom_image [data-testid="stHtml"] {
+  width:100% !important;max-width:100% !important;min-width:0 !important;box-sizing:border-box;align-self:stretch;
+}
+.st-key-gallery_fullscreen button {min-width:44px;min-height:44px;font-size:1.6rem;padding:.25rem .65rem;}
+
+/* Match the return and home controls without changing their content widths. */
+.stApp .st-key-detail_navigation .st-key-color_results_back button,
+.stApp .st-key-detail_navigation .st-key-gallery_back button {
+  box-sizing:border-box;height:44px !important;min-height:44px !important;
+  border:1px solid #676c5b !important;border-radius:0;
+  padding:0 14px !important;display:inline-flex;align-items:center;justify-content:center;
+}
+.stApp .st-key-detail_navigation .st-key-color_results_back button:hover,
+.stApp .st-key-detail_navigation .st-key-gallery_back button:hover {
+  border-color:#cdb68e !important;
+}
+.stApp .st-key-detail_navigation .st-key-color_results_back button p,
+.stApp .st-key-detail_navigation .st-key-gallery_back button p {
+  margin:0;line-height:1.2;white-space:nowrap;
+}
+
+/* Detail navigation follows the exhibition's underlined text-link style. */
+.stApp .st-key-detail_navigation .st-key-color_results_back button,
+.stApp .st-key-detail_navigation .st-key-gallery_back button,
+.stApp .st-key-detail_navigation .st-key-color_results_back button:hover,
+.stApp .st-key-detail_navigation .st-key-gallery_back button:hover {
+  border:0 !important;background:transparent !important;box-shadow:none !important;
+  color:#e6cba1 !important;height:36px !important;min-height:36px !important;
+  padding:.35rem 0 !important;text-decoration:underline;text-underline-offset:5px;
+}
+.stApp .st-key-detail_navigation .st-key-color_results_back button:hover,
+.stApp .st-key-detail_navigation .st-key-gallery_back button:hover {color:#fff !important;}
+
+/* Exhibition labels: Korean title, original title, artist, then date. */
+.stApp .st-key-gallery_artwork_list .stButton > button {
+  margin-top:.4rem;min-height:0 !important;height:auto !important;padding:0 !important;align-items:flex-start;
+}
+.st-key-gallery_artwork_list .stButton > button p {
+  font-size:.95rem;line-height:1.55;font-weight:600;text-align:left;
+}
+.gallery-list-label {text-align:left;margin-top:0;margin-bottom:1rem;line-height:1.45;}
+.gallery-list-english {font-size:.82rem;color:#c3c1b5;overflow-wrap:anywhere;margin:0 0 .25rem;}
+.gallery-list-artist {margin-top:0;font-size:.83rem;color:#ddd6c8;}
+.gallery-list-date {font-size:.8rem;color:#b7b1a1;margin-top:.1rem;}
+.stApp .st-key-detail_navigation .st-key-gallery_back button {min-width:36px;font-size:1.5rem;text-decoration:none;}
+.stApp .st-key-detail_navigation .st-key-gallery_back button p {font-size:1.5rem;}
+
+.st-key-gallery_artwork_list [data-testid="stColumn"] [data-testid="stVerticalBlock"] {gap:.25rem;}
+
+/* Artwork titles remain clickable text in every button state. */
+.st-key-gallery_artwork_list [class*="st-key-gallery_jump_"] button,
+.st-key-gallery_artwork_list [class*="st-key-gallery_jump_"] button:hover,
+.st-key-gallery_artwork_list [class*="st-key-gallery_jump_"] button:active,
+.st-key-gallery_artwork_list [class*="st-key-gallery_jump_"] button:focus {
+  border:0 !important;background:transparent !important;background-color:transparent !important;
+  box-shadow:none !important;outline:none !important;border-radius:0 !important;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_jump_"] button:focus-visible {
+  outline:1px solid #d5bd91 !important;outline-offset:3px;
+}
+
+/* More space after the picture, tighter spacing within the artwork label. */
+.stApp .st-key-gallery_artwork_list .stButton > button {margin-top:1rem !important;margin-bottom:0 !important;}
+.st-key-gallery_artwork_list [data-testid="stColumn"] [data-testid="stVerticalBlock"] {gap:.1rem;}
+.gallery-list-label {margin-top:0;line-height:1.4;}
+.gallery-list-english {margin-bottom:.1rem;}
+.gallery-list-artist {margin-top:0;}
+.gallery-list-date {margin-top:0;}
+
+/* Separate exhibition rows, with the title close to the image. */
+.stApp .st-key-gallery_artwork_list .stButton > button {
+  margin-top:.1rem !important;margin-bottom:0 !important;
+}
+.st-key-gallery_artwork_list .gallery-list-label {
+  margin-top:1rem;margin-bottom:2.5rem;
+}
+
+/* Warm paper exhibition labels beneath each artwork. */
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] {
+  background:#e5dfd2;color:#252a24;padding:18px 20px;
+  border:0;border-radius:0;margin-top:.65rem;margin-bottom:2.5rem;
+  box-shadow:0 2px 8px rgba(0,0,0,.12);
+}
+.stApp .st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] button {
+  color:#252a24 !important;margin-top:0 !important;text-decoration:none;
+}
+.stApp .st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] button:hover p {
+  color:#645438 !important;text-decoration:underline;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-label {
+  margin-top:.65rem;margin-bottom:0;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-english {
+  color:#56594f;font-size:.8rem;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-artist {
+  color:#343c32;margin-top:.5rem;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-date {
+  color:#66685c;margin-top:.1rem;
+}
+
+/* Quiet olive caption plaques complement the dark exhibition background. */
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] {
+  background:#20261f;color:#e8e3d8;padding:14px 16px;
+  margin-top:.65rem;margin-bottom:2.5rem;box-shadow:none;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-label {
+  margin:0;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-english {
+  color:#c9c4b6;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-artist {
+  color:#e6dfd0;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-date {
+  color:#b8ac94;
+}
+
+/* Equal caption dimensions; keep the existing image/title/card margins. */
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] {
+  box-sizing:border-box;width:100%;height:210px;min-height:210px;max-height:210px;
+  padding:16px;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-label {
+  box-sizing:border-box;height:178px;margin:0;
+  display:grid;grid-template-rows:minmax(0,1fr) 2.8em 1.4em;gap:6px;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-english,
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-artist {
+  min-height:0;margin:0;overflow:auto;overflow-wrap:anywhere;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-date {
+  margin:0;align-self:end;
+}
+
+/* Fixed-size plaques with compact top-aligned text instead of distributed rows. */
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-label {
+  display:block;height:auto;grid-template-rows:none;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-english {
+  margin:0;line-height:1.4;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-artist {
+  margin-top:.4rem;line-height:1.4;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-date {
+  margin-top:.15rem;line-height:1.4;
+}
+
+/* Compact, equal-height exhibition plaques without the empty lower half. */
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] {
+  height:112px;min-height:112px;max-height:112px;padding:12px 16px;
+}
+.st-key-gallery_artwork_list [class*="st-key-gallery_caption_"] .gallery-list-label {
+  height:88px;overflow:auto;
+}
+
+/* Center each arrow in its equal-width column around the page number. */
+.st-key-gallery_list_navigation [data-testid="stColumn"] .stButton {
+  display:flex;justify-content:center;
+}
+.st-key-gallery_list_navigation [data-testid="stColumn"] .stButton > button {
+  width:36px;min-width:36px;height:36px;min-height:36px;padding:0;
+}
+.st-key-gallery_list_navigation [data-testid="stMarkdownContainer"] p {
+  margin:0;line-height:36px;text-align:center;
+}
+
+/* Keep the actual arrow controls centered, including Streamlit's width wrappers. */
+.st-key-gallery_list_navigation [data-testid="stColumn"]:first-child [data-testid="stElementContainer"],
+.st-key-gallery_list_navigation [data-testid="stColumn"]:last-child [data-testid="stElementContainer"] {
+  width:100% !important;max-width:100% !important;
+}
+.st-key-gallery_list_navigation .st-key-gallery_list_previous,
+.st-key-gallery_list_navigation .st-key-gallery_list_next {
+  width:100% !important;display:flex !important;justify-content:center !important;
+}
+.st-key-gallery_list_navigation .st-key-gallery_list_previous button,
+.st-key-gallery_list_navigation .st-key-gallery_list_next button {
+  width:36px !important;min-width:36px !important;max-width:36px !important;
+  margin-inline:auto !important;
+}
+
+/* Align page count and center the arrow glyphs inside their square borders. */
+.st-key-gallery_list_navigation [data-testid="stHorizontalBlock"] {
+  align-items:center !important;
+}
+.st-key-gallery_list_navigation [data-testid="stColumn"] [data-testid="stVerticalBlock"] {
+  gap:0 !important;justify-content:center;
+}
+.st-key-gallery_list_navigation [data-testid="stMarkdownContainer"] {
+  height:36px;display:flex;align-items:center;justify-content:center;
+}
+.st-key-gallery_list_navigation [data-testid="stMarkdownContainer"] p {
+  margin:0 !important;padding:0 !important;line-height:1 !important;text-align:center;
+}
+.st-key-gallery_list_navigation .st-key-gallery_list_previous button,
+.st-key-gallery_list_navigation .st-key-gallery_list_next button {
+  box-sizing:border-box;display:flex !important;align-items:center !important;
+  justify-content:center !important;padding:0 !important;gap:0 !important;
+  height:36px !important;min-height:36px !important;line-height:1 !important;
+}
+.st-key-gallery_list_navigation button [data-testid="stMarkdownContainer"] {
+  width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+}
+.st-key-gallery_list_navigation button p {
+  width:100%;text-align:center !important;margin:0 !important;padding:0 !important;
+  line-height:1 !important;letter-spacing:0 !important;text-indent:0 !important;
+}
+
+
+
+/* Remove Markdown's negative bottom margin so the 36px count box stays centered. */
+.st-key-gallery_list_navigation [data-testid="stColumn"]:nth-child(2) [data-testid="stMarkdownContainer"] {
+  margin-bottom:0 !important;
+}

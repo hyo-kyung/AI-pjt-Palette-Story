@@ -1,0 +1,133 @@
+{
+  "scope": "Every plain filename in checklist evidence column resolves to a local file; final archive check follows",
+  "references": [
+    {
+      "item": 1,
+      "file": "UI/docs/evidence/metadata_result.json"
+    },
+    {
+      "item": 1,
+      "file": "UI/docs/evidence/sample_indexed_artwork.txt"
+    },
+    {
+      "item": 2,
+      "file": "UI/docs/evidence/metadata_verification.log"
+    },
+    {
+      "item": 3,
+      "file": "UI/docs/evidence/collection_selection.md"
+    },
+    {
+      "item": 3,
+      "file": "UI/docs/evidence/collection_result.json"
+    },
+    {
+      "item": 4,
+      "file": "UI/docs/evidence/status_timing_result.json"
+    },
+    {
+      "item": 5,
+      "file": "UI/docs/evidence/settings_result.json"
+    },
+    {
+      "item": 6,
+      "file": "UI/docs/evidence/settings_result.json"
+    },
+    {
+      "item": 7,
+      "file": "UI/docs/evidence/rag_graph_structure.json"
+    },
+    {
+      "item": 8,
+      "file": "UI/docs/evidence/rag_answer.png"
+    },
+    {
+      "item": 8,
+      "file": "UI/docs/evidence/rag_sources.png"
+    },
+    {
+      "item": 8,
+      "file": "UI/docs/evidence/chat_answers.json"
+    },
+    {
+      "item": 9,
+      "file": "UI/docs/evidence/chat_result.json"
+    },
+    {
+      "item": 9,
+      "file": "UI/docs/evidence/chat_answers.json"
+    },
+    {
+      "item": 10,
+      "file": "UI/docs/evidence/chat_result.json"
+    },
+    {
+      "item": 11,
+      "file": "UI/docs/evidence/search_review_result.json"
+    },
+    {
+      "item": 12,
+      "file": "UI/docs/evidence/color_guide.md"
+    },
+    {
+      "item": 12,
+      "file": "UI/docs/evidence/guide_source_ui.json"
+    },
+    {
+      "item": 12,
+      "file": "UI/docs/evidence/color_guide_sources.png"
+    },
+    {
+      "item": 13,
+      "file": "UI/docs/evidence/status_timing_result.json"
+    },
+    {
+      "item": 13,
+      "file": "UI/docs/evidence/fresh_environment_result.json"
+    },
+    {
+      "item": 20,
+      "file": "UI/docs/evidence/status_timing_result.json"
+    },
+    {
+      "item": 21,
+      "file": "UI/docs/evidence/submission_candidate_audit.json"
+    },
+    {
+      "item": 21,
+      "file": "UI/docs/evidence/secret_audit.json"
+    },
+    {
+      "item": 21,
+      "file": "UI/docs/evidence/status_timing_result.json"
+    },
+    {
+      "item": 22,
+      "file": "UI/docs/RAG_파이프라인_설계문서.md"
+    },
+    {
+      "item": 23,
+      "file": "UI/docs/evidence/wiki_request_policy.json"
+    },
+    {
+      "item": 24,
+      "file": "UI/docs/RAG_파이프라인_설계문서.md"
+    },
+    {
+      "item": 25,
+      "file": "UI/docs/요구사항_대조표.md"
+    },
+    {
+      "item": 25,
+      "file": "UI/docs/테스트_결과표.md"
+    },
+    {
+      "item": 26,
+      "file": "UI/docs/증빙_목록.md"
+    },
+    {
+      "item": 27,
+      "file": "UI/docs/테스트_결과표.md"
+    }
+  ]
+}

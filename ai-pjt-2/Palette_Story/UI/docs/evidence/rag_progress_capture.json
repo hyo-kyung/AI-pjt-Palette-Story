@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-10-23T15:54:35",
+  "artwork": "별이 빛나는 밤",
+  "question": "이 작품의 제작 배경, 색채와 표현 방식, 미술사적 배경과 감상 포인트를 Wikipedia 근거와 함께 각각 두 문단씩 자세히 설명해줘.",
+  "screenshot": "rag_progress.png",
+  "sha256": "e43522c3a6463c6445fb543bd96d20fff8dcff36e59bf9e28e2980987743acae",
+  "visible_status": "근거 문서를 검색하고 답변을 작성하는 중...",
+  "visible_collection_status": "Wikipedia 문서 확인 완료",
+  "visual_inspection": "Screenshot shows the spinner and generation message while application is running",
+  "scope": "Existing production browser session; actual request, no injected sleep or fake status; no latency benchmark",
+  "total_screenshots": 11
+}
