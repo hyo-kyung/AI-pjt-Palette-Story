@@ -1,6 +1,6 @@
 # Palette Story Tool 정의서
 
-메인 Agent는 `app/museums.py`의 `TOOLS`에 이름으로 등록된 Tool을 실행한다. GMS에는 `tool_catalog()`에서 만든 이름, 설명, 입력·출력 JSON Schema를 넘긴다. [등록 스키마](tool-schemas.json)
+메인 Agent는 `app/museums.py`의 `TOOLS`에 이름으로 등록된 Tool을 실행한다. GMS에는 `tool_catalog()`에서 만든 이름, 설명, 입력·출력 JSON Schema를 넘긴다. [등록 스키마](../증빙자료/checklist/01-tool-contract.json)
 
 ## 외부 API Tool
 
@@ -27,6 +27,6 @@
 | `RATE_LIMIT` | 제공처 HTTP 429 |
 | `UPSTREAM_ERROR` | 외부 통신 오류·기타 HTTP 오류·응답 형식 오류 |
 
-세 Tool은 공개 미술관·Wikidata API에 접근한다. GMS 키는 GMS가 수행하는 자연어 분석·번역에 사용한다. 일정 저장·조회·수정·삭제와 로그 관리는 웹 화면이 호출하는 로컬 FastAPI 엔드포인트다. [API 명세](api-spec.md)
+세 Tool은 공개 미술관·Wikidata API에 접근한다. GMS 키는 GMS가 수행하는 자연어 분석·번역에 사용한다. 일정 저장·조회·수정·삭제와 로그 관리는 웹 화면이 호출하는 로컬 FastAPI 엔드포인트다. [API 명세](API%20명세서.md)
 
 Tool을 확장할 때는 입력·출력 Pydantic 모델과 핸들러를 함께 정의하고 `TOOLS`에 등록한다. 실행 경로를 추가한 뒤 정상 호출과 예외 응답을 확인하고 등록 스키마를 갱신한다.
