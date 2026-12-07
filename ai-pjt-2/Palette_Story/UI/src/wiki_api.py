@@ -1,4 +1,4 @@
-"""한국어 위키백과 API 호출. (references/code/wiki.py 기반)"""
+"""한국어 위키백과 API 호출."""
 
 from __future__ import annotations
 
@@ -24,16 +24,16 @@ API_URL = "https://ko.wikipedia.org/w/api.php"
 # 괄호 안에는 반드시 이메일 또는 전체 URL이 들어가야 한다. 설명 문구는 연락처가 아니다.
 CONTACT = os.getenv("WIKI_CONTACT", "").strip()
 USER_AGENT = (
-    f"SSAFY-MovieLab/0.1 ({CONTACT}) python-requests/{requests.__version__}"
+    f"PaletteStory/2.0 ({CONTACT}) python-requests/{requests.__version__}"
     if CONTACT
-    else f"SSAFY-MovieLab/0.1 python-requests/{requests.__version__}"
+    else f"PaletteStory/2.0 python-requests/{requests.__version__}"
 )
 
 if not CONTACT:
     print(
         "[경고] WIKI_CONTACT가 비어 있어 위키백과 요청이 분당 10회로 제한됩니다.\n"
         "       src/.env에 연락처(이메일 또는 전체 URL)를 넣으면 분당 200회가 됩니다.\n"
-        "       예) WIKI_CONTACT=https://github.com/<계정>/movie-lab; <계정>@example.com"
+        "       예) WIKI_CONTACT=https://github.com/<계정>/palette-story; <계정>@example.com"
     )
 
 HEADERS = {

@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-from typing import Any
-
 from langchain_chroma import Chroma
 
 import config
@@ -40,12 +38,3 @@ def existing_ids(store: Chroma, ids: list[str]) -> set[str]:
         part = ids[start:start + 500]
         found.update(store.get(ids=part).get("ids", []))
     return found
-
-
-def get_by_movie(store: Chroma, movie_id: str) -> list[dict[str, Any]]:
-    """특정 영화의 청크를 메타데이터·본문과 함께 가져온다."""
-    result = store.get(where={"movie_id": movie_id}, include=["documents", "metadatas"])
-    return [
-        {"page_content": doc, "metadata": meta}
-        for doc, meta in zip(result.get("documents", []), result.get("metadatas", []))
-    ]
